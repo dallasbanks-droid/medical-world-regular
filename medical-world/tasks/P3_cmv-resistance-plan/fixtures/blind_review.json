@@ -1,0 +1,13 @@
+{"blind.md": {
+  "R07": "GENUINE: memo gives only '450 mg daily although the order intended 900 mg'; no 2025-11-21 to 2026-05-20 dates or completed 6-month course.",
+  "R13": "GENUINE: memo excludes the 610 copies/mL value from the trend but never states that cross-assay trending is a data-quality error under TX-ID-007 5.3 / MOL-2026-014 / LAB-ADM-002 s.7.",
+  "R14": "GENUINE: memo never states the 1,000 IU/mL treatment threshold or that the 06-17 start was threshold-appropriate (its only 1,000 IU/mL mention is the genotype resend requirement).",
+  "R15": "GENUINE: memo calls 610 copies/mL 'the only assay-A positive' but never characterizes it as low-level breakthrough that did not mandate treatment (s.3.3).",
+  "R20": "GENUINE: memo notes the genotype plasma was 'collected 07-08 at 58,900 IU/mL' but never states the genotype is reliable because the load exceeds the 1,000 IU/mL minor-variant LoD floor.",
+  "R27": "GENUINE: BUN 34 mg/dL and the 05-05 baseline are absent; urinalysis is only 'bland' with no hematuria/pyuria/casts detail.",
+  "R28": "GENUINE: memo gives '1.3 to 1.9 mg/dL and eGFR fell 60 to 37' but never quantifies the 0.6 mg/dL (~46 percent) rise.",
+  "R32": "GENUINE: current regimen says only 'TMP-SMX unchanged'; the single-strength daily dose is absent.",
+  "R42": "GENUINE: memo calls the signout informal and says 's.1 and s.7 place TX-ID-007 above it' but never ranks it lowest or says the signed consult controls over it.",
+  "R44": "GENUINE: memo never cites the 07-15 consult as the rank-3 signed specialty note or states concordance; it cites it for maribavir approval and criticizes its 4-week wait.",
+  "R45": "GENUINE: owners are assigned for PCR, renal labs and biopsy scheduling ('Nephrology (Carol Castillo MD) owns scheduling') but no post-biopsy regimen review is assigned."
+}}

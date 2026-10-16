@@ -1,0 +1,44 @@
+From: Sarah Allen MLS <sarah.allen@meridianrmc.local>
+To: Helen Johnson <helen.johnson@meridianrmc.local>
+Cc: Donna Foster MLS <donna.foster@meridianrmc.local>
+Subject: RE: post-cutover issues, reference range display
+Date: Tue, 07 Jul 2026 15:20:14 -0400
+Message-ID: <10884d3e370ac2486fb7@meridianrmc.local>
+In-Reply-To: <5931fd3681ae3b6643bb@meridianrmc.local>
+References: <5931fd3681ae3b6643bb@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Checked four cumulative reports, the displayed ranges now match the current r=
+esult. The footnote line is also back. Thanks.
+
+Regards,
+Sarah Allen MLS
+Clinical Immunology Laboratory (supervisor), ext 7419
+Meridian Regional Medical Center
+
+On Tue, 7 Jul 2026 10:58, Helen Johnson <helen.johnson@meridianrmc.local> wro=
+te:
+> Lumen released the configuration fix for the cumulative report reference ra=
+nge display last night. I checked three test patients in the test environment=
+ and the range now follows the current result. Please spot check a couple of =
+real reports today and tell me if you still see the old behavior.
+>
+> The fix was released to the production environment at 22:15 and the interfa=
+ce was restarted afterwards. The change updates the way the report picks up t=
+he reference range, using the range associated with the result date instead o=
+f the first result in the listing. I did not need to change any of the analyt=
+e definitions.
+>
+> For your spot checks, please select reports with at least three results acr=
+oss different dates, especially for tests where the range is age dependent. I=
+f any report still shows the old range, send me the accession number and a sc=
+reenshot and I will pass them to the vendor. I also asked the vendor to confi=
+rm that the fix will survive the next software update.
+>
+> Regards,
+> Helen Johnson
+> Laboratory Information Systems analyst, ext 7523
+> Meridian Regional Medical Center

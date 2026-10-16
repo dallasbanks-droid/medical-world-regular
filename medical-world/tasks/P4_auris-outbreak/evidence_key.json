@@ -1,0 +1,324 @@
+{
+ "required": [
+  {
+   "file": "IPC 3 West ICU outbreak committee minutes.pdf",
+   "source": "IPC 3 West ICU outbreak committee minutes.pdf",
+   "path": "Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf",
+   "weight": 254,
+   "role": "decision-relevant",
+   "aliases": [
+    "IPC 3 West ICU outbreak committee minutes",
+    "IPC 3 West ICU outbreak committee minutes.pdf",
+    "IPC 3 West ICU outbreak committee minutes",
+    "IPC 3 West ICU outbreak committee minutes.pdf"
+   ]
+  },
+  {
+   "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "source": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "weight": 174,
+   "role": "decision-relevant",
+   "aliases": [
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf"
+   ]
+  },
+  {
+   "file": "WGS-2026-0741 Candida auris sequencing report.pdf",
+   "source": "WGS-2026-0741 Candida auris sequencing report.pdf",
+   "path": "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf",
+   "weight": 166,
+   "role": "decision-relevant",
+   "aliases": [
+    "WGS-2026-0741 Candida auris sequencing report",
+    "WGS-2026-0741 Candida auris sequencing report.pdf",
+    "WGS-2026-0741 Candida auris sequencing report",
+    "WGS-2026-0741 Candida auris sequencing report.pdf"
+   ]
+  },
+  {
+   "file": "Candida auris susceptibility results 3 West.xlsx",
+   "source": "Candida auris susceptibility results 3 West.xlsx",
+   "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+   "weight": 129,
+   "role": "decision-relevant",
+   "aliases": [
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx",
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx"
+   ]
+  },
+  {
+   "file": "Microbiology bench worksheets 2026-06.xlsx",
+   "source": "Microbiology bench worksheets 2026-06.xlsx",
+   "path": "Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx",
+   "weight": 112,
+   "role": "decision-relevant",
+   "aliases": [
+    "BC-26-04189",
+    "Microbiology bench worksheets 2026-06",
+    "Microbiology bench worksheets 2026-06.xlsx",
+    "Microbiology bench worksheets 2026-06",
+    "Microbiology bench worksheets 2026-06.xlsx"
+   ]
+  },
+  {
+   "file": "3 West ICU Candida auris line list.xlsx",
+   "source": "3 West ICU Candida auris line list.xlsx",
+   "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+   "weight": 104,
+   "role": "decision-relevant",
+   "aliases": [
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx",
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 56,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  },
+  {
+   "file": "Environmental cultures 3 West ICU 2026-05.xlsx",
+   "source": "Environmental cultures 3 West ICU 2026-05.xlsx",
+   "path": "Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx",
+   "weight": 44,
+   "role": "decision-relevant",
+   "aliases": [
+    "EV-26-05101",
+    "EV-26-05102",
+    "Environmental cultures 3 West ICU 2026-05",
+    "Environmental cultures 3 West ICU 2026-05.xlsx",
+    "Environmental cultures 3 West ICU 2026-05",
+    "Environmental cultures 3 West ICU 2026-05.xlsx"
+   ]
+  },
+  {
+   "file": "MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "source": "MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "path": "Lab/Microbiology/Memos/MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "weight": 12,
+   "role": "decision-relevant",
+   "aliases": [
+    "MIC-2026-031 MALDI database yeast ID memo",
+    "MIC-2026-031 MALDI database yeast ID memo.pdf",
+    "MIC-2026-031 MALDI database yeast ID memo",
+    "MIC-2026-031 MALDI database yeast ID memo.pdf"
+   ]
+  },
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "weight": 12,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Antimicrobial Stewardship/ASP-001 v2.4.pdf",
+   "supersedes": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "version": "2.4",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Surgical site infection line list 2025-Q4.xlsx",
+   "aliases": [
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 6587340",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-1942",
+    "ORD-2026-3075",
+    "ORD-2026-4482",
+    "ORD-2026-5365",
+    "ORD-2026-6306"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Clostridioides difficile hospital-onset line list 2026-Q1.xlsx",
+   "aliases": [
+    "MB-26-14063",
+    "MB-26-26157",
+    "MB-26-34112",
+    "MB-26-49671",
+    "MB-26-52207",
+    "MB-26-66932",
+    "MB-26-89055",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 6587340",
+    "MRN 8808403"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture PRELIMINARY BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Yeast identification and AFST BC-26-33722.pdf",
+   "aliases": [
+    "BC-26-33722",
+    "MRN 7113223"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/C difficile PCR MB-26-38311.pdf",
+   "aliases": [
+    "MB-26-38311",
+    "MRN 1445364"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-59207 BC-26-52299.pdf",
+   "aliases": [
+    "BC-26-52299",
+    "BC-26-59207",
+    "MRN 4522680"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Respiratory culture MB-26-31915.pdf",
+   "aliases": [
+    "MB-26-31915",
+    "MRN 7831149"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/CRE screen MB-26-93847.pdf",
+   "aliases": [
+    "MB-26-93847",
+    "MRN 2211987"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture PRELIMINARY BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Urine culture MB-26-82890.pdf",
+   "aliases": [
+    "MB-26-82890",
+    "MRN 7431108"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/MRSA bloodstream infection line list FY26.xlsx",
+   "aliases": [
+    "MB-26-17899",
+    "MB-26-32825",
+    "MB-26-78588",
+    "MB-26-88026",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-6592",
+    "ORD-2026-8706"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-81622 BC-26-31778 BC-26-13863.pdf",
+   "aliases": [
+    "BC-26-13863",
+    "BC-26-31778",
+    "BC-26-81622",
+    "MRN 3620806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Yeast identification BC-26-31190.pdf",
+   "aliases": [
+    "BC-26-31190",
+    "MRN 9793695"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Catheter-associated urinary tract infection line list 2026-H1.xlsx",
+   "aliases": [
+    "MB-26-16928",
+    "MB-26-25084",
+    "MB-26-76344",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-4032",
+    "ORD-2026-6598",
+    "ORD-2026-8776"
+   ]
+  }
+ ]
+}

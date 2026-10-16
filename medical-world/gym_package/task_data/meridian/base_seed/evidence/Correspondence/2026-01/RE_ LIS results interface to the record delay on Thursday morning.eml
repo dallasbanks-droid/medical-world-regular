@@ -1,0 +1,47 @@
+From: Paul Miller MLS <paul.miller@meridianrmc.local>
+To: Helen Johnson <helen.johnson@meridianrmc.local>
+Subject: RE: LIS results interface to the record: delay on Thursday morning
+Date: Thu, 08 Jan 2026 10:03:43 -0500
+Message-ID: <cc6ace0daeae630120de@meridianrmc.local>
+In-Reply-To: <ea0ade70a487038af27c@meridianrmc.local>
+References: <ea0ade70a487038af27c@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Chemistry saw about 40 results with delays. Our critical calls were all phone=
+d on time. Can you tell us if
+the queue is back to real time? Units are asking.
+
+--
+Paul Miller MLS
+Core Chemistry Laboratory (supervisor)
+Meridian Regional Medical Center | ext 7960
+
+On Thu, 8 Jan 2026 09:12, Helen Johnson <helen.johnson@meridianrmc.local> wro=
+te:
+> Verified results began queueing at 07:41 and the record shows them 20 to 35=
+ minutes late. We believe it is
+> the new storage array's backup job overlapping with morning peak. Lumen has=
+ been called. If you have a
+> critical value, phone it as usual and do not rely on the record alert.
+>
+> Affected results include chemistry, hematology and immunology. All of them =
+were verified in the laboratory
+> system at the normal time; only the transmission to the clinical record was=
+ late. The interface engine
+> queue peaked at roughly 600 messages and nothing was lost or duplicated.
+>
+> Our workaround this morning was to phone critical values and to print stat =
+results for the units that
+> asked. I will keep the dashboard open and report back as soon as the queue =
+depth is back below 50.
+> Lumen's engineer has the logs and is working with the infrastructure team o=
+n the storage array's job
+> schedule.
+>
+> --
+> Helen Johnson
+> Laboratory Information Systems analyst
+> Meridian Regional Medical Center | ext 7523

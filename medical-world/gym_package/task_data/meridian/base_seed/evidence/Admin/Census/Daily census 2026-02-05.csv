@@ -1,0 +1,17 @@
+Census date,Unit,Licensed beds,Staffed beds,Midnight census,Admits 24h,Discharges 24h,Transfers in,Transfers out,Expected d/c today,Occupancy % (of staffed),Staffing note,Bed status note,Discharge barrier note,Flow plan,Reported by
+2026-02-05,2 North Med-Surg,48,48,47,8,9,3,0,6,97.9,sitter requested for one patient,"one bed out of service, maintenance ticket open",awaiting rehabilitation bed,no flow concerns reported,Sandra Allen RN
+2026-02-05,2 South Med-Surg,48,48,44,6,5,2,2,7,91.7,"one RN call-out, float covered",one bed blocked for isolation turnover,awaiting rehabilitation bed,transfer to step-down expected after noon rounds,Sandra Allen RN
+2026-02-05,3 East Oncology,40,40,37,6,5,4,0,1,92.5,agency RN on night shift,one bed awaiting equipment replacement,no barriers reported,bed request pending from the procedure area,Sandra Allen RN
+2026-02-05,3 West ICU,20,16,16,3,3,2,3,1,100.0,charge RN covering a patient assignment,one bed awaiting equipment replacement,no barriers reported,admission from the ED expected by evening,Sandra Allen RN
+2026-02-05,4 East Transplant,32,30,27,4,4,0,2,2,90.0,one tech short on nights,one bed held for scheduled admission,no barriers reported,one transfer in expected from the ICU,Sandra Allen RN
+2026-02-05,4 West Cardiac Stepdown,36,34,34,7,7,4,4,1,100.0,fully staffed,bed held for ED admission,no barriers reported,admission from the ED expected by evening,Sandra Allen RN
+2026-02-05,5 North Pediatrics,36,36,29,5,5,4,1,1,80.6,sitter requested for one patient,no bed holds,no barriers reported,discharge huddle at 0930 to confirm list,Sandra Allen RN
+2026-02-05,5 South Women's Health,44,44,34,7,7,2,2,2,77.3,one tech short on nights,one bed awaiting equipment replacement,no barriers reported,no flow concerns reported,Sandra Allen RN
+2026-02-05,NICU,36,36,29,4,4,1,4,1,80.6,fully staffed,no bed holds,no barriers reported,transfer to step-down expected after noon rounds,Sandra Allen RN
+2026-02-05,PICU,16,16,11,1,1,3,0,1,68.8,fully staffed,bed held for ED admission,no barriers reported,two discharges planned before 1100,Sandra Allen RN
+2026-02-05,MICU,24,20,20,4,4,1,2,3,100.0,charge RN covering a patient assignment,one bed awaiting equipment replacement,waiting on durable equipment delivery,no flow concerns reported,Sandra Allen RN
+2026-02-05,CVICU,20,16,16,2,2,2,0,2,100.0,agency RN on night shift,room change pending for a transfer,no barriers reported,census expected to rise after scheduled admissions,Sandra Allen RN
+2026-02-05,Behavioral Health 6 West,40,40,39,6,5,4,1,6,97.5,sitter requested for one patient,no bed holds,pending prior authorization,two discharges planned before 1100,Sandra Allen RN
+2026-02-05,Labor and Delivery,24,20,13,2,2,3,4,1,65.0,"one open RN position, overtime offered",no bed holds,no barriers reported,census expected to rise after scheduled admissions,Sandra Allen RN
+2026-02-05,Clinical Decision Unit,16,12,12,13,12,3,4,2,100.0,"one open RN position, overtime offered",room change pending for a transfer,no barriers reported,bed request pending from the procedure area,Sandra Allen RN
+2026-02-05,HOSPITAL TOTAL,480,456,408,78,75,38,29,37,89.5,2 open nursing shifts house-wide for the next 24 hours,6 staffed beds open and clean at 0600,see unit notes above,bed request pending from the procedure area,Sandra Allen RN

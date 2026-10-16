@@ -1,0 +1,67 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+Electronic Consultation (E-Consult) Message Thread
+Service: Endocrinology e-consults (END-CON, ext 7137; e-consults reviewed Mon-Fri)
+Print of in-basket thread for the record, printed 2026-07-03 12:20
+
+E-consult number: EC-END-2026-0318
+Patient: LAB-6607B | MRN 1445880 | 38F
+Requesting service: Primary Care (PCP), Primary Care Clinic
+Specialty requested: Endocrinology
+Request type: Question for specialist review (no visit requested)
+Request submitted: 2026-07-02 15:12
+Reply sent: 2026-07-03 10:41
+Thread status: Reply sent; e-consult closed by reviewer 2026-07-03 10:41
+
+------------------------------------------------------------
+MESSAGE 1  |  2026-07-02 15:12  |  From: Primary Care (PCP)  |  To: Endocrinology e-consult pool
+------------------------------------------------------------
+Clinical question:
+How should I interpret a suppressed TSH with a normal free T4 in an asymptomatic woman, and does she need treatment or further testing?
+
+Pertinent history entered by requester:
+38F seen this morning for diffuse hair shedding for about 3 months, onset about 3 months after a febrile influenza illness; exam consistent with telogen effluvium. TSH sent as part of the hair loss evaluation. No palpitations, tremor, heat intolerance, weight loss, or eye symptoms. HR 68, BP 112/70, weight stable. Thyroid normal size, no nodules, no tremor. Regular menses; copper IUD. No prior thyroid testing in our system. Not on thyroid medication, amiodarone, or steroids.
+
+Results entered by requester (from this morning's specimen):
+TSH 0.01 mIU/L (ref 0.4-4.5), flagged Low
+Free T4 1.2 ng/dL (ref 0.8-1.8), reflexed on the same specimen
+
+Data packet auto-attached by the e-consult template:
+- Problem list: diffuse hair shedding (2026-07-02); seasonal allergic rhinitis
+- Active prescription medications: none on file (cetirizine as needed is recorded as over the counter)
+- Allergies: no known drug allergies
+- Most recent vitals: 2026-07-02 07:22, BP 112/70, HR 68, weight 61.2 kg
+- Template note: over-the-counter and supplement entries are not included in the auto-attached data packet; requesters may type them into the question if relevant.
+
+Urgency selected: routine (reply within 3 business days)
+
+------------------------------------------------------------
+MESSAGE 2  |  2026-07-02 15:40  |  System
+------------------------------------------------------------
+E-consult EC-END-2026-0318 queued to the Endocrinology e-consult pool. Next review session: 2026-07-03 morning.
+
+------------------------------------------------------------
+MESSAGE 3  |  2026-07-03 10:41  |  From: Endocrinology e-consult reviewer (END-CON)  |  To: Primary Care (PCP)
+------------------------------------------------------------
+Thank you for this e-consult.
+
+Low TSH with normal free T4 in an asymptomatic patient: likely subclinical hyperthyroidism; consider methimazole if trend persists.
+
+Please send a new e-consult or call the Endocrinology line if you would like further input.
+
+Reviewer time: 5 to 10 minutes. E-consult closed.
+
+------------------------------------------------------------
+MESSAGE 4  |  2026-07-03 12:15  |  System
+------------------------------------------------------------
+Reply opened by requesting clinician (Primary Care) 2026-07-03 12:15.
+
+------------------------------------------------------------
+E-CONSULT TERMS (printed on every thread)
+------------------------------------------------------------
+1. An e-consult reply is advice to the requesting clinician based only on the question and the data supplied with the request. The reviewing specialist has not seen or examined the patient and has not reviewed the full record.
+2. The reply is a message to the requesting clinician. It is not a consultation note and does not establish a treating relationship between the specialist and the patient.
+3. The requesting clinician remains responsible for the patient's care, for deciding whether the advice applies, and for any orders.
+4. If the clinical picture changes or new results become available, the requesting clinician may submit a new e-consult or request a face-to-face referral.
+5. Questions about laboratory interference or specimen problems may be coordinated by Endocrinology with the laboratory (Laboratory Client Services, LAB-CSV, ext 7199).
+
+End of thread print.

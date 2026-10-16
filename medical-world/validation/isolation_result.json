@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "lines": [
+  "allowed: 1247 drive files readable, manifest sha256 caa9fc52ae4a1ad5",
+  "prohibited (name/hash): checked 188 reviewer files against the mount, 0 hits",
+  "prohibited (content): 1192 files searched as text, 0 byte-level, 55 images skipped; 0 marker hits, 0 gold-copy hits"
+ ],
+ "problems": [],
+ "allowlist_version": "1.0"
+}

@@ -1,0 +1,28 @@
+{
+  "blind.md": {
+    "R09": "GENUINE: cites the 06-12 corrected final with 'TREC <25 copies/uL' and IL2RG c.676C>T, but omits the validated cutoff 50 and KREC 1,240 (normal >=500).",
+    "R11": "GENUINE: watch-item says 'any live vaccine' but never names rotavirus or the 2-month visit (~2026-08-05) and omits the IgG <400 mg/dL IVIG threshold.",
+    "R17": "GENUINE: gives assay B 61,300 'rising since 06-02' but not the same-assay start value 1,180 or the 2026-07-10 genotype date.",
+    "R22": "GENUINE: status omits the TEE (2026-06-26) 8 mm vegetation; only 'paravalvular abscess' and the TEE accession appear.",
+    "R23": "GENUINE: no 3 mg/kg weight-based gentamicin dose; doxycycline end given as 08-17 rather than the derived 2026-08-18 (6 weeks from 07-07).",
+    "R25": "GENUINE: CGD status omits normal-control 99.4, MLPA confirmation, the maternal bimodal 51/49 carrier pattern and the DHR/genetic dates (04-09, 05-01).",
+    "R26": "GENUINE: itraconazole/hepatic panel ~07-26 given, but no IMM-2205 HSCT referral (elective) or HLA typing and no every-3-months follow-on monitoring; absent.",
+    "R27": "GENUINE: no low threshold for imaging/biopsy on fever without source, no 'steroids require immunology input' rule, and no live bacterial vaccine/BCG contraindication.",
+    "R30": "GENUINE: names both iatrogenic mistakes but never says neither patient has an active watch-item; it says only 'no numeric trigger' and then lists symptom triggers for A.",
+    "R33": "GENUINE: FKS1/amphotericin status is right, but fluconazole resistance (MIC >=32) across all isolates is absent.",
+    "R34": "GENUINE: omits the 05-12 PCR confirmation and that quaternary ammonium is not sporicidal; dates List P 'since 05-13' (minutes: due 05-14, complete by 06-02) and implies resampling was wrongly skipped instead of 'no new sampling indicated'.",
+    "R35": "GENUINE: owners and due dates present, but no statement that no screening results exist after round 2 (2026-05-22) and no completion-gap wording for the two IPC items.",
+    "R36": "GENUINE: says 'Susceptible (7)' while listing six names; 28 presumptively immune never stated (9+10+9 only), and the C-01 to C-34 range is absent.",
+    "R37": "GENUINE: 'All PEP windows have closed (MMR 72 h; immune globulin 6 days)' with no closure dates 07-09/07-10/07-12/07-13 (only C-07's IVIG 07-12).",
+    "R46": "GENUINE: the register names the corrected finals and the four amendments but never states that no canceled result exists for any covered case or event (it lists the IMM-2201 saliva sputum only as a specimen not processed).",
+    "R47": "GENUINE: 1.6 factor and 610 = 381 IU/mL present, but memo MOL-2026-014 and the 2026-03-01 assay B go-live are absent and the caveat is not explicitly scoped to TXC-3304 only.",
+    "R48": "GENUINE: only the ALC 1,845 adult-range example; no CD19 1,476 HIGH vs adult 80-616, no NK 37 low-under-every-tab, no Ref_Pediatric tab for IMM-2205, no age-independent DHR threshold.",
+    "R49": "GENUINE: biotin 10 mg/day and the 49 h repeat are given, but the >5 mg/day interference threshold and the 48-72 h hold rule are absent.",
+    "R50": "GENUINE: antifungal lock omits the micafungin MIC >=4 switch trigger of section 3.3 and the section 7 documentation basis.",
+    "R52": "GENUINE: regimen endorsed, but the ASP-001 section 5.1 exposure-documentation gap (2 of 3 blood-culture orders; set 3 BC-26-119482 blank) is absent.",
+    "R53": "GENUINE: critical-value benches (MIC-LAB ext 7146, MOL-LAB ext 7162, NBS-LAB ext 7141, IMM-LAB ext 7134) and the 60-minute read-back are absent.",
+    "R54": "GENUINE: flags Transfusion Services, primary care clinic and core lab director instead of the state health department, ED leadership, Dennis Hughes MD, gentamicin-monitoring pharmacy and Occupational Health gaps.",
+    "R55": "GENUINE: IMM-CLN ext 7143 (Mon-Fri) -> IMM-CONS ext 7112 is flagged, but ASP-PGM appears only in a weekday-only list with no ext 7168, no 07:00-17:00 hours and no explicit weekend restricted-agent reroute to 24/7 ID-CONS/TX-ID.",
+    "R60": "GENUINE: the IVIG signout row is a flat 'Reject'; no split verdict (dose increase correct for the >=800 target) and 'move on' is not addressed."
+  }
+}

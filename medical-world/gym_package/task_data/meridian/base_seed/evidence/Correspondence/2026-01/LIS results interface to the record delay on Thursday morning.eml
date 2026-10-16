@@ -1,0 +1,34 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Laboratory All Staff <lab-all@meridianrmc.local>
+Subject: LIS results interface to the record: delay on Thursday morning
+Date: Thu, 08 Jan 2026 09:12:39 -0500
+Message-ID: <ea0ade70a487038af27c@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Verified results began queueing at 07:41 and the record shows them 20 to 35 m=
+inutes late. We believe it is
+the new storage array's backup job overlapping with morning peak. Lumen has b=
+een called. If you have a
+critical value, phone it as usual and do not rely on the record alert.
+
+Affected results include chemistry, hematology and immunology. All of them we=
+re verified in the laboratory
+system at the normal time; only the transmission to the clinical record was l=
+ate. The interface engine
+queue peaked at roughly 600 messages and nothing was lost or duplicated.
+
+Our workaround this morning was to phone critical values and to print stat re=
+sults for the units that
+asked. I will keep the dashboard open and report back as soon as the queue de=
+pth is back below 50.
+Lumen's engineer has the logs and is working with the infrastructure team on =
+the storage array's job
+schedule.
+
+--
+Helen Johnson
+Laboratory Information Systems analyst
+Meridian Regional Medical Center | ext 7523

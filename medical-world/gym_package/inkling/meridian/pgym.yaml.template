@@ -1,0 +1,10 @@
+# Run the meridian gym. The Inkling environment id is supplied at deployment, never stored in the archive:
+#   WBTK_MERIDIAN_ENV_ID=<id> python3 release/startup.py --render-pgym     # writes pgym.yaml from this template
+#   cd gym_package/inkling/meridian && pgym run --attempts 1 --task-indices 0
+# `config:` and `tasks:` resolve inside this package (release/startup.py verifies it).
+run:
+  adapter: mcp-docker
+  gym_name: wbtk-meridian
+  config: config.yaml
+  tasks: tasks.jsonl
+  inkling_env_id: ${WBTK_MERIDIAN_ENV_ID}

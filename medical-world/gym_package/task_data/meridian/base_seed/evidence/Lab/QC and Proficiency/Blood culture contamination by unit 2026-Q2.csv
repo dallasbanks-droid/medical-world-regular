@@ -1,0 +1,73 @@
+period,unit,sets_drawn,line_draw_sets,peripheral_sets,mean_fill_ml,contaminated_sets,rate_pct,above_3pct,main_contaminant,comment
+2026-04 first half,Emergency Department,58,12,46,8.8,1,1.7,,Cutibacterium acnes,Float RN collecting on nights
+2026-04 first half,MICU,64,8,56,8.5,1,1.6,,Coagulase-negative staphylococcus,Line draws 22 percent of sets
+2026-04 first half,CVICU,24,2,22,8.0,1,4.2,Y,Coagulase-negative staphylococcus,Float RN collecting on nights
+2026-04 first half,2 North Med-Surg,26,5,21,8.9,1,3.8,Y,Coagulase-negative staphylococcus,
+2026-04 first half,2 South Med-Surg,20,3,17,8.7,0,0.0,,,Phlebotomy coverage gap noted
+2026-04 first half,3 East Oncology,8,1,7,8.4,0,0.0,,,
+2026-04 first half,4 East Transplant,17,3,14,8.1,1,5.9,Y,Cutibacterium acnes,
+2026-04 first half,4 West Cardiac Stepdown,27,3,24,7.4,0,0.0,,,
+2026-04 first half,5 North Pediatrics,31,3,28,8.8,1,3.2,Y,Bacillus species,Line draws 22 percent of sets
+2026-04 first half,PICU,12,2,10,8.9,0,0.0,,,
+2026-04 first half,NICU,24,4,20,8.9,1,4.2,Y,Corynebacterium species,Refresher completed this period
+2026-04 first half,Dialysis Unit,39,7,32,9.6,1,2.6,,Coagulase-negative staphylococcus,Float RN collecting on nights
+2026-04 second half,Emergency Department,15,5,10,8.4,1,6.7,Y,Cutibacterium acnes,
+2026-04 second half,MICU,16,1,15,7.7,0,0.0,,,
+2026-04 second half,CVICU,22,2,20,8.0,1,4.5,Y,Corynebacterium species,Phlebotomy coverage gap noted
+2026-04 second half,2 North Med-Surg,21,6,15,7.6,1,4.8,Y,Micrococcus species,Refresher completed this period
+2026-04 second half,2 South Med-Surg,40,10,30,9.0,1,2.5,,Micrococcus species,Diversion device in use
+2026-04 second half,3 East Oncology,17,4,13,8.9,0,0.0,,,Line draws 22 percent of sets
+2026-04 second half,4 East Transplant,25,4,21,7.5,0,0.0,,,Float RN collecting on nights
+2026-04 second half,4 West Cardiac Stepdown,19,4,15,7.8,0,0.0,,,
+2026-04 second half,5 North Pediatrics,27,5,22,9.1,1,3.7,Y,Bacillus species,
+2026-04 second half,PICU,33,10,23,9.1,0,0.0,,,Line draws 22 percent of sets
+2026-04 second half,NICU,21,5,16,8.2,0,0.0,,,Line draws 22 percent of sets
+2026-04 second half,Dialysis Unit,36,7,29,9.3,0,0.0,,,Phlebotomy coverage gap noted
+2026-05 first half,Emergency Department,84,13,71,8.9,2,2.4,,Viridans group streptococci,
+2026-05 first half,MICU,20,5,15,8.4,1,5.0,Y,Corynebacterium species,Float RN collecting on nights
+2026-05 first half,CVICU,9,1,8,8.8,0,0.0,,,
+2026-05 first half,2 North Med-Surg,13,2,11,8.5,0,0.0,,,Refresher completed this period
+2026-05 first half,2 South Med-Surg,26,5,21,7.9,1,3.8,Y,Bacillus species,Phlebotomy coverage gap noted
+2026-05 first half,3 East Oncology,30,5,25,8.0,1,3.3,Y,Cutibacterium acnes,Float RN collecting on nights
+2026-05 first half,4 East Transplant,19,3,16,7.7,0,0.0,,,
+2026-05 first half,4 West Cardiac Stepdown,16,3,13,9.0,0,0.0,,,
+2026-05 first half,5 North Pediatrics,13,4,9,7.8,0,0.0,,,Refresher completed this period
+2026-05 first half,PICU,6,2,4,8.5,0,0.0,,,Phlebotomy coverage gap noted
+2026-05 first half,NICU,19,4,15,7.6,1,5.3,Y,Cutibacterium acnes,Float RN collecting on nights
+2026-05 first half,Dialysis Unit,25,4,21,8.0,1,4.0,Y,Cutibacterium acnes,Line draws 22 percent of sets
+2026-05 second half,Emergency Department,17,3,14,9.4,0,0.0,,,
+2026-05 second half,MICU,36,5,31,9.5,0,0.0,,,
+2026-05 second half,CVICU,36,9,27,8.4,0,0.0,,,Line draws 22 percent of sets
+2026-05 second half,2 North Med-Surg,10,1,9,9.3,0,0.0,,,Refresher completed this period
+2026-05 second half,2 South Med-Surg,17,3,14,9.3,1,5.9,Y,Viridans group streptococci,
+2026-05 second half,3 East Oncology,24,5,19,8.4,0,0.0,,,Phlebotomy coverage gap noted
+2026-05 second half,4 East Transplant,6,1,5,8.1,0,0.0,,,Float RN collecting on nights
+2026-05 second half,4 West Cardiac Stepdown,30,6,24,8.9,1,3.3,Y,Bacillus species,Refresher completed this period
+2026-05 second half,5 North Pediatrics,16,1,15,8.9,0,0.0,,,Diversion device in use
+2026-05 second half,PICU,14,1,13,8.0,0,0.0,,,
+2026-05 second half,NICU,27,4,23,9.5,0,0.0,,,
+2026-05 second half,Dialysis Unit,38,4,34,8.5,0,0.0,,,Diversion device in use
+2026-06 first half,Emergency Department,71,19,52,9.3,1,1.4,,Coagulase-negative staphylococcus,Line draws 22 percent of sets
+2026-06 first half,MICU,36,5,31,8.9,0,0.0,,,Line draws 22 percent of sets
+2026-06 first half,CVICU,6,1,5,7.6,0,0.0,,,Refresher completed this period
+2026-06 first half,2 North Med-Surg,34,6,28,8.3,0,0.0,,,Float RN collecting on nights
+2026-06 first half,2 South Med-Surg,11,3,8,9.0,0,0.0,,,
+2026-06 first half,3 East Oncology,6,2,4,7.6,0,0.0,,,
+2026-06 first half,4 East Transplant,16,2,14,8.3,0,0.0,,,Refresher completed this period
+2026-06 first half,4 West Cardiac Stepdown,20,5,15,8.3,1,5.0,Y,Coagulase-negative staphylococcus,
+2026-06 first half,5 North Pediatrics,23,5,18,9.5,1,4.3,Y,Corynebacterium species,Diversion device in use
+2026-06 first half,PICU,8,2,6,8.0,0,0.0,,,Refresher completed this period
+2026-06 first half,NICU,12,4,8,9.3,0,0.0,,,
+2026-06 first half,Dialysis Unit,14,4,10,9.4,0,0.0,,,Refresher completed this period
+2026-06 second half,Emergency Department,28,4,24,8.3,1,3.6,Y,Cutibacterium acnes,Refresher completed this period
+2026-06 second half,MICU,24,7,17,8.4,0,0.0,,,Diversion device in use
+2026-06 second half,CVICU,25,5,20,9.0,1,4.0,Y,Micrococcus species,
+2026-06 second half,2 North Med-Surg,32,4,28,8.0,1,3.1,Y,Micrococcus species,Line draws 22 percent of sets
+2026-06 second half,2 South Med-Surg,11,2,9,7.5,0,0.0,,,Refresher completed this period
+2026-06 second half,3 East Oncology,23,3,20,8.8,0,0.0,,,Refresher completed this period
+2026-06 second half,4 East Transplant,9,1,8,7.9,0,0.0,,,
+2026-06 second half,4 West Cardiac Stepdown,6,1,5,8.8,0,0.0,,,Float RN collecting on nights
+2026-06 second half,5 North Pediatrics,11,3,8,8.2,0,0.0,,,Refresher completed this period
+2026-06 second half,PICU,7,2,5,8.0,0,0.0,,,
+2026-06 second half,NICU,28,3,25,8.4,0,0.0,,,Float RN collecting on nights
+2026-06 second half,Dialysis Unit,16,2,14,8.1,0,0.0,,,Line draws 22 percent of sets

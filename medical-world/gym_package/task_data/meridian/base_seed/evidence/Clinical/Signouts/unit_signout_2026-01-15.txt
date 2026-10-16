@@ -1,0 +1,31 @@
+SIGNOUT 2026-01-15 07:52 - medicine night float to day staff
+Units: 5 South Women's Health, 3 East, Outpatient clinic call-backs
+
+5 SOUTH WOMEN'S HEALTH
+- MRN 4959011, 94F, hip fracture, post-op day 1 from hemiarthroplasty. Pain well controlled with scheduled acetaminophen plus low-dose oxycodone. Hemoglobin 8.9 from 10.1, no bleeding, transfuse only below 7 or symptomatic per ortho/anesthesia. Enoxaparin renal dose.
+  - if she is more confused tonight, hold the oxycodone and look for other causes first
+  - family wants physical therapy early, ok per ortho
+
+3 EAST ONCOLOGY
+- No new fever. One chemo patient with grade 2 mucositis, magic mouthwash ordered. Nothing urgent.
+
+CLINIC CALL-BACKS (overnight messages)
+- MRN 4229776, 77F, immunology clinic patient, called about worsening cough 3 days. No fever. I advised same-day clinic visit; scheduler has it. If she cannot come, ED.
+- MRN 4537631, 35M, immunology clinic patient, asked whether to postpone his infusion because of a mild cold. Advised to call the infusion nurse line before coming; she will decide.
+
+Flu season notes: ED volume high, expect medicine admits 12 or more. Isolation rooms limited.
+
+OVERNIGHT EVENTS:
+- Flu season: ED saw 14 influenza A positives in the night, 3 admitted to medicine for hypoxia, all on droplet precautions and oseltamivir. One patient with hypoxia needed high-flow oxygen at 02:50.
+- 5 South: the 94 year old slept, no delirium on the night RN assessment, bladder scan 80 mL.
+- Behavioral Health 6 West called at 04:20 for a medical clearance question on a new admission; no acute issues.
+
+PENDING AT SIGNOUT:
+- Hemoglobin recheck on the hip fracture patient at 14:20, type and screen is current.
+- CXR on the admitted flu patients is back, read by radiology as no consolidation in two of three, third pending.
+- Respiratory pathogen panel for the high-flow patient pending; sent 03:05.
+- Physical therapy to see the 94 year old at about 10:40.
+
+BED STATUS: house at 97 percent, isolation rooms 8 of 9 in use. IPC and bed management are aware; cohorting where possible.
+
+Signout complete 07:52.

@@ -1,0 +1,66 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+Electronic Consultation (E-Consult) Message Thread
+Service: Cardiology e-consults (CARD-CON; e-consults reviewed Mon-Fri)
+Print of in-basket thread for the record, printed 2026-07-08 11:25
+
+E-consult number: EC-CAR-2026-0334
+Patient: MRN 4767430 | 40M
+Requesting service: Primary Care Clinic
+Specialty requested: Cardiology
+Request type: Question for specialist review (no visit requested)
+Request submitted: 2026-07-07 14:52
+Reply sent: 2026-07-08 10:47
+Thread status: Reply sent; e-consult closed by reviewer 2026-07-08 10:47
+
+------------------------------------------------------------
+MESSAGE 1  |  2026-07-07 14:52  |  From: Primary Care  |  To: Cardiology e-consult pool
+------------------------------------------------------------
+Clinical question:
+Is a 14 day ambulatory monitor showing short runs of atrial fibrillation and one 6 beat run of nonsustained ventricular tachycardia a reason to change management or to refer for an electrophysiology visit? He had a first episode of atrial fibrillation in October, was cardioverted, and has had a normal cardiac MRI. He is back to work and feeling well.
+
+Pertinent history entered by requester:
+40M with first episode atrial fibrillation 2025-10, converted with elective cardioversion, apixaban for 4 weeks then stopped per cardiology. Normal ejection fraction on echocardiogram and cardiac MRI (outside). Obstructive sleep apnea, now using CPAP most nights. BMI 31, down from 33 after changing job shifts and cutting out energy drinks. Nonsmoker since January. No syncope or presyncope. Occasional awareness of a skipped beat.
+
+Results entered by requester:
+14 day patch monitor (completed 2026-07-03): predominant sinus rhythm, mean heart rate 71, 2 episodes of atrial fibrillation lasting 11 minutes and 42 minutes (total burden 0.3 percent), 3,114 isolated ventricular ectopic beats (1.1 percent of beats), 1 run of nonsustained ventricular tachycardia of 6 beats at 168 per minute during a morning at work, no pauses longer than 2.4 seconds, symptom diary entries correlated with sinus rhythm and ectopy.
+Resting ECG today: sinus rhythm 66, normal intervals, QTc 418 ms.
+Blood pressure at home averaging 124/78.
+
+Data packet auto-attached by the e-consult template:
+- Problem list: atrial fibrillation (2025-10), obstructive sleep apnea, class 1 obesity
+- Active medications: metoprolol succinate 50 mg daily
+- Allergies: no known drug allergies
+- Most recent vitals: 2026-07-07 08:49, BP 122/76, HR 66, weight 100.4 kg
+- Template note: results from outside organizations are not auto-attached; requesters may type pertinent findings into the question.
+
+Urgency selected: routine (reply within 3 business days)
+
+------------------------------------------------------------
+MESSAGE 2  |  2026-07-07 15:03  |  System
+------------------------------------------------------------
+E-consult EC-CAR-2026-0334 queued to the Cardiology e-consult pool. Next review session: 2026-07-08 morning.
+
+------------------------------------------------------------
+MESSAGE 3  |  2026-07-08 10:47  |  From: Gregory Thompson MD (Cardiology e-consult reviewer)  |  To: Primary Care
+------------------------------------------------------------
+Reply:
+Thank you for the clear summary. In short: the findings are reassuring and I do not think an electrophysiology visit is needed at present. I would not change management today, with the two caveats below.
+
+1. Atrial fibrillation burden. Two brief episodes totalling about 53 minutes across 14 days (burden 0.3 percent) in a man with a structurally normal heart, well-treated risk factors and a first event that was clearly provoked is a low-burden pattern. The CHA2DS2-VASc score is 0 and there is no indication for chronic anticoagulation on the basis of these episodes alone. Please do not restart apixaban. If an episode ever exceeds 24 hours, if he develops hypertension, heart failure, diabetes, or a stroke symptom, we should revisit the question. Documented rhythm-directed therapy (antiarrhythmic or ablation) is not warranted at this burden because he is nearly asymptomatic.
+
+2. Nonsustained ventricular tachycardia. A single 6 beat run, with a rate of 168 and no symptoms, in a patient with a normal MRI without scar (no late gadolinium enhancement), normal ejection fraction, and a low ectopic burden of 1.1 percent, is most consistent with benign idiopathic ectopy. Premature ventricular contractions below 5 percent of beats do not generally cause cardiomyopathy. A high burden above 10 percent or a rising trend would prompt a repeat echocardiogram. Continue the beta-blocker, which is reasonable for both rhythms, and keep him on it until the next review.
+
+3. Triggers. The weight loss, CPAP adherence, and removal of energy drinks and alcohol have likely helped. Please keep reinforcing: continued CPAP, a goal weight below 95 kg, alcohol under 7 drinks a week, and avoiding stimulants. Check potassium and magnesium with his next labs, aiming for above 4.0 and 2.0 respectively; a thyroid test and fasting glucose would be reasonable to repeat annually.
+
+4. Suggested follow-up: a routine cardiology clinic visit in 12 months with an ECG, or earlier for sustained palpitations lasting more than 30 minutes, syncope or near-syncope, or chest pain. A repeat 14 day monitor is not needed before that unless symptoms change. Because of the family history of atrial flutter in his father, he can be reminded that the lifetime risk of recurrence is real and that he should present for evaluation if he feels a prolonged racing heartbeat.
+
+5. Exercise: no restriction. Regular moderate aerobic exercise is recommended and has been shown to reduce atrial fibrillation recurrence.
+
+Please send a new e-consult or request a visit if the monitor findings or symptoms change. This reply is based on the information entered and on the chart; it did not involve an examination of the patient.
+
+Gregory Thompson MD, Cardiology e-consult reviewer. Time spent on review: 17 minutes.
+
+------------------------------------------------------------
+MESSAGE 4  |  2026-07-08 10:47  |  System
+------------------------------------------------------------
+Reply sent to requester. E-consult closed by reviewer. Requesting clinician notified in the in-basket at 10:49. Patient not notified by this system; the primary care office will relay the advice at the next contact.

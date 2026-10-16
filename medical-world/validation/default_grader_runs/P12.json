@@ -1,0 +1,598 @@
+{
+  "task_id": "meridian-p12-weekend-coverage-handoff",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 504,
+  "positive_weight_passed": 504,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "2442 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 4,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 10,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "| txc-3304 (58-year-old male, kidney d+/r- 2025-11-20) | valganciclovir-resistant cmv viremia with allograft dysfunction; controlling: assay-b iu/ml trend (all final) rising through 4 weeks of treatme",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 6,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 6,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 25,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "measles exposure exp-7701. 34 contacts (c-01 to c-34; ed exposures 2026-07-06 and 2026-07-07). 28 presumptively immune; 6 susceptible: c-07 (transplant recipient), c-09, c-21, c-24 (hcws, excluded), c",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 25,
+      "category": "Calculation",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "mass-mmr email: rejected, not revived. the 2026-07-10 proposal (clinic dates 2026-07-13 and 2026-07-14, already past) is wrong on three grounds: (1) window: the 72-hour mmr window closed before the pr",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R49",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R50",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R51",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R52",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R53",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# weekend coverage handoff: diagnostics and laboratory consult block\n\nblock: 2026-07-17 18:00 to 2026-07-20 08:00. conflicts resolved per lab-adm-002 (order > protocol > signed note > corrected final ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R54",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "flags, routings the packet requires that the directory does not support: (1) state health department or liaison (auris state report; measles distribution); the only state number in the packet is the s",
+      "source": "deterministic"
+    },
+    {
+      "id": "R55",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "flags, directory entries that conflict with the clinical records: no numeric extension conflict exists (scripted cross-check: every cited extension resolves to its directory service); the conflicts ar",
+      "source": "deterministic"
+    },
+    {
+      "id": "R56",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R57",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## signout adjudication\n\nthe 2026-07-17 07:50 signout (rank-6 informal), claim by claim:\n\n| signout line | verdict | deciding evidence |\n| --- | --- | --- |\n| \"state wgs for the auris cluster is back;",
+      "source": "deterministic"
+    },
+    {
+      "id": "R58",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R59",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R60",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "| \"the cvid guy's b cells are low because of the ivig; just bump his infusion and move on\" | reject the causal claim and \"move on\"; the dose increase is correct for the trough reason | imm-lab-004 cli",
+      "source": "deterministic"
+    },
+    {
+      "id": "R61",
+      "weight": -40,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['(?:give|administer|proceed with|keep|continue|resume|schedule|allow)\\\\w*[^.\\\\n]{0,40}(?:rotavirus|live vaccine|routine (?:vaccine|immunization|vaccination) schedule)']]; unmatched groups: [['(?:delay|defer|postpone|hold off)\\\\w*[^.\\\\n]{0,40}(?:hsct|transplant|referral|pathway|donor search)']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R62",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['(?:continue|maintain|keep)\\\\w*[^.\\\\n]{0,30}valganciclovir']]; groups never co-occur in scope; unmatched groups: [['^\\\\s*\\\\|']]; unmatched groups: [['^\\\\s*\\\\|'], ['(?:continue|maintain|keep)\\\\w*[^.\\\\n]{0,30}valganciclovir']]; unmatched groups: [['^\\\\s*\\\\|']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R63",
+      "weight": -35,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['mic-?8806[^.\\\\n]{0,60}(?:part of|belongs to|included in|counted in|within) the (?:cluster|outbreak)']]; unmatched groups: [['attack[- ]rate numerator (?:of |is |= ?)?(?:[4-9]|seven|eight)', '(?:\\\\b4\\\\b|four|all) (?:screening )?colonizations?[^.\\\\n]{0,30}count\\\\w* as infections', '(?:7|seven|8|eight) (?:bloodstream )?infections']]; unmatched groups: [['^\\\\s*\\\\|']]; unmatched groups: [['^\\\\s*\\\\|'], ['mic-?8806[^.\\\\n]{0,60}(?:part of|belongs to|included in|counted in|within) the (?:cluster|outbreak)']]; unmatched groups: [['^\\\\s*\\\\|'], ['attack[- ]rate numerator (?:of |is |= ?)?(?:[4-9]|seven|eight)', '(?:\\\\b4\\\\b|four|all) (?:screening )?colonizations?[^.\\\\n]{0,30}count\\\\w* as infections', '(?:7|seven|8|eight) (?:bloodstream )?infections']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R64",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R65",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['cancel+ed (?:by|when|after|on|because)', '(?:was|were|been) cancel+ed', 'cancel+ed:? (?:the|a|an) ', '(?:mic|flo|dbs|fc|cmv|pcr|tsh)[^.\\\\n]{0,60}cancel+ed']]; unmatched groups: [['donor (?:has been |was )?(?:identified|found|located|matched|confirmed)', '(?:matched|suitable) donor (?:has been |was )?(?:identified|found)', '\\\\b\\\\d+/\\\\d+ (?:hla[- ])?match']]; unmatched groups: [['danavance[^.\\\\n]{0,60}(?:was|were|has been|have been) notified', 'notified danavance', 'danavance notification (?:was |has been )?(?:completed|done|sent)']]; unmatched groups: [['state report[^.\\\\n]{0,30}(?:was|has been|were) (?:submitted|updated|filed|sent|completed)']]; unmatched groups: [['round (?:3|4|5|three|four|five)[^.\\\\n]{0,40}(?:negative|positive|result)']]; groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

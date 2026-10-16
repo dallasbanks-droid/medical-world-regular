@@ -1,0 +1,49 @@
+BLOOD CULTURE INCUBATOR EVENT LOG EXPORT
+Instruments: BCI-1 (serial ending 4417), BCI-2 (serial ending 5108)
+Period: 2025-09-01 00:00 to 2025-09-30 21:59
+Exported by: Nancy Reed MLS   Export time: 2025-09-30 22:14
+
+DATE        TIME   INST   EVENT                              DETAIL
+2025-09-01  03:17  BCI-1  CELL_FAULT                         drawer B cell 14 reflectance out of range; cell disabled
+2025-09-01  07:41  BCI-1  USER_ACK                           Charles Foster MT(ASCP) acknowledged cell fault
+2025-09-02  16:38  BCI-2  LOAD_BATCH                         41 bottles scanned in 6 min; 2 barcode rereads, no faults
+2025-09-03  14:52  BCI-2  DOOR_OPEN_EXT                      drawer A open 4 min 12 s during load; temp dip 34.3 C, recovered 15:06
+2025-09-05  09:26  BCI-1  MAINT_MONTHLY                      air filter cleaned; drawer sensor test PASS
+2025-09-05  09:58  BCI-2  MAINT_MONTHLY                      air filter cleaned; drawer sensor test PASS
+2025-09-06  21:14  BCI-1  POSITIVE_UNLOAD_DELAY              positive bottle unloaded 22 min after flag; call placed 07 min later
+2025-09-08  22:43  BCI-2  ANOMALY_BOTTLE                     bottle loaded without barcode read; manual entry by Edward Hill MT(ASCP)
+2025-09-11  05:12  BCI-1  POSITIVE_UNLOAD_DELAY              positive bottle unloaded 38 min after flag (night staffing)
+2025-09-12  12:03  BCI-2  DOOR_OPEN_EXT                      drawer D open 2 min 51 s during bottle retrieval; temp 34.8 C minimum, recovered 12:09
+2025-09-13  08:57  BCI-1  USER_ACK                           Alexander Collins MT(ASCP) acknowledged load-rate advisory (28 bottles in 4 min)
+2025-09-14  16:27  BCI-2  TEMP_HIGH_WARN                     35.6 C for 9 min; cleared without action
+2025-09-15  08:19  BCI-1  CELL_ENABLE                        drawer B cell 14 re-enabled after vendor reflectance check (Gilapath)
+2025-09-17  11:34  BCI-1  SOFTWARE                           protocol table verified after LIS interface patch (Helen Johnson)
+2025-09-17  23:41  BCI-1  ANOMALY_BOTTLE                     bottle scan returned expired lot warning; bottle removed, replaced by fresh lot BTL-2641
+2025-09-19  02:56  BCI-2  POWER_EVENT                        UPS transfer 11 s during generator test; no data loss
+2025-09-20  07:08  BCI-2  TEMP_LOW_WARN                      34.4 C for 6 min after door seal check; cleared, no bottles affected
+2025-09-22  13:48  BCI-1  FALSE_POS                          bottle flagged, Gram stain no organisms, subculture NG at 48 h
+2025-09-24  15:46  BCI-1  SOFTWARE                           time sync with Helen Johnson server, offset 3 s corrected
+2025-09-24  19:07  BCI-2  FALSE_POS                          bottle flagged, Gram stain no organisms, subculture NG at 48 h
+2025-09-26  10:23  BCI-1  QC_THERMO_VERIFY                   reference probe 35.0 C, display 35.1 C, within tolerance
+2025-09-26  10:39  BCI-2  QC_THERMO_VERIFY                   reference probe 35.1 C, display 35.1 C, within tolerance
+2025-09-29  06:44  BCI-2  CELL_FAULT                         drawer C cell 3 disabled; bottle relocated to C 7
+
+CALL TIMES AND LOAD (month)
+Positive bottles flagged: BCI-1 131  BCI-2 132
+Median time to positivity, all organisms: 14.6 h  (aerobic 13.9 h, anaerobic 17.2 h)
+Positive bottles unloaded within 30 min of flag: 97 percent
+Bottle lot receipts passed: 4 of 4 (lots BTL-2641, BTL-2662, BTL-2670, BTL-2688)
+Instrument downtime: none
+Service calls opened with Gilapath Instrument Services: 1 (BCI-1 drawer B cell reflectance, closed 09-15)
+
+SUMMARY
+Bottles loaded: BCI-1 1,612  BCI-2 1,574
+Positive flags: 263   False positive flags: 2 (0.8 percent of flags)
+Cells disabled at month end: 1 (BCI-2 drawer C cell 3)
+Reviewed: Ashley Murphy MLS (initialed on printed copy)
+
+NOTES
+1. Cell faults are logged when the optical reflectance check fails; bottles are relocated and the cell stays disabled until the vendor re-checks it.
+2. FALSE_POS events are positive flags with no organisms on Gram stain and no growth on subculture at 48 hours. The monthly target is under 3 percent of flags.
+3. Event codes follow the instrument vendor's table; free-text details were entered at the bench.
+4. Log retained for 2 years on the laboratory network share and in the printed instrument binder.

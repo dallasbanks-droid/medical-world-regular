@@ -1,0 +1,517 @@
+{
+ "required": [
+  {
+   "file": "ID consult endocarditis MRN 4807283.pdf",
+   "source": "ID consult endocarditis MRN 4807283.pdf",
+   "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+   "weight": 535,
+   "role": "decision-relevant",
+   "aliases": [
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf",
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "TTE and TEE reports MRN 4807283.pdf",
+   "source": "TTE and TEE reports MRN 4807283.pdf",
+   "path": "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf",
+   "weight": 280,
+   "role": "decision-relevant",
+   "aliases": [
+    "EC-26-031204",
+    "ORD-5502-770",
+    "TTE and TEE reports MRN 4807283",
+    "TTE and TEE reports MRN 4807283.pdf",
+    "TTE and TEE reports MRN 4807283",
+    "TTE and TEE reports MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "Blood culture sets MRN 4807283.xlsx",
+   "source": "Blood culture sets MRN 4807283.xlsx",
+   "path": "Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx",
+   "weight": 190,
+   "role": "decision-relevant",
+   "aliases": [
+    "BC-26-119480",
+    "Blood culture sets MRN 4807283",
+    "Blood culture sets MRN 4807283.xlsx",
+    "ORD-5502-7701",
+    "Blood culture sets MRN 4807283",
+    "Blood culture sets MRN 4807283.xlsx"
+   ]
+  },
+  {
+   "file": "Medication history MRN 4807283.xlsx",
+   "source": "Medication history MRN 4807283.xlsx",
+   "path": "Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx",
+   "weight": 183,
+   "role": "decision-relevant",
+   "aliases": [
+    "Medication history MRN 4807283",
+    "Medication history MRN 4807283.xlsx",
+    "Medication history MRN 4807283",
+    "Medication history MRN 4807283.xlsx"
+   ]
+  },
+  {
+   "file": "Bartonella serology and PCR MRN 4807283.pdf",
+   "source": "Bartonella serology and PCR MRN 4807283.pdf",
+   "path": "Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf",
+   "weight": 170,
+   "role": "decision-relevant",
+   "aliases": [
+    "Bartonella serology and PCR MRN 4807283",
+    "Bartonella serology and PCR MRN 4807283.pdf",
+    "Bartonella serology and PCR MRN 4807283",
+    "Bartonella serology and PCR MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "source": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "weight": 95,
+   "role": "decision-relevant",
+   "aliases": [
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf"
+   ]
+  },
+  {
+   "file": "unit_signout_2026-07-17.txt",
+   "source": "unit_signout_2026-07-17.txt",
+   "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+   "weight": 10,
+   "role": "decision-relevant",
+   "aliases": [
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt",
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 10,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  }
+ ],
+ "supporting": [
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "role": "contextual",
+   "rationale": "Laboratory catalog (assay and method context, critical values, reference tabs); non-load-bearing texture for P5 but part of the assigned subset (P5 package-manifest.md).",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Antimicrobial Stewardship/ASP-001 v2.4.pdf",
+   "supersedes": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "version": "2.4",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-10.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-29.txt",
+   "aliases": [
+    "MRN 3523154",
+    "MRN 4353540",
+    "MRN 6191581",
+    "MRN 7460707"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-10-22.txt",
+   "aliases": [
+    "MRN 5431017",
+    "MRN 7453748"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-11-13.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3618642",
+    "MRN 4714675",
+    "MRN 5232985",
+    "MRN 8050996"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 5226625 2025-11-14.xlsx",
+   "aliases": [
+    "MRN 5226625"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR medication list MRN 4234064 2025-11-20.xlsx",
+   "aliases": [
+    "MRN 4234064"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-04.txt",
+   "aliases": [
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-27.txt",
+   "aliases": [
+    "MRN 3685037",
+    "MRN 4936795",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/CT abdomen and pelvis report RAD-2026-21014.pdf",
+   "aliases": [
+    "MRN 7116910"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-01-15.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 4537631",
+    "MRN 4959011"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-03.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 4353540",
+    "MRN 5431017",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/Renal and bladder ultrasound report RAD-2026-54125.pdf",
+   "aliases": [
+    "MRN 9285627"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-24.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 3914402",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 8045785"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-03-04.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/MR enterography report RAD-2026-97367.pdf",
+   "aliases": [
+    "MRN 8762806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-09.txt",
+   "aliases": [
+    "MRN 4714675",
+    "MRN 7453748",
+    "MRN 8050996",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 2183162 2026-04-13.xlsx",
+   "aliases": [
+    "CHEM-26-32566",
+    "MB-26-73137",
+    "MRN 2183162"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-30.txt",
+   "aliases": [
+    "MRN 4353540",
+    "MRN 4936795",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/MRI left knee report RAD-2026-40448.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-05-21.txt",
+   "aliases": [
+    "MRN 1117007",
+    "MRN 1857804",
+    "MRN 3523154",
+    "MRN 4768345",
+    "MRN 8329603",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/CT chest with contrast report RAD-2026-89152.pdf",
+   "aliases": [
+    "MRN 1139039"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-06-11.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 5431017",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-07-02.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 6191581",
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Nephrology consult MRN 5808931 postoperative AKI.pdf",
+   "aliases": [
+    "MRN 5808931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture PRELIMINARY BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Clinical pharmacy consult MRN 2570960 anticoagulation.pdf",
+   "aliases": [
+    "MRN 2570960"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HSV and enterovirus PCR CSF MRN 1712006.pdf",
+   "aliases": [
+    "MRN 1712006",
+    "ORD-2026-7833"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Urine culture MB-26-82890.pdf",
+   "aliases": [
+    "MB-26-82890",
+    "MRN 7431108"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Pediatric infectious diseases consult MRN 5868496 septic arthritis.pdf",
+   "aliases": [
+    "MB-26-51100",
+    "MB-26-80868",
+    "MRN 5868496"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Physical therapy consult MRN 8780828 after ACL reconstruction.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-81622 BC-26-31778 BC-26-13863.pdf",
+   "aliases": [
+    "BC-26-13863",
+    "BC-26-31778",
+    "BC-26-81622",
+    "MRN 3620806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus quantitative PCR MOL-26-34479.pdf",
+   "aliases": [
+    "MOL-26-34479",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus plasma trend MRN 9406858.xlsx",
+   "aliases": [
+    "MOL-26-34479",
+    "MOL-26-88803",
+    "MOL-26-97638",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/Echocardiogram report EC-26-415055.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Cardiology consult MRN 4232335 pericardial effusion after surgery.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MICU MRN 1292240 2026-07-12.xlsx",
+   "aliases": [
+    "MB-26-87953",
+    "MRN 1292240"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/Respiratory pathogen panel MOL-26-76339.pdf",
+   "aliases": [
+    "MOL-26-76339",
+    "MRN 7795455"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Yeast identification BC-26-31190.pdf",
+   "aliases": [
+    "BC-26-31190",
+    "MRN 9793695"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Genetic counseling consult MRN 1975777 hereditary cancer result disclosure.pdf",
+   "aliases": [
+    "MRN 1975777",
+    "ORD-2026-3978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Immunology follow-up MRN 5041734 CTLA4.pdf",
+   "aliases": [
+    "FC-2026-43544",
+    "FC-2026-68068",
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734",
+    "SER-2026-69990",
+    "SER-2026-76161",
+    "TDM-26-20893"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HBV DNA monitoring MRN 8326533.xlsx",
+   "aliases": [
+    "MRN 8326533",
+    "ORD-2026-6126",
+    "ORD-2026-8889"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Social work consult MRN 2004909 dialysis psychosocial assessment.pdf",
+   "aliases": [
+    "MRN 2004909"
+   ]
+  }
+ ]
+}

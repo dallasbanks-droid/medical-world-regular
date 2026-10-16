@@ -1,0 +1,32 @@
+From: Boeford Clinical Systems (Project manager)
+ <projects@boefordclinicalsystems.com>
+To: Helen Johnson <helen.johnson@meridianrmc.local>,
+ Donna Foster MLS <donna.foster@meridianrmc.local>,
+ Daniel Rogers MD <daniel.rogers@meridianrmc.local>
+Subject: LIS upgrade: kickoff and downtime planning
+Date: Wed, 04 Mar 2026 10:14:33 -0500
+Message-ID: <6cf4d06a7abfe9528211@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+X-Attachment-Names: Meridian LIS upgrade work plan v1.pdf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+Following the contract signature, here is the proposed outline for the Boefor=
+d LIS upgrade engagement at Meridian:
+
+- Discovery and interface inventory with your analyst team
+- Test environment build and interface verification
+- Mock cutover and end-user walkthroughs
+- Production cutover with a planned downtime window
+
+Our standard cutover window is a weekend overnight and lasts around 8 to 10 h=
+ours of read-only access. We would like to agree on the preferred weekend wit=
+h the laboratory directors early so the downtime procedures can be reviewed w=
+ith the clinical units. Could you propose two candidate weekends between mid-=
+May and mid-June?
+
+Best regards,
+Boeford Clinical Systems | Implementation Services

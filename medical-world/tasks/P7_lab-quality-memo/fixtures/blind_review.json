@@ -1,0 +1,13 @@
+{
+  "blind.md": {
+    "P7-R-03": "GENUINE: says 'Treat thyroid function as normal on current data' and bars antithyroid therapy, but never states that no further thyroid workup/testing is needed or that the case is closed.",
+    "P7-R-05": "GENUINE: explains biotin lowers TSH and raises FT4 ('neither value stands on its own') but never presents subclinical hyperthyroidism as the competing explanation of the single-specimen pattern; it opens with 'a biotin artifact, not evidence of hyperthyroidism'.",
+    "P7-R-17": "GENUINE: absent; no statement that the look-back/amendment is the remedy so no recall or repeat-draw campaign is needed.",
+    "P7-E-03": "GENUINE: 'The supplement list documents biotin 10 mg daily'; never says patient-reported.",
+    "P7-E-05": "GENUINE: 'ANA IFA screen and titer 1:80, speckled pattern'; HEp-2 substrate absent.",
+    "P7-E-14": "GENUINE: date and quote correct, but never states the e-consult was written before the interference workup/memo (only that the packet omitted supplements).",
+    "P7-C-01": "GENUINE: lists 'biotin 10 mg daily' and 'Biotin above 5 mg/day may falsely lower TSH' separately; never states that 10 mg exceeds the threshold.",
+    "P7-C-03": "GENUINE: no shift arithmetic; restates '+3.1 SD' and lists 37.7 as an observed value without (37.7-35.2)/0.8.",
+    "P7-R-19": "GENUINE: 'Ten of the eleven were released while the control was rejected or not yet run' is stated as fact; never called a deviation from the 1-3s hold rule."
+  }
+}

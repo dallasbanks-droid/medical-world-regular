@@ -1,0 +1,39 @@
+EMPLOYEE HEALTH SERVICE - WALK-IN CLINIC DAILY LOG
+Meridian Regional Medical Center, Employee Health office, hours Mon-Fri 07:00-15:30
+Staff are listed by role and department only. Names are held in the confidential employee health record.
+Nurse on duty: Carolyn Young RN (all four days)
+
+TUESDAY 2026-05-26
+07:12  RN, 4 West. Needlestick left index finger, clean needle from a flush syringe. Wound washed at the unit. Source: saline flush, no blood. Documented, no follow-up testing needed. Sharps device reviewed.
+07:48  Phlebotomist, Laboratory. Tdap booster given, left deltoid. Observed 15 minutes. No reaction.
+08:31  Respiratory therapist, MICU. Return-to-work after 4 days off, upper respiratory infection, afebrile 48 hours. Cleared with surgical mask on patient units through 2026-05-29.
+09:20  Unit clerk, Emergency Department. Hepatitis B dose 2 given. Dose 3 due 2026-10-26.
+10:05  Dietary aide. Rash on both hands after a new cleaning product. Contact dermatitis likely. Referred to the Employee Health physician for 2026-05-28.
+11:40  Environmental Services aide. Lower back strain while lifting a waste cart. Pain 5 of 10. Modified duty no lifting over 15 pounds for 5 days, ice, ibuprofen advised. Incident report completed.
+13:25  Surgical technologist. Pre-placement for the operating room: TB symptom screen negative, IGRA drawn. Hepatitis B anti-HBs result pending.
+14:52  RN, 5 South. Influenza vaccine declination form re-signed, annual review, mask rule explained.
+
+WEDNESDAY 2026-05-27
+07:05  Patient care technician, 2 South. Blood splash to the left eye from a specimen tube that popped open. Eye flushed 15 minutes at the eyewash station before arrival. Source patient testing ordered, consent obtained by the unit.
+07:28  Nursing student, 2 South. Immunization record review. Missing varicella documentation; titer drawn.
+09:14  Transporter. Fit test for N95 respirator, size medium. Passed on the first attempt. Card issued.
+10:22  Pharmacy technician. Sore throat and cough for 2 days, no fever. Advised to wear a mask, test at home, return call if worse.
+11:58  RN, MICU. Hepatitis B anti-HBs drawn, 6 weeks after dose 3.
+13:46  Physical therapist. Annual TB symptom screen completed, no symptoms.
+
+THURSDAY 2026-05-28
+07:20  RN, 3 East Oncology. Seen for source patient follow-up on a needlestick from 2026-05-14; 6 week HIV antigen/antibody negative.
+08:03  Dietary aide. Seen by the Employee Health physician for dermatitis of the hands. Avoidance plan for the cleaning product. Nitrile glove alternative offered. Return in 2 weeks.
+09:41  Resident physician. Exposure to a patient with pertussis symptoms without a mask in clinic. Infection Prevention contacted. Azithromycin prescribed per protocol, 5 days.
+10:57  Medical assistant, Immunology Clinic. Pre-placement physical, vision and hearing normal.
+13:33  Security officer. Seen after a scratch from a patient. Skin intact; wound washed; tetanus status current.
+
+FRIDAY 2026-05-29
+07:09  RN, Emergency Department. Flu-like symptoms, fever 38.6 C yesterday. Tested at the unit, influenza and COVID negative. Off work until fever free 24 hours.
+07:55  Case manager. Hepatitis B anti-HBs received, 148 mIU/mL, immune.
+09:12  Radiology technologist. Respirator medical questionnaire reviewed, no clearance issues.
+11:20  Patient care technician, 5 South. Return-to-work after surgery; restriction no lifting over 20 pounds for 3 weeks, form released to manager.
+13:02  Chaplain. Annual TB symptom screen completed, no symptoms.
+14:40  Student, respiratory therapy. Immunization record reviewed, complete.
+
+TOTAL FOR THE FOUR DAYS: 25 visits.

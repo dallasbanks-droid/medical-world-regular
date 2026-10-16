@@ -1,0 +1,30 @@
+SIGNOUT NIGHTS TO DAYS - 2026-05-21 07:43
+Night float resident. For 4 East, 3 East, Outpatient transplant and immunology clinics
+
+4 EAST TRANSPLANT
+- MRN 1857804, 33M, ANC recovered to 2.1, mycophenolate restarted at the home dose. Will repeat CBC Monday. Nothing tonight.
+- MRN 8769612, 32M, readmitted with fever 38.2 after discharge, cultures sent, empiric cefepime started 03:05. Elizabeth Walker MD spoken to at 03:20; they want a chest CT if any respiratory symptoms. Does not have any right now.
+
+3 EAST ONCOLOGY
+- MRN 3523154, 93F, still comfort measures. Slept. Family wants chaplain at 09:00. Consult placed.
+
+CLINIC CALL-BACKS
+- MRN 8329603, 19M, transplant clinic, called about missed morning dose of immunosuppression; I advised to take it now if within 6 hours and keep the evening dose; clinic nurse to confirm with Brandon Robinson RN.
+- MRN 4768345, 33M, transplant clinic, lab slip lost, will have repeat tacrolimus level drawn at 07:30 tomorrow.
+- MRN 1117007, 21M, transplant clinic, cough 2 days, afebrile; advised to come to clinic. Probably viral, a swab is reasonable.
+
+
+OVERNIGHT EVENTS:
+- 4 East: the readmission arrived at 02:40 from home by ED. Hemodynamics stable, SpO2 97% on room air, lungs clear, mild fatigue. A urinalysis, urine culture and respiratory viral swab were sent along with blood cultures.
+- 3 East: no new fevers. One patient with a skin rash after a new drug, nurse asked pharmacy to review the list.
+- Three clinic call-backs after 22:00 from transplant clinic patients, all listed above under CLINIC CALL-BACKS.
+
+PENDING AT SIGNOUT:
+- Blood cultures x2 on the readmitted 32 year old, sent 02:55, no growth at 5 h.
+- CBC with differential on 1857804 is Monday; stool for the other 4 East patient not needed.
+- Creatinine on the readmission 1.4, was 1.2 at discharge. Repeat at noon; renal function matters for the cefepime dose.
+- Tacrolimus level for 4768345 at 07:30 tomorrow as above.
+
+PHARMACY: transplant pharmacy has requested to be called before any change in tacrolimus brand or dose. Ten-minute call, no urgency overnight.
+
+Done 07:43.

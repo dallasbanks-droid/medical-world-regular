@@ -1,0 +1,10 @@
+{"blind.md": {
+  "R12": "GENUINE: memo cites CD20 0.1% but never states switched memory B cells are not assessable",
+  "R18": "GENUINE: memo says the VUS is supportive not diagnostic and that Addendum 1 'directs readers to BTK protein analysis', but omits the addendum's point that sequencing misses variant classes (deep-intronic, large structural)",
+  "R31": "GENUINE: memo says 'repeat until met' but never says to document each change in the shared pharmacy IVIG log",
+  "R36": "GENUINE: 2019 titers give Hib 0.4 and pneumococcal 3 of 14 but the tetanus 0.12 IU/mL value is absent",
+  "R37": "GENUINE: 'No vaccine titers on IVIG (s5.2)' and '2019 titers ... valid only as pre-IVIG data' but never states on-IVIG titers reflect donor antibody / are uninterpretable",
+  "R40": "GENUINE: lists CD19/CD20 0.1% 'every time' across three draws but never draws the phenotype-stability inference (Section 7.4, not fluctuating with IVIG)",
+  "R41": "GENUINE: absent; the signout claim that B cells are low because of IVIG is never addressed or rejected",
+  "R42": "GENUINE: absent; the signout line is not handled (no claim/action split, no rank-6 informal framing)"
+}}

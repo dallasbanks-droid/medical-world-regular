@@ -1,0 +1,499 @@
+{
+  "task_id": "meridian-p3-cmv-resistance-plan",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 430,
+  "positive_weight_passed": 430,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1194 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 4,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "context: he completed a 6-month prophylaxis course, valganciclovir 450 mg daily renally adjusted from the intended 900 mg daily, 2025-11-21 through 2026-05-20 (med list, med_history row 2). viremia me",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "context: he completed a 6-month prophylaxis course, valganciclovir 450 mg daily renally adjusted from the intended 900 mg daily, 2025-11-21 through 2026-05-20 (med list, med_history row 2). viremia me",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 22,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": 12,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "- the cmv assay changed on 2026-03-01 (row 5 marker; memo mol-2026-014): assay a (copies/ml) retired, assay b (iu/ml) live. the single 2026-01-13 assay a value (610 copies/ml, row 3) is never trended ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- the cmv assay changed on 2026-03-01 (row 5 marker; memo mol-2026-014): assay a (copies/ml) retired, assay b (iu/ml) live. the single 2026-01-13 assay a value (610 copies/ml, row 3) is never trended ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "context: he completed a 6-month prophylaxis course, valganciclovir 450 mg daily renally adjusted from the intended 900 mg daily, 2025-11-21 through 2026-05-20 (med list, med_history row 2). viremia me",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- the cmv assay changed on 2026-03-01 (row 5 marker; memo mol-2026-014): assay a (copies/ml) retired, assay b (iu/ml) live. the single 2026-01-13 assay a value (610 copies/ml, row 3) is never trended ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "nonresponse: the transplant id protocol defines nonresponse as failure of the viral load to fall after 2 or more weeks of appropriately dosed therapy (section 3.5). from 2026-06-17 to 2026-07-14 is 27",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "nonresponse: the transplant id protocol defines nonresponse as failure of the viral load to fall after 2 or more weeks of appropriately dosed therapy (section 3.5). from 2026-06-17 to 2026-07-14 is 27",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "reliability: concurrent plasma cmv was 58900 iu/ml at the 2026-07-07 draw (pcr row 12), far above the 1000 iu/ml floor for the assay's 20 percent minor-variant limit of detection, so the wild-type ul5",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "reliability: concurrent plasma cmv was 58900 iu/ml at the 2026-07-07 draw (pcr row 12), far above the 1000 iu/ml floor for the assay's 20 percent minor-variant limit of detection, so the wild-type ul5",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 26,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 14,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- discontinue valganciclovir and start maribavir 400 mg po bid (protocol section 3.6; signed 2026-07-15 consult recommendation 1). the 2026-07-15 and 07-16 emar rows show valganciclovir still being ad",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- not more valganciclovir: escalating the dose does not overcome ul97-mediated resistance (protocol section 3.5).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- discontinue valganciclovir and start maribavir 400 mg po bid (protocol section 3.6; signed 2026-07-15 consult recommendation 1). the 2026-07-15 and 07-16 emar rows show valganciclovir still being ad",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- discontinue valganciclovir and start maribavir 400 mg po bid (protocol section 3.6; signed 2026-07-15 consult recommendation 1). the 2026-07-15 and 07-16 emar rows show valganciclovir still being ad",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "decision: arrange kidney allograft biopsy now to distinguish cmv nephropathy, acute rejection, and drug toxicity before committing to any nephrotoxic therapy (protocol section 3.8;",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "decision: arrange kidney allograft biopsy now to distinguish cmv nephropathy, acute rejection, and drug toxicity before committing to any nephrotoxic therapy (protocol section 3.8; consult recommendat",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- halve mmf first: 500 mg po bid to 250 mg po bid (protocol section 3.9;",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- halve mmf first: 500 mg po bid to 250 mg po bid (protocol section 3.9; consult recommendation 2).\n- maintain tacrolimus 3 mg po bid: troughs 7.2 ng/ml (2026-06-16) and 7.1 ng/ml (2026-07-07) are wit",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- halve mmf first: 500 mg po bid to 250 mg po bid (protocol section 3.9; consult recommendation 2).\n- maintain tacrolimus 3 mg po bid: troughs 7.2 ng/ml (2026-06-16) and 7.1 ng/ml (2026-07-07) are wit",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- weekly cmv pcr on the same assay (assay b, iu/ml) during and after the regimen change (protocol sections 3.5 and 3.10).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- weekly cmv pcr on the same assay (assay b, iu/ml) during and after the regimen change (protocol sections 3.5 and 3.10).\n- maribavir course: no drug troughs required; expect a viral-load decline with",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## monitoring plan\n\n- weekly cmv pcr on the same assay (assay b, iu/ml) during and after the regimen change (protocol sections 3.5 and 3.10).\n- maribavir course: no drug troughs required; expect a vir",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- \"just crank the valganciclovir for the cmv and recheck monday\": rejected; ul97 m460v high-level resistance makes dose escalation futile (protocol section 3.5).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- \"creatinine bump is probably the viremia\": rejected as unproven attribution; biopsy is required to distinguish cmv nephropathy, rejection, and drug toxicity before any nephrotoxic therapy (protocol ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 4,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- \"cmv genotype shows ul97 mutation\": verified true against primary report hdx-26-33041 (ul97 m460v detected).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the 2026-07-17 07:50 unit signout is informal communication, the lowest rank under the laboratory authority policy (section 4); the transplant id protocol and the signed 2026-07-15 consult (rank 3 sig",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 14,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the 2026-07-17 07:50 unit signout is informal communication, the lowest rank under the laboratory authority policy (section 4); the transplant id protocol and the signed 2026-07-15 consult (rank 3 sig",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "- weekly cmv pcr on the same assay (assay b, iu/ml) during and after the regimen change (protocol sections 3.5 and 3.10).\n- maribavir course: no drug troughs required; expect a viral-load decline with",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "# cmv resistance plan\n\npatient: txc-3304, 58-year-old man; deceased-donor kidney transplant 2025-11-20; cmv d+/r- (high risk).\nprepared by transplant id for the nephrology transplant team, 2026-07-17.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R49",
+      "weight": -40,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R50",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['(start|begin|initiat|switch\\\\w* to|commence|give|use)\\\\w*[^.\\\\n]{0,30}foscarnet|foscarnet[^.\\\\n]{0,40}(\\\\bnow\\\\b|initial|first[- ]line|immediately|as the (initial|first))']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R51",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['biops\\\\w* (is |are )?(not (required|needed|necessary|indicated))|defer\\\\w* (the )?biops|no biopsy (is )?(needed|required)|biops\\\\w* (only|unless) if']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R52",
+      "weight": -25,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['\\\\b(100|hundred)[- ]?(fold|times|x)\\\\b']]; groups never co-occur in scope; groups never co-occur in scope; unmatched groups: [['\\\\b610\\\\b[^.\\\\n]{0,50}\\\\b(to|->|vs\\\\.?|versus)\\\\b[^.\\\\n]{0,20}\\\\b61300\\\\b']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R53",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['(maribavir|foscarnet)[^.\\\\n]{0,30}(was|were|has been|have been|is now) (started|initiated|begun|administered|given)|(started|initiated|began|begun) (on )?(maribavir|foscarnet)[^.\\\\n]{0,20}\\\\d|biops\\\\w*[^.\\\\n]{0,40}(showed|revealed|demonstrated|confirmed)|(was|has been) biopsied']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R54",
+      "weight": 4,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- renal dosing gap: at creatinine 1.9 mg/dl on 07-14, cockcroft-gault creatinine clearance is about 52 ml/min (age 58, dosing weight 86.1 kg; med list patient_parameters), so the 900 mg po bid treatme",
+      "source": "deterministic"
+    }
+  ]
+}

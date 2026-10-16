@@ -1,0 +1,33 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Sarah Allen MLS <sarah.allen@meridianrmc.local>,
+ Donna Foster MLS <donna.foster@meridianrmc.local>,
+ Paul Miller MLS <paul.miller@meridianrmc.local>
+Subject: RE: post-cutover issues, reference range display
+Date: Tue, 07 Jul 2026 10:58:22 -0400
+Message-ID: <5931fd3681ae3b6643bb@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Lumen released the configuration fix for the cumulative report reference rang=
+e display last night. I checked three test patients in the test environment a=
+nd the range now follows the current result. Please spot check a couple of re=
+al reports today and tell me if you still see the old behavior.
+
+The fix was released to the production environment at 22:15 and the interface=
+ was restarted afterwards. The change updates the way the report picks up the=
+ reference range, using the range associated with the result date instead of =
+the first result in the listing. I did not need to change any of the analyte =
+definitions.
+
+For your spot checks, please select reports with at least three results acros=
+s different dates, especially for tests where the range is age dependent. If =
+any report still shows the old range, send me the accession number and a scre=
+enshot and I will pass them to the vendor. I also asked the vendor to confirm=
+ that the fix will survive the next software update.
+
+Regards,
+Helen Johnson
+Laboratory Information Systems analyst, ext 7523
+Meridian Regional Medical Center

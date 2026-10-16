@@ -1,0 +1,50 @@
+MERIDIAN RMC - LABORATORY INFORMATION SYSTEM
+CHANGE CONTROL LOG - EXPORT       Period: 2025-10-01 to 2025-12-29
+Exported by Helen Johnson on 2025-12-30 16:08      Records: 11      Vendor: Boeford Clinical Systems (LIS vendor)
+Status key: IMP = implemented, VAL = validation signed, BKO = backed out, DEF = deferred
+
+CHG-25-0388  2025-10-03 06:12  TYPE: build      PRIORITY: routine
+  REQ: Paul Miller MLS   IMPL: Helen Johnson   VAL: Donna Foster MLS 2025-10-06   STATUS: IMP
+  Add 3 new comment codes for hemolysis index grades on core chemistry panel; no change to reportable ranges.
+
+CHG-25-0391  2025-10-09 05:47  TYPE: interface  PRIORITY: routine
+  REQ: Janet Lee    IMPL: Helen Johnson   VAL: Janet Lee 2025-10-09   STATUS: IMP
+  Outbound label printer mapping moved from central processing printer 2 to printer 4 after hardware swap.
+
+CHG-25-0395  2025-10-21 21:36  TYPE: patch      PRIORITY: urgent
+  REQ: Helen Johnson   IMPL: Helen Johnson   VAL: Donna Foster MLS 2025-10-22   STATUS: IMP
+  Vendor hotfix for specimen-receipt timestamp rounding (seconds were truncated rather than carried). Affected receipt times in the window 10-14 to 10-21 are listed in the attachment kept with this record; no result values changed.
+
+CHG-25-0402  2025-11-04 06:03  TYPE: build      PRIORITY: routine
+  REQ: Sarah Allen MLS   IMPL: Helen Johnson   VAL: Sarah Allen MLS 2025-11-07   STATUS: IMP
+  Rename order-entry display text for two serology tests to match the lab catalog wording. Test codes unchanged.
+
+CHG-25-0407  2025-11-12 07:14  TYPE: build      PRIORITY: routine
+  REQ: Ashley Murphy MLS   IMPL: Helen Johnson   VAL: Lisa Brown MD 2025-11-14   STATUS: IMP
+  Culture worklist sort order: oldest unread first within each priority class. Requested after bench feedback.
+
+CHG-25-0411  2025-11-19 22:05  TYPE: patch      PRIORITY: routine
+  REQ: Helen Johnson   IMPL: vendor remote session   VAL: -   STATUS: BKO
+  Reporting module patch 7.4.2 backed out at 23:41 after cumulative-report page break error on test print. Re-scheduled as CHG-25-0419.
+
+CHG-25-0419  2025-12-03 05:52  TYPE: patch      PRIORITY: routine
+  REQ: Helen Johnson   IMPL: vendor remote session   VAL: Donna Foster MLS 2025-12-05   STATUS: IMP
+  Reporting module patch 7.4.3 (replaces 7.4.2). Cumulative report layout verified on 12 sample patients across all sections.
+
+CHG-25-0423  2025-12-08 06:29  TYPE: access      PRIORITY: routine
+  REQ: Karen Gray    IMPL: Helen Johnson   VAL: -   STATUS: IMP
+  Read-only role created for HIM release-of-information staff. Quarterly access review due March.
+
+CHG-25-0428  2025-12-11 14:18  TYPE: build      PRIORITY: low
+  REQ: Joseph Green MLS    IMPL: Helen Johnson   VAL: Joseph Green MLS 2025-12-12   STATUS: IMP
+  Blood Bank product-expiry alert moved to 6 hours before expiry (was 4).
+
+CHG-25-0431  2025-12-16 06:41  TYPE: interface  PRIORITY: routine
+  REQ: Helen Johnson   IMPL: Helen Johnson   VAL: -   STATUS: DEF
+  Request to add second ADT feed endpoint. Deferred by hospital IT until the network segmentation work completes.
+
+CHG-25-0437  2025-12-22 05:33  TYPE: build      PRIORITY: routine
+  REQ: LAB-CSV   IMPL: Helen Johnson   VAL: LAB-CSV 2025-12-23   STATUS: IMP
+  Client services call-log category list extended (courier delay, label mismatch, add-on request).
+
+-- end of export --

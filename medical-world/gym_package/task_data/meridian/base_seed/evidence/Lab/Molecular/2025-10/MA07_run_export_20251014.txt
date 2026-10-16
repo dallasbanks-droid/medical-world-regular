@@ -1,0 +1,85 @@
+INSTRUMENT RUN EXPORT
+Analyzer ID ........ MA-07 (quantitative PCR, bench 2)
+Software ........... v4.11.2
+Run ID ............. MA07-251014-02
+Run started ........ 2025-10-14 13:08
+Run completed ...... 2025-10-14 15:41
+Operator ........... TECH 07
+Assay .............. CMV DNA QUANT (copies/mL)
+Extraction lot ..... XK-25-0911   expires 2026-03-31
+Master mix lot ..... MM-25-1187   expires 2026-01-15
+Calibrator lot ..... CAL-CMV-2508
+
+STD CURVE
+  slope -3.36   intercept 39.82   R2 0.9981   efficiency 98.4%   PASS
+
+CONTROLS
+  POS
+  pos   ctrl   level     target_cp_mL   measured_cp_mL   log_diff   status
+  A1    NEG    -         ND             ND               -          PASS
+  A2    LOW    2.9 log   794            871              +0.04      PASS
+  A3    HIGH   5.1 log   125,900        117,200          -0.03      PASS
+  IC    all wells within Ct window 26.0 to 31.5                     PASS
+
+SAMPLES (24)
+  pos   sample_id       ct_target   ct_ic   result_cp_mL     flag
+  B1    25-1014-0412    ND          28.4    Not detected
+  B2    25-1014-0419    ND          28.7    Not detected
+  B3    25-1014-0423    35.62       28.1    <200 Detected    BLQ
+  B4    25-1014-0428    ND          28.9    Not detected
+  B5    25-1014-0431    31.07       28.3    2,140
+  B6    25-1014-0436    ND          29.1    Not detected
+  B7    25-1014-0440    ND          28.6    Not detected
+  B8    25-1014-0447    27.88       28.2    19,310
+  C1    25-1014-0451    ND          28.8    Not detected
+  C2    25-1014-0455    ND          30.2    Not detected
+  C3    25-1014-0458    ND          ---     INVALID          IC FAIL, re-extract
+  C4    25-1014-0463    33.94       28.5    310
+  C5    25-1014-0467    ND          28.4    Not detected
+  C6    25-1014-0471    ND          28.7    Not detected
+  C7    25-1014-0476    ND          28.0    Not detected
+  C8    25-1014-0482    29.41       28.6    6,580
+  D1    25-1014-0485    ND          28.9    Not detected
+  D2    25-1014-0489    ND          29.0    Not detected
+  D3    25-1014-0494    36.88       28.2    <200 Detected    BLQ
+  D4    25-1014-0497    ND          28.6    Not detected
+  D5    25-1014-0502    ND          28.4    Not detected
+  D6    25-1014-0506    ND          28.3    Not detected
+  D7    25-1014-0511    24.12       28.7    241,600          CRITICAL >100,000 call required
+  D8    25-1014-0515    ND          28.5    Not detected
+
+SUMMARY  valid 23  invalid 1  detected 7  critical 1
+Export written 2025-10-14 15:47 by TECH 07. Reviewed MOL-LAB 2025-10-14 16:49.
+
+RUN NOTES
+  C3  25-1014-0458  internal control not acquired (no IC amplification in well); extraction
+                    suspected incomplete. Re-extracted from original aliquot, same cartridge lot.
+                    Repeat queued for the 16:20 batch, run MA07-251014-03; result will post to LIS.
+  D7  25-1014-0511  241,600 copies/mL. Above critical limit (100,000). Call to ordering unit logged
+                    in LIS by MOL-LAB 15:44 with read-back; second technologist confirmed amplification
+                    curve shape before release.
+  B3, D3            below the lower limit of quantitation, reported as <200 Detected.
+
+INSTRUMENT CHECKS (start of run)
+  thermal block uniformity check     PASS   max delta 0.31 C across 96 wells
+  optical read, FAM and HEX          PASS   signal 98.7 percent and 99.2 percent of reference
+  extraction deck cleaned            2025-10-14 12:41   UV cycle 30 min complete
+  last preventive maintenance        2025-09-18   next due 2026-03-18
+  last calibration of block          2025-09-18   in tolerance
+  consumable lots                    plates PL-2509-44   seals SL-2508-19   tips TP-2510-03
+  reagent storage at start           master mix 4.1 C   controls minus 20.3 C   freezer alarm armed
+
+CONTROL TREND (last 6 runs on MA-07, CMV quant, log difference from target)
+  run              date         LOW      HIGH
+  MA07-251007-01   2025-10-07   +0.02    -0.05
+  MA07-251008-02   2025-10-08   -0.07    +0.01
+  MA07-251009-01   2025-10-09   +0.05    +0.04
+  MA07-251010-02   2025-10-10   +0.01    -0.02
+  MA07-251013-01   2025-10-13   -0.03    +0.06
+  MA07-251014-02   2025-10-14   +0.04    -0.03
+  rule violations in window: none     mean difference LOW +0.01  HIGH +0.00
+
+LIS TRANSFER
+  results transmitted 15:44 (22 of 23 valid), 1 held pending re-extraction
+  interface acknowledgment received 15:45   no rejects   autoverification off for CMV quant
+  worklist closed 15:51 by TECH 07

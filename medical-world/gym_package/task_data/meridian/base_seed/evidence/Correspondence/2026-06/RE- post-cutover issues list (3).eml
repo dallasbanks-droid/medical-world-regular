@@ -1,0 +1,58 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Sarah Allen MLS <sarah.allen@meridianrmc.local>
+Cc: Donna Foster MLS <donna.foster@meridianrmc.local>
+Subject: RE: post-cutover issues list
+Date: Thu, 25 Jun 2026 09:19:58 -0400
+Message-ID: <c2176b48c275d9c147a2@meridianrmc.local>
+In-Reply-To: <c57710ad0204d6eeeee1@meridianrmc.local>
+References: <3f81a6d99dc3c597cdb0@meridianrmc.local>
+ <c57710ad0204d6eeeee1@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Lumen confirms a configuration fix for numbers 1 and 2 will be released next =
+week. Number 3 is cosmetic and will wait for the next patch.
+
+Regards,
+Helen Johnson
+Laboratory Information Systems analyst, ext 7523
+Meridian Regional Medical Center
+
+On Tue, 23 Jun 2026 16:33, Helen Johnson <helen.johnson@meridianrmc.local> wr=
+ote:
+> Logged all three. Number 2 is rated high priority and Lumen believes it is =
+a configuration setting. I will tell you when a fix is scheduled; in the mean=
+time please remind staff to check the reference range printed on each individ=
+ual report.
+>
+> Regards,
+> Helen Johnson
+> Laboratory Information Systems analyst, ext 7523
+> Meridian Regional Medical Center
+>
+> On Tue, 23 Jun 2026 14:07, Sarah Allen MLS <sarah.allen@meridianrmc.local> =
+wrote:
+> > Immunology issues since the cutover: (1) the flow report template drops t=
+he footnote line, (2) cumulative reports show the reference range from the fi=
+rst result rather than the current one, (3) one analyte name displays in capi=
+tals. None of these is urgent but number 2 could confuse a reader. Can you lo=
+g them with Lumen?
+> >
+> > For the second item, I have two examples from the week, with the report d=
+ates and the analyte, and I can send screenshots. The reference range printed=
+ on the cumulative report belongs to the first result in the list. The indivi=
+dual result reports show the correct range, so the problem seems limited to t=
+hat layout.
+> >
+> > For the first item, the footnote carries the statement that the analysis =
+was performed on a lysed whole blood sample. Without it, a reader may not und=
+erstand the context. The third item is cosmetic but the analyte name should m=
+atch the printed test directory. I will send the screenshots as soon as you c=
+onfirm you have a ticket number.
+> >
+> > Regards,
+> > Sarah Allen MLS
+> > Clinical Immunology Laboratory (supervisor), ext 7419
+> > Meridian Regional Medical Center

@@ -1,0 +1,436 @@
+{
+ "required": [
+  {
+   "file": "Immunology consult MRN 2866580 2026-07-12.pdf",
+   "source": "Immunology consult MRN 2866580 2026-07-12.pdf",
+   "path": "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf",
+   "weight": 236,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunology consult MRN 2866580 2026-07-12",
+    "Immunology consult MRN 2866580 2026-07-12.pdf",
+    "Immunology consult MRN 2866580 2026-07-12",
+    "Immunology consult MRN 2866580 2026-07-12.pdf"
+   ]
+  },
+  {
+   "file": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "source": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "path": "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "weight": 190,
+   "role": "decision-relevant",
+   "aliases": [
+    "FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+    "Neutrophil oxidative burst DHR FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HX-26-05841 CYBB.pdf",
+   "source": "Abbodyne report HX-26-05841 CYBB.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf",
+   "weight": 157,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HX-26-05841 CYBB",
+    "Abbodyne report HX-26-05841 CYBB.pdf",
+    "HX-26-05841",
+    "HX-26-05902",
+    "Abbodyne report HX-26-05841 CYBB",
+    "Abbodyne report HX-26-05841 CYBB.pdf"
+   ]
+  },
+  {
+   "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "source": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "weight": 149,
+   "role": "decision-relevant",
+   "aliases": [
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf"
+   ]
+  },
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "weight": 77,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  },
+  {
+   "file": "Microbiology infection history MRN 2866580.xlsx",
+   "source": "Microbiology infection history MRN 2866580.xlsx",
+   "path": "Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx",
+   "weight": 65,
+   "role": "decision-relevant",
+   "aliases": [
+    "Microbiology infection history MRN 2866580",
+    "Microbiology infection history MRN 2866580.xlsx",
+    "Microbiology infection history MRN 2866580",
+    "Microbiology infection history MRN 2866580.xlsx"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 16,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Clinical Immunology/IMM-LAB-004 v1.8.pdf",
+   "supersedes": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "version": "1.8",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-26703 TNFRSF13B.pdf",
+   "aliases": [
+    "HDX-26-26703",
+    "MRN 1402107"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/RE_ Abbodyne pending send-outs January.eml",
+   "aliases": [
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-53907",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-30777 NFKB1.pdf",
+   "aliases": [
+    "HDX-26-30777",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-53907 hyper-IgE panel.pdf",
+   "aliases": [
+    "HDX-26-53907",
+    "MRN 1581232"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-39698 SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-32454 PID panel.pdf",
+   "aliases": [
+    "HDX-26-32454",
+    "MRN 6650722"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-76751 hypogammaglobulinemia panel.pdf",
+   "aliases": [
+    "HDX-26-76751",
+    "MRN 1208721"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-73866 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-73866",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-64803 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-64803",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-57773 CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne send-out tracking log 2026H1.xlsx",
+   "aliases": [
+    "HDX-26-22918",
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-32454",
+    "HDX-26-39698",
+    "HDX-26-53907",
+    "HDX-26-57773",
+    "HDX-26-64803",
+    "HDX-26-73866",
+    "HDX-26-76751",
+    "HDX-26-93020",
+    "MRN 1208721",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 2449795",
+    "MRN 5041734",
+    "MRN 6650722",
+    "MRN 9459488",
+    "MRN 9748357",
+    "SER-2026-38254",
+    "SER-2026-98262"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/June send-out reconciliation - Abbodyne.eml",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Complement and cryoglobulin log 2026-06.xlsx",
+   "aliases": [
+    "MRN 1675246",
+    "MRN 2662869",
+    "MRN 2942049",
+    "MRN 4049002",
+    "MRN 6014479",
+    "MRN 6387852",
+    "MRN 7023947",
+    "MRN 7088370",
+    "MRN 8246357",
+    "MRN 8326533",
+    "ORD-2026-2306",
+    "ORD-2026-2364",
+    "ORD-2026-3545",
+    "ORD-2026-5474",
+    "ORD-2026-6233",
+    "ORD-2026-6307",
+    "ORD-2026-7127",
+    "ORD-2026-7282",
+    "ORD-2026-7706",
+    "ORD-2026-7788",
+    "ORD-2026-7985",
+    "ORD-2026-9171",
+    "ORD-2026-9848"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Nephrology consult MRN 5808931 postoperative AKI.pdf",
+   "aliases": [
+    "MRN 5808931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture PRELIMINARY BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Clinical pharmacy consult MRN 2570960 anticoagulation.pdf",
+   "aliases": [
+    "MRN 2570960"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-93020 familial CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Urine culture MB-26-82890.pdf",
+   "aliases": [
+    "MB-26-82890",
+    "MRN 7431108"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Pediatric infectious diseases consult MRN 5868496 septic arthritis.pdf",
+   "aliases": [
+    "MB-26-51100",
+    "MB-26-80868",
+    "MRN 5868496"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Serum protein electrophoresis and immunofixation MRN 6014479.pdf",
+   "aliases": [
+    "MRN 6014479",
+    "ORD-2026-6250"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Physical therapy consult MRN 8780828 after ACL reconstruction.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-81622 BC-26-31778 BC-26-13863.pdf",
+   "aliases": [
+    "BC-26-13863",
+    "BC-26-31778",
+    "BC-26-81622",
+    "MRN 3620806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Cardiology consult MRN 4232335 pericardial effusion after surgery.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Streptococcal antibodies ASO and anti-DNase B MRN 8246357.pdf",
+   "aliases": [
+    "MRN 8246357",
+    "ORD-2026-7877"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Yeast identification BC-26-31190.pdf",
+   "aliases": [
+    "BC-26-31190",
+    "MRN 9793695"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Genetic counseling consult MRN 1975777 hereditary cancer result disclosure.pdf",
+   "aliases": [
+    "MRN 1975777",
+    "ORD-2026-3978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Latex-specific IgE MRN 2235279.pdf",
+   "aliases": [
+    "MRN 2235279",
+    "ORD-2026-7244"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Immunology follow-up MRN 5041734 CTLA4.pdf",
+   "aliases": [
+    "FC-2026-43544",
+    "FC-2026-68068",
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734",
+    "SER-2026-69990",
+    "SER-2026-76161",
+    "TDM-26-20893"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/IgG trough log - infusion clinic 2026-H1.xlsx",
+   "aliases": [
+    "MRN 1402107",
+    "MRN 5041734",
+    "MRN 8087179",
+    "MRN 8646181",
+    "MRN 9459488",
+    "TDM-26-12114",
+    "TDM-26-14397",
+    "TDM-26-20893",
+    "TDM-26-23488",
+    "TDM-26-34713",
+    "TDM-26-42127",
+    "TDM-26-42881",
+    "TDM-26-55348",
+    "TDM-26-59517",
+    "TDM-26-62244",
+    "TDM-26-75109",
+    "TDM-26-75472",
+    "TDM-26-77464",
+    "TDM-26-81865",
+    "TDM-26-94163",
+    "TDM-26-94229",
+    "TDM-26-96917",
+    "TDM-26-98711"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Social work consult MRN 2004909 dialysis psychosocial assessment.pdf",
+   "aliases": [
+    "MRN 2004909"
+   ]
+  }
+ ]
+}

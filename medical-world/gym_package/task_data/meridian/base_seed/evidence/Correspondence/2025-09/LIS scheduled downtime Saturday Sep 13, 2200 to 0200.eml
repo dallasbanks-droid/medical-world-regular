@@ -1,0 +1,36 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Laboratory All Staff <lab-all@meridianrmc.local>
+Subject: LIS scheduled downtime Saturday 9/13, 22:00 to 02:00
+Date: Wed, 10 Sep 2025 14:22:03 -0400
+Message-ID: <cd2cd137b6c1cfc2ca53@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+X-Attachment-Names: Downtime forms packet.pdf
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team,
+
+Lumen is applying the quarterly application patch to the LIS this Saturday ni=
+ght. The system will be
+read-only starting 22:00 and fully offline from approximately 22:20 until 02:=
+00 Sunday. Interfaces to the
+hospital record queue and hold results during the window.
+
+What to do:
+- Print the downtime census and pending worklists from the reporting server b=
+y 21:45.
+- Use paper requisitions and the manual accession log for anything received d=
+uring the outage.
+- Do not hand-enter results in the instrument middleware while the LIS is dow=
+n; hold them on the analyzer.
+- Phone critical values from the bench log and record the read-back.
+
+I will send a reconciliation message after the system is back and verified. Q=
+uestions to me or the
+on-call analyst through the operator.
+
+--
+Helen Johnson
+Laboratory Information Systems analyst
+Meridian Regional Medical Center | ext 7523

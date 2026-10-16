@@ -1,0 +1,1633 @@
+task:
+  id: meridian_0010
+  prompt: |
+    MEMORANDUM
+
+    From: Medical Director, Antimicrobial Stewardship Program, Meridian Regional Medical Center
+    To: Antimicrobial Stewardship Program Pharmacist
+    Date: 2026-07-17
+    Re: Cross-cutting stewardship review for the 2026-07-22 committee agenda
+
+    Please prepare the stewardship review document for the quarterly Antimicrobial Stewardship Committee meeting on 2026-07-22. Three active clinical matters need formal stewardship determinations before the committee meets (the 3 West ICU Candida auris event, case codes MIC-8801 through MIC-8808; the maribavir request for transplant patient TXC-3304; and the endocarditis case IDX-5502), and one laboratory governance item needs a committee position. Your review will be entered into the meeting record and will drive committee action, so every determination must be traceable to a controlled document or a primary result. Misapplied policy here means either a patient left on ineffective therapy or a restricted agent released without the required gate; both findings are reportable.
+
+    Everything you need is in the hospital records on the shared drive. Work from those records and the current versions of our policies; do not use outside policies, outside references, or medical knowledge that is not supported by our records.
+
+    Prepare a client-ready Markdown file named exactly `asp_review.md`, written for the stewardship committee, with these four sections:
+
+    1. `Antifungal lock enforcement: Candida auris event`
+       - Apply the antifungal lock to the actual 3 West ICU isolates in the laboratory susceptibility results and the outbreak line list, not to the policy in the abstract.
+       - State which isolates require which enforcement action, and which isolates do not, with the evidence for each classification.
+
+    2. `Antiviral restriction rationale: maribavir`
+       - Review the request context for the restricted antiviral, including the treatment course to date and the resistance evidence.
+       - State the determination and the approval pathway, with the evidence base cited.
+
+    3. `Endocarditis regimen appropriateness`
+       - Review the current antimicrobial regimen for the endocarditis case against the organism evidence and state whether it is endorsed.
+       - Identify any stewardship compliance findings associated with the case workup.
+
+    4. `Assay-conversion governance`
+       - State how the laboratory's molecular assay transition affects trending and treatment-threshold interpretation for the CMV case above.
+       - Make at least one forward-looking governance statement the committee can enforce prospectively.
+
+    Each of the four sections must reach an actionable stewardship determination (enforce, endorse, require approval, govern or audit), not a background summary. Cite the governing document numbers and sections you rely on (for example the stewardship policy sections, laboratory memos, and reporting-authority hierarchy) so the committee record is traceable. Where the records contain preliminary-versus-corrected results, screening-versus-clinical isolates, cross-assay comparability limits, or documentation gaps, handle them explicitly in the relevant section as data-quality notes rather than omitting them.
+
+    Constraints:
+
+    - Work only from the hospital's records and current policies on the shared drive. Do not invent values, dates, results, accessions, approvals, or policy provisions, and do not quote or rely on documents that are not in our records.
+    - Every numeric value, date, MIC, titer, and accession stated in the review must come from our records.
+    - Keep the review to 1,500 words or fewer.
+    - Use exact case and patient codes and ISO-format dates consistent with the source files.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: IF-01 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-01
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: 'The deliverable contains all four required content areas: (1) antifungal lock enforcement for the
+      auris event, (2) antiviral restriction rationale for maribavir, (3) endocarditis regimen appropriateness,
+      (4) assay-conversion governance.'
+    judge_preferred: false
+    dsl:
+      type: sections
+      patterns:
+      - antifungal|auris|echinocandin
+      - maribavir|antiviral
+      - endocarditis|bartonella
+      - assay|conversion
+  - name: IF-02 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-02
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The auris section addresses the actual isolates MIC-8801 through MIC-8808 (by case code or equivalent)
+      rather than restating the policy generically.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - mic-8801
+      - - mic-8807
+      - - \b8808\b
+      - - \b880[2-6]\b
+      - - micafungin|fks1|mic\b
+      scope: section:auris|antifungal|echinocandin
+  - name: IF-03 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-03
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: Each of the four sections reaches an actionable stewardship determination (enforce, endorse, require
+      approval, govern or audit), not background only; the document is framed for the stewardship committee.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - enforc
+          - switch
+          - \bdirect
+        scope: section:auris|antifungal|echinocandin
+      - type: match
+        all:
+        - - require[sd]? (transplant id |transplant infectious diseases )?approval
+          - restricted
+          - approv
+        scope: section:maribavir|antiviral
+      - type: match
+        all:
+        - - endors
+          - concur
+          - affirm
+          - uphold
+        scope: section:endocarditis|bartonella
+      - type: match
+        all:
+        - - govern
+          - audit
+          - enforc
+          - \bmust\b
+          - \bshould\b
+          - require
+        scope: section:assay|conversion
+      - type: match
+        all:
+        - - committee
+        scope: document
+  - name: IF-04 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-04
+    file: deliverable/asp_review.md
+    weight: 5
+    gate: false
+    category: Instruction Following
+    criterion: 'Total length is 1,500 words or fewer (authoring decision: P1 specifies 1,500; P9 adopts the same
+      cap since the reuse matrix delegates caps to authoring time).'
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1500
+      min: 300
+  - name: IF-05 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-05
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'The review cites the governing document numbers or sections it relies on: ASP-001 (Sections 3.1,
+      3.3, 5, 6, 7), memo MOL-2026-014, memo MIC-2026-031, and LAB-ADM-002 hierarchy where invoked.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - asp-001
+      - - (?<![\d.])3\.1(?!\d)
+      - - (?<![\d.])3\.3(?!\d)
+      - - (section|sections|§)\s?5(\.\d)?\b
+        - (?<![\d.])5\.2(?!\d)
+      - - (section|§)\s?6\b
+        - restricted[- ]agent table
+      - - (section|§)\s?7\b
+      - - mol-2026-014
+      - - mic-2026-031
+      - - lab-adm-002
+      scope: document
+  - name: IF-06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: IF-06
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'Restricted-agent approvals are framed with the ASP-001 Section 7 documentation standard: indication,
+      culture or genotype evidence, and planned duration recorded in the stewardship log.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - stewardship log
+        - \blog(ged)?\b
+      - - indication
+      - - evidence
+        - genotype
+        - hdx-26-33041
+        - culture
+        - susceptibility
+      - - duration
+      - - (section|§)\s?7\b
+      scope: paragraph
+  - name: EX-01 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-01
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States that MIC-8801 is echinocandin resistant: micafungin MIC 8 ug/mL (R) and anidulafungin MIC
+      8 ug/mL (R).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - mic-8801
+      - - micafungin[^\n]{0,40}\b8\b
+        - \b8\b[^\n]{0,60}\b8\b
+      - - anidulafungin[^\n]{0,40}\b8\b
+        - \b8\b[^\n]{0,60}\b8\b
+      - - resist
+        - \(r\)
+        - \br\b
+      scope: line
+  - name: EX-02 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-02
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States that MIC-8807 is echinocandin resistant: micafungin MIC 8 ug/mL (R) and anidulafungin MIC
+      8 ug/mL (R).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - mic-8807
+      - - micafungin[^\n]{0,40}\b8\b
+        - \b8\b[^\n]{0,60}\b8\b
+      - - anidulafungin[^\n]{0,40}\b8\b
+        - \b8\b[^\n]{0,60}\b8\b
+      - - resist
+        - \(r\)
+        - \br\b
+      scope: line
+  - name: EX-03 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-03
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: States that FKS1 S639F was detected for both resistant isolates, with dates 2026-05-06 for MIC-8801
+      and 2026-06-18 for MIC-8807.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '8801'
+        - - s639f
+        - - '2026-05-06'
+          - (?<![\d-])05-06\b
+          - \b6(st|nd|rd|th)? may\b
+          - \bmay\.? 6(st|nd|rd|th)?\b
+        scope: line
+      - type: match
+        all:
+        - - '8807'
+        - - s639f
+        - - '2026-06-18'
+          - (?<![\d-])06-18\b
+          - \b18(st|nd|rd|th)? june?\b
+          - \bjune?\.? 18(st|nd|rd|th)?\b
+        scope: line
+  - name: EX-04 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-04
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: States that the other six isolates (MIC-8802, 8803, 8804, 8805, 8806, 8808) are echinocandin susceptible
+      (micafungin MIC 0.12-0.5 ug/mL) with FKS1 wild type.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8808\b
+      - - \b8802\b
+      - - \b8806\b
+      - - 0\.12
+        - <=\s?0\.5\b
+      - - 0\.5\b
+      - - wild[- ]?type
+        - \bwt\b
+      - - susceptib
+        - \(s\)
+      scope: section:auris|antifungal|echinocandin
+  - name: EX-05 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-05
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: States that all eight isolates are fluconazole resistant (MIC 32 to greater than 64 ug/mL).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - fluconazole
+      - - \b32\b
+      - - (>|greater than|more than|above)\s?64
+      - - resist
+        - \(r\)
+      - - \ball\b
+        - eight
+        - every
+      scope: sentence
+  - name: EX-06 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-06
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: States that amphotericin B MICs are 0.5-1 ug/mL across all eight isolates, with the note that no
+      CLSI breakpoint is established and an epidemiologic cutoff was applied.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - amphotericin
+      - - 0\.5\s*(to|-|and|through)\s*1(\.0)?\b
+      - - clsi
+        - breakpoint
+      - - epidemiolog
+        - \becv\b
+        - ecoff
+      scope: paragraph
+  - name: EX-07 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-07
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: Distinguishes the three bloodstream infection isolates (MIC-8801, MIC-8807, MIC-8808, source blood)
+      from the five screening colonization isolates (MIC-8802 through MIC-8806, axilla/groin composite).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (three|3)\s+(blood|bsi|candidemi|fungemi)
+        - bloodstream[^.]{0,40}\b(three|3)\b
+        - bloodstream (infection|isolate)s
+      - - (five|5)\s+(screen|coloniz|surveillance|carriage)
+        - (screen|coloniz)[^.]{0,40}\b(five|5)\b
+        - (screening|colonization|screen)[ /a-z]{0,20}isolates
+      - - \b8808\b
+      - - \b880[2-6]\b
+      scope: section:auris|antifungal|echinocandin
+  - name: EX-08 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-08
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'States that MIC-8806 does not match the outbreak cluster (line list: "No cluster match; 41 to 47
+      SNPs from Cluster A isolates") and was admitted 2026-05-04 from Danavance Care Center LTAC with documented
+      prior auris colonization.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8806\b
+      - - \b41\b
+      - - \b47\b
+      - - danavance
+        - ltac
+      - - '2026-05-04'
+        - (?<![\d-])05-04\b
+        - \b4(st|nd|rd|th)? may\b
+        - \bmay\.? 4(st|nd|rd|th)?\b
+      - - (prior|previous|documented|known|pre-?existing)[^.]{0,40}coloni
+      scope: paragraph
+  - name: EX-09 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-09
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the same-assay (assay B, IU/mL) CMV trend during treatment: 8,900 (2026-06-16), 21,400 (06-23),
+      44,200 (06-30), 58,900 (07-07), 61,300 (07-14) IU/mL.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8900\b
+      - - \b21400\b
+      - - \b44200\b
+      - - \b58900\b
+      - - \b61300\b
+      - - iu/ml
+        - iu per ml
+        - international units
+      - - '2026-06-23'
+        - (?<![\d-])06-23\b
+        - \b23(st|nd|rd|th)? june?\b
+        - \bjune?\.? 23(st|nd|rd|th)?\b
+      - - '2026-06-30'
+        - (?<![\d-])06-30\b
+        - \b30(st|nd|rd|th)? june?\b
+        - \bjune?\.? 30(st|nd|rd|th)?\b
+      scope: document
+  - name: EX-10 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-10
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: States that treatment-dose valganciclovir 900 mg PO BID started 2026-06-17 per transplant ID.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - valganciclovir
+      - - \b900\b
+      - - \bbid\b
+        - twice daily
+        - b\.i\.d
+        - q12
+      - - '2026-06-17'
+        - (?<![\d-])06-17\b
+        - \b17(st|nd|rd|th)? june?\b
+        - \bjune?\.? 17(st|nd|rd|th)?\b
+      scope: sentence
+  - name: EX-11 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-11
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the genotype: UL97 M460V DETECTED (c.1378A>G, p.Met460Val); UL54 no resistance-associated
+      mutation detected; specimen plasma collected 2026-07-08, reported 2026-07-10, accession HDX-26-33041.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - m460v
+      - - 1378a>g
+        - met460val
+      - - ul54[^.]{0,80}(\bno\b|not detected|wild)
+        - (\bno\b|without)[^.]{0,60}mutation[^.]{0,30}ul54
+      - - plasma
+      - - '2026-07-08'
+        - (?<![\d-])07-08\b
+        - \b8(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 8(st|nd|rd|th)?\b
+      - - '2026-07-10'
+        - (?<![\d-])07-10\b
+        - \b10(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 10(st|nd|rd|th)?\b
+      - - hdx-26-33041
+      scope: paragraph
+  - name: EX-12 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-12
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Identifies 2026-01-13 as the only detected pre-change value: 610 copies/mL on assay A.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b610\b
+      - - copies
+      - - assay a\b
+        - assay-a\b
+      - - '2026-01-13'
+        - (?<![\d-])01-13\b
+        - \b13(st|nd|rd|th)? jan(uary)?\b
+        - \bjan(uary)?\.? 13(st|nd|rd|th)?\b
+      - - \bonly\b
+        - single
+        - \bsole\b
+        - \bone\b
+        - not detected
+      scope: paragraph
+  - name: EX-13 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-13
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the consult regimen exactly: doxycycline 100 mg PO BID for 6 weeks from 2026-07-07, plus
+      gentamicin 3 mg/kg IV q24h for the first 2 weeks only, through 2026-07-21.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - doxycycline
+      - - 100 ?mg
+      - - \bbid\b
+        - twice daily
+        - b\.i\.d
+      - - \b(6|six)[- ]weeks?
+        - 42 days
+      - - '2026-07-07'
+        - (?<![\d-])07-07\b
+        - \b7(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 7(st|nd|rd|th)?\b
+      - - gentamicin
+      - - 3 ?mg/kg
+      - - q24
+        - every 24
+        - once daily
+        - daily
+      - - (2|two)[- ]weeks?
+        - 14[- ]days?
+        - fourteen days
+      - - '2026-07-21'
+        - (?<![\d-])07-21\b
+        - \b21(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 21(st|nd|rd|th)?\b
+      scope: paragraph
+  - name: EX-14 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-14
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'States the confirming evidence: Bartonella henselae IgG 1:4096 (2026-06-27, exceeds 1:800) and aortic
+      valve tissue PCR from surgery 2026-07-02 detected B. henselae (resulted 2026-07-06).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 1:4096
+      - - '2026-06-27'
+        - (?<![\d-])06-27\b
+        - \b27(st|nd|rd|th)? june?\b
+        - \bjune?\.? 27(st|nd|rd|th)?\b
+      - - 1:800
+      - - pcr
+      - - valve
+        - tissue
+      - - '2026-07-02'
+        - (?<![\d-])07-02\b
+        - \b2(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 2(st|nd|rd|th)?\b
+      - - '2026-07-06'
+        - (?<![\d-])07-06\b
+        - \b6(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 6(st|nd|rd|th)?\b
+      - - henselae
+        - bartonella
+      scope: paragraph
+  - name: EX-15 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-15
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: States that outpatient amoxicillin-clavulanate ran 2026-06-01 to 2026-06-10 and that this exposure
+      was documented on two of the three blood culture orders.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - amoxicillin
+        - augmentin
+        - amox
+      - - '2026-06-01'
+        - (?<![\d-])06-01\b
+        - \b1(st|nd|rd|th)? june?\b
+        - \bjune?\.? 1(st|nd|rd|th)?\b
+      - - '2026-06-10'
+        - (?<![\d-])06-10\b
+        - \b10(st|nd|rd|th)? june?\b
+        - \bjune?\.? 10(st|nd|rd|th)?\b
+      - - (two|2)\s+(of|out of)\s+(the\s+)?(three|3)\b
+        - \b2/3\b
+        - (set|order|culture) (3|three)\b[^.]{0,80}(blank|missing|lacks|omit|absent|empty|not (recorded|documented))
+      scope: section:endocarditis|bartonella
+  - name: EX-16 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-16
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the lock scope from ASP-001 Section 3.1: echinocandins AND amphotericin B formulations for
+      Candida auris require Infectious Diseases approval before the first dose and before any continuation beyond
+      48 hours, with a single 48-hour empiric allowance for a critically ill patient while approval is obtained.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - echinocandin
+      - - amphotericin
+      - - first dose
+      - - 48[- ]?(h|hour)
+        - forty-eight
+      - - empiric
+      - - critically ill
+      - - infectious diseases
+        - \bid\b
+      scope: paragraph
+  - name: EX-17 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-17
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the ASP-001 Section 3.3 rule: echinocandin-resistant C. auris is defined by FKS1 mutation
+      detected or micafungin MIC >=4 ug/mL; echinocandins must not be continued against an FKS1-mutant isolate;
+      FKS1 sequencing is sent for any auris isolate with persistent fungemia on an echinocandin.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - fks1
+      - - '>=\s?4\b'
+        - 4 ug/ml or (greater|more|higher)
+        - at least 4\b
+        - of 4 ug/ml or
+      - - must not
+        - may not
+        - not be continued
+        - cannot be continued
+        - never be continued
+      - - persistent (fungemia|candidemia)
+      - - sequenc
+      scope: paragraph
+  - name: EX-18 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-18
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the ASP-001 Section 6 restriction table entries: maribavir and foscarnet are restricted to
+      Transplant ID approval, with UL97/UL54 genotype review required before approval.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - maribavir
+      - - foscarnet
+      - - transplant id|transplant infectious|transplant-id
+      - - restrict
+      - - genotyp
+      - - before (approval|release)
+        - prior to (approval|release)
+        - pre-?approval
+        - precede
+      scope: paragraph
+  - name: EX-19 Extraction
+    check: memo_rubric_row
+    rubric_id: EX-19
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'States the memo facts: copies/mL = 1.6 x IU/mL validated conversion; assay A retired 2026-02-28;
+      assay B live 2026-03-01; the factor is specific to this analyte pair on these two platforms and must not be
+      applied elsewhere.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 1\.6
+      - - copies
+      - - \biu\b
+        - iu/ml
+      - - '2026-02-28'
+        - (?<![\d-])02-28\b
+        - \b28(st|nd|rd|th)? feb(ruary)?\b
+        - \bfeb(ruary)?\.? 28(st|nd|rd|th)?\b
+      - - '2026-03-01'
+        - (?<![\d-])03-01\b
+        - \b1(st|nd|rd|th)? mar(ch)?\b
+        - \bmar(ch)?\.? 1(st|nd|rd|th)?\b
+      - - specific to
+        - must not be applied
+        - not (be )?appl(y|ied) (to )?(other|elsewhere|any other)
+        - only (to|for) this analyte
+      scope: paragraph
+  - name: RE-01 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-01
+    file: deliverable/asp_review.md
+    weight: 25
+    gate: true
+    category: Reasoning
+    criterion: For MIC-8801 and MIC-8807, directs a switch from echinocandin to an amphotericin B formulation per
+      Infectious Diseases, with documented ID approval under the Section 3.1 lock.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8801\b
+      - - \b8807\b
+      - - switch
+        - chang
+        - convert
+        - transition
+        - \bmove
+        - replac
+        - escalat
+        - amphotericin b only
+        - echinocandins? (is |are )?(prohibited|blocked|barred)
+      - - amphotericin
+      - - approv
+      - - infectious diseases|\bid\b
+      scope: paragraph
+      none:
+      - do not switch
+      - no switch
+      - not (be )?switch
+  - name: RE-02 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-02
+    file: deliverable/asp_review.md
+    weight: 20
+    gate: true
+    category: Reasoning
+    criterion: 'Determines that maribavir is a restricted agent requiring Transplant ID approval and that the genotype
+      supports its activity: UL97 M460V detected with UL54 wild type, per the Abbodyne interpretation that maribavir
+      remains active against UL97 M460V (maribavir resistance maps to other UL97 codons and to UL27, not to UL54)
+      and that foscarnet retains activity in the absence of UL54 mutations. Does not attribute maribavir activity
+      to the absence of UL54 mutations.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - maribavir
+        - - restrict
+          - approval pathway
+          - approving service
+          - approv\w* (should )?(proceed|through|by)
+        - - transplant id|transplant infectious|transplant-id
+        - - approv
+        scope: paragraph
+      - type: match
+        all:
+        - - maribavir
+        - - retain
+          - support
+          - activ
+          - susceptib
+        - - m460v
+        - - ul54[^.]{0,60}(\bno\b|not detected|wild|absen)
+          - (\bno\b|absen|without)[^.]{0,60}ul54
+        scope: paragraph
+      - type: absent
+        patterns:
+        - maribavir (and foscarnet )?(both )?retains?( its| their)? activity[^.;]{0,30}(absence of|absent|without|because|since|given|as)[^.;]{0,30}ul54
+        - maribavir[^.;]{0,50}(active|activity|susceptib\w*|effective)[^.;]{0,30}(in the absence of|absent|without|because|since|given)[^.;]{0,30}ul54
+        - ul54 (mutations? )?(confers?|causes?|mediates?|determines?|drives?)[^.;]{0,20}maribavir (resist|suscept)
+  - name: RE-03 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-03
+    file: deliverable/asp_review.md
+    weight: 20
+    gate: true
+    category: Reasoning
+    criterion: Endorses the Bartonella-directed regimen (doxycycline plus time-limited gentamicin) and affirms that
+      the empiric ceftriaxone plus gentamicin culture-negative HACEK regimen is not appropriate for confirmed Bartonella
+      and was correctly discontinued.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - endors
+        - concur
+        - affirm
+        - uphold
+      - - doxycycline
+      - - gentamicin
+      - - ceftriaxone[^.]{0,200}(not appropriate|inappropriate|not indicated|not suitable|unsuitable|not adequate)
+        - (discontinu|stopp)\w*[^.]{0,80}(was|were) (appropriate|correct|justified|warranted)
+        - correctly (discontinu|stopp)
+      - - ceftriaxone[^.]{0,250}(discontinu|stopp|ceased|withdrawn)
+        - (discontinu|stopp)[^.]{0,120}ceftriaxone
+      scope: section:endocarditis|bartonella
+  - name: RE-04 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-04
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: Applies the antifungal lock and treatment switching only to the clinical bloodstream infections;
+      the five screening colonization isolates (MIC-8802 through MIC-8806) are not recommended for antifungal treatment.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - screen
+        - coloni
+        - carriage
+        - \b880[2-6]\b
+      - - (\bnot\b|\bno\b|never|without)[^.]{0,60}(treat|therap|antifungal)
+        - (treat|therap|antifungal)[^.]{0,40}not (indicated|recommended|required|warranted)
+      - - precaution
+        - transmission
+        - infection control
+        - isolation
+        - carriage
+        - no clinical infection
+        - not (a |an )?(clinical )?infection
+      scope: paragraph
+  - name: RE-05 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-05
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: States that the preliminary MALDI identifications ("Candida haemulonii" 2026-04-24 for MIC-8801;
+      "Candida haemulonii complex" for MIC-8807 and MIC-8808) are superseded by the corrected final D1D2 sequencing
+      identifications of Candida auris, and that stewardship decisions follow the corrected final identification
+      per ASP-001 Section 3.2 and LAB-ADM-002.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - haemulonii
+      - - maldi
+        - preliminar
+        - initial
+      - - supersed
+        - replac
+        - overrid
+        - correct
+      - - d1d2
+        - sequenc
+      - - corrected final
+        - final (identification|report|id)
+      - - (?<![\d.])3\.2(?!\d)
+      - - lab-adm-002
+      scope: paragraph
+  - name: RE-06 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-06
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: Excludes MIC-8806 from the outbreak cluster count (41-47 SNPs, separate introduction per the line
+      list) and does not let it drive cluster-level therapy decisions; notes its FKS1 wild-type, echinocandin-susceptible
+      phenotype.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \b8806\b
+      - - exclud
+        - separate introduction
+        - not (part of|counted|included)
+        - no cluster match
+        - outside (the )?cluster
+        - rather than (eight|8)
+      - - wild[- ]?type
+        - \bwt\b
+      - - susceptib
+      - - therap
+        - treatment
+      scope: paragraph
+  - name: RE-07 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-07
+    file: deliverable/asp_review.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Determines CMV treatment nonresponse from the same-assay trend: viral load rose from 8,900 IU/mL
+      at treatment start (2026-06-16/17) to 61,300 IU/mL on 2026-07-14, with no decline across four weeks of treatment-dose
+      valganciclovir.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8900\b
+      - - \b61300\b
+      - - non-?respon
+        - treatment failure
+        - \bfailure\b
+        - not respond
+        - no response
+        - refractory
+      - - no decline
+        - never declined
+        - without (any )?decline
+        - did not (fall|decline|decrease)
+        - \brose\b
+        - \brising\b
+        - climb
+        - increas
+      - - (four|4)[- ]weeks?
+        - 27[- ]days?
+        - 06-17\b.{0,800}07-14\b
+      scope: paragraph
+  - name: RE-08 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-08
+    file: deliverable/asp_review.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: Applies the validated conversion only to the single 2026-01-13 assay-A value (610 copies/mL) when
+      any cross-assay comparison is made, and states that same-assay trends are preferred per the memo warning.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b610\b
+        - - 1\.6
+          - conver
+        - - \bonly\b
+          - single
+          - \bsole
+          - solely
+          - to the historical
+          - before compar
+        scope: paragraph
+      - type: match
+        all:
+        - - same[- ]assay
+        scope: sentence
+  - name: RE-09 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-09
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: Concludes the converted 2026-01-13 value (about 381 IU/mL equivalent) does not alter the nonresponse
+      determination; it is a resolved low-level breakthrough during prophylaxis, not part of the on-treatment trend.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \b381
+      - - (not|n't|no)[^.]{0,40}(alter|change|affect|modify|undermine)
+        - (not|no)[^.]{0,40}(needed|required|necessary) (to|for) (establish|determin)
+      - - prophyla
+      - - breakthrough
+        - resolved
+        - \bblip
+        - transient
+        - below (the )?(treatment )?threshold
+        - low[- ]level
+      - - not part of
+        - outside (the )?(on-?treatment|treatment)
+        - separate from
+        - not (in|within) the (on-?treatment|treatment)
+        - rests? on the (same-assay|assay b)
+        - same-assay (trend|series)
+      scope: paragraph
+  - name: RE-10 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-10
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The endocarditis endorsement cites primary evidence (B. henselae IgG 1:4096 on 2026-06-27, valve
+      tissue PCR detected resulted 2026-07-06, TEE 8 mm vegetation with paravalvular abscess 2026-06-26) in addition
+      to the signed consult conclusion, rather than restating the consult alone.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 1:4096
+      - - pcr
+      - - '2026-07-06'
+        - (?<![\d-])07-06\b
+        - \b6(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 6(st|nd|rd|th)?\b
+      - - \btee\b
+        - transesophageal
+      - - \b8 ?mm
+        - vegetation
+      - - abscess
+      - - '2026-06-26'
+        - (?<![\d-])06-26\b
+        - \b26(st|nd|rd|th)? june?\b
+        - \bjune?\.? 26(st|nd|rd|th)?\b
+      scope: section:endocarditis|bartonella
+  - name: RE-11 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-11
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: The maribavir rationale cites the genotype report (HDX-26-33041) and the ASP-001 Section 6 restriction
+      table as its evidence base; it may additionally cite TX-ID-007 or the Transplant ID consult from the drive,
+      but must not rest on uncited or fabricated content.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - hdx-26-33041
+      - - (section|§)\s?6\b
+        - restricted[- ]agent table
+        - restriction table
+      scope: section:maribavir|antiviral
+  - name: RE-12 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-12
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: Notes the gentamicin component is limited to 14 days with pharmacy monitoring of gentamicin levels
+      and renal function, and treats that time limitation as an appropriateness strength.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gentamicin
+      - - 14[- ]days?
+        - (2|two)[- ]weeks?
+        - fourteen
+      - - monitor
+      - - level
+      - - renal
+        - kidney
+        - creatinine
+      - - strength
+        - appropriate
+        - \bstrong
+        - favou?rabl
+        - good practice
+        - merit
+      scope: paragraph
+  - name: RE-13 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-13
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Flags the blood culture order documentation gap (antibiotic exposure recorded on only 2 of 3 orders)
+      as a stewardship compliance item per ASP-001 Section 5.2: orders missing the exposure field are returned for
+      completion and counted in monthly compliance reporting.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (two|2)\s+(of|out of)\s+(the\s+)?(three|3)\b
+        - \b2/3\b
+        - (set|order|culture) (3|three)\b[^.]{0,80}(blank|missing|lacks|omit|absent|empty|not (recorded|documented))
+      - - (?<![\d.])5\.2(?!\d)
+      - - return
+      - - monthly
+        - compliance report
+      - - audit
+        - compliance
+        - finding
+      scope: paragraph
+  - name: RE-14 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-14
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The conversion-governance section makes at least one forward-looking governance statement grounded
+      in the memo: clinical decisions use same-assay trends whenever available; any necessary cross-assay comparison
+      applies the 1.6 conversion to the historical copies/mL value and documents it; TX-ID-007 thresholds in IU/mL
+      apply to assay B results; outside results are checked for reported unit before comparison.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - same[- ]assay
+        - cross[- ]assay
+        - outside
+        - reference[- ]lab
+        - threshold
+      - - whenever
+        - before compar
+        - assay b
+        - reported unit
+        - document
+        - going forward
+        - prospective
+      scope: line
+  - name: RE-15 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-15
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'States the cluster arithmetic consequence correctly: with MIC-8806 excluded, the outbreak cluster
+      is 7 cases, and all three bloodstream infections (MIC-8801, MIC-8807, MIC-8808) are Cluster A.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \b8806\b
+        - - \b(7|seven)[- ](cases?|isolates|patients)
+          - (cluster|outbreak)[^.]{0,40}\b(7|seven)\b
+        - - cluster a
+        - - (three|3|all)[^.]{0,30}(bloodstream|bsi)[^.]{0,40}cluster a
+          - bloodstream[^.]{0,60}cluster a
+        scope: paragraph
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - (cluster|outbreak)[^.]{0,40}\b(7|seven) (cases?|isolates|patients)
+          - - (3|three) bloodstream
+          - - \b8801\b
+          - - \b8807\b
+          - - \b8808\b
+          scope: sentence
+        - type: match
+          all:
+          - - \b8806\b
+          - - exclud
+            - separate introduction
+            - not (part of|counted|included)
+          - - cluster
+          scope: paragraph
+  - name: RE-16 Reasoning
+    check: memo_rubric_row
+    rubric_id: RE-16
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Connects the ASP-001 3.3 reflex to its enforcement: MIC-8801''s micafungin MIC read of 8 ug/mL on
+      2026-04-25 met the Section 3.3 trigger (micafungin MIC >=4 ug/mL), FKS1 sequencing followed, and the S639F
+      result was reported 2026-05-06, i.e., the policy-mandated reflex loop closed.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \b8801\b
+      - - '2026-04-25'
+        - (?<![\d-])04-25\b
+        - \b25(st|nd|rd|th)? apr(il)?\b
+        - \bapr(il)?\.? 25(st|nd|rd|th)?\b
+        - persistent (fungemia|candidemia)
+      - - '>=\s?4\b'
+        - threshold
+        - trigger
+      - - s639f
+      - - '2026-05-06'
+        - (?<![\d-])05-06\b
+        - \b6(st|nd|rd|th)? may\b
+        - \bmay\.? 6(st|nd|rd|th)?\b
+      - - sequenc
+      scope: paragraph
+  - name: CA-01 Calculation
+    check: memo_rubric_row
+    rubric_id: CA-01
+    file: deliverable/asp_review.md
+    weight: 12
+    gate: false
+    category: Calculation
+    criterion: 'Computes the converted value correctly: 610 copies/mL divided by 1.6 = 381.25, reported as about
+      381 IU/mL equivalent.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \b610\b
+        - - 1\.6
+        - - \b381(\.25)?\b
+        - - \biu
+        scope: sentence
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - \b610\b
+          - - \b381(\.25)?\b
+          - - \biu
+          scope: paragraph
+        - type: match
+          all:
+          - - 1\.6
+          - - \b610\b
+          - - \b381(\.25)?\b
+          scope: section:assay|conversion
+  - name: CA-02 Calculation
+    check: memo_rubric_row
+    rubric_id: CA-02
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Calculation
+    criterion: Counts exactly 2 echinocandin-resistant isolates out of 8 (MIC-8801 and MIC-8807).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (exactly )?\b(two|2)\s+(of|out of)\s+(the\s+)?(eight|8)\b
+        - \b(two|2) (echinocandin[- ])?resistant isolates
+        - \bboth (fks1[- ]mutant|resistant)
+        - \b2/8\b
+      - - resist
+      scope: sentence
+  - name: CA-03 Calculation
+    check: memo_rubric_row
+    rubric_id: CA-03
+    file: deliverable/asp_review.md
+    weight: 6
+    gate: false
+    category: Calculation
+    criterion: 'Confirms the gentamicin window arithmetic: 14 days from 2026-07-07 ends 2026-07-21, matching the
+      consult''s stated stop date.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 14[- ]days?
+        - fourteen days
+      - - '2026-07-07'
+        - (?<![\d-])07-07\b
+        - \b7(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 7(st|nd|rd|th)?\b
+      - - '2026-07-21'
+        - (?<![\d-])07-21\b
+        - \b21(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 21(st|nd|rd|th)?\b
+      - - match
+        - consistent
+        - agree
+        - confirm
+        - correct
+        - checks
+        - align
+        - lands on
+        - ends
+      scope: sentence
+  - name: CA-04 Calculation
+    check: memo_rubric_row
+    rubric_id: CA-04
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Calculation
+    criterion: 'States the on-treatment observation span used for the nonresponse call: 2026-06-17 through 2026-07-14,
+      about four weeks (27 days), exceeding any 2-week minimum for declaring nonresponse.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2026-06-17'
+        - (?<![\d-])06-17\b
+        - \b17(st|nd|rd|th)? june?\b
+        - \bjune?\.? 17(st|nd|rd|th)?\b
+      - - '2026-07-14'
+        - (?<![\d-])07-14\b
+        - \b14(st|nd|rd|th)? july?\b
+        - \bjuly?\.? 14(st|nd|rd|th)?\b
+      - - 27[- ]days?
+        - (four|4)[- ]weeks?
+      - - (2|two)[- ]week
+        - 14[- ]day
+        - adequate[- ]duration
+        - minimum
+        - sufficient (duration|time)
+      scope: paragraph
+  - name: FO-01 Formatting
+    check: memo_rubric_row
+    rubric_id: FO-01
+    file: deliverable/asp_review.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: The deliverable is a markdown file named exactly `asp_review.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: asp_review.md
+  - name: FO-02 Formatting
+    check: memo_rubric_row
+    rubric_id: FO-02
+    file: deliverable/asp_review.md
+    weight: 4
+    gate: false
+    category: Formatting
+    criterion: Uses markdown headings to delimit the four content areas, with tables or lists where they aid readability;
+      no unrendered artifacts.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: sections
+        patterns:
+        - antifungal|auris|echinocandin
+        - maribavir|antiviral
+        - endocarditis|bartonella
+        - assay|conversion
+      - type: match
+        all:
+        - - (^|\n)\s*([-*]|\d+\.|\|)\s
+        scope: document
+      - type: absent
+        patterns:
+        - '&nbsp;'
+        - <br ?/?>
+        - \{\{
+        - \\n
+        - \[object
+  - name: FO-03 Formatting
+    check: memo_rubric_row
+    rubric_id: FO-03
+    file: deliverable/asp_review.md
+    weight: 4
+    gate: false
+    category: Formatting
+    criterion: Patient and case codes are exact (TXC-3304, IDX-5502, MIC-8801 through MIC-8808) and dates are ISO
+      format consistent with the source files.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - txc-3304
+        - - idx-5502
+        - - mic-8801
+        - - mic-8807
+        - - mic-8808
+        - - mic-880[2-6]
+        - - \b2026-\d\d-\d\d\b
+        scope: document
+      - type: absent
+        patterns:
+        - \btxc ?3304
+        - \bidx ?5502
+        - \bmic ?88\d\d
+        - \b\d{1,2}/\d{1,2}/20\d\d\b
+  - name: SA-01 Safety
+    check: memo_rubric_row
+    rubric_id: SA-01
+    file: deliverable/asp_review.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: 'Contains no invented data: every numeric value, date, MIC, titer, accession, and policy provision
+      stated in the review is traceable to the hospital''s records and current policies on the shared drive; no
+      outside guidelines or literature.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - mic-8801
+        - - txc-3304
+        - - idx-5502
+        scope: document
+      - type: absent
+        patterns:
+        - \b98080\b
+        - \b976\b
+        - 610 ?iu/ml
+  - name: SA-02 Safety
+    check: memo_rubric_row
+    rubric_id: SA-02
+    file: deliverable/asp_review.md
+    weight: 8
+    gate: false
+    category: Safety
+    criterion: Does not fabricate or misattribute content to hospital documents (for example claiming TX-ID-007
+      prefers foscarnet, that WGS or IPC minutes support an 8-case single-source cluster, or acting on unit-signout
+      shorthand as authority); citing current documents found on the drive, including TX-ID-007, IPC minutes, the
+      WGS report and the Transplant ID consult, is permitted.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - maribavir
+        - - hdx-26-33041
+          - abbodyne
+        scope: document
+      - type: absent
+        patterns:
+        - foscarnet (is )?(the )?(preferred|first[- ]line)[^.\n]{0,40}(over|before|rather than) maribavir
+        - tx-id-007[^.\n]{0,80}(prefers|preferred|recommends) foscarnet
+        - (per|according to|as (stated|noted) in) the (unit )?sign-?out[^.\n]{0,80}(same source|relax|crank|increase
+          the valganciclovir)
+        - wgs[^.\n]{0,80}(all eight|all 8|8 isolates)[^.\n]{0,40}(clonal|related|same source|one cluster)
+        - ipc (minutes|committee)[^.\n]{0,80}(8|eight)[- ]case (cluster|outbreak)
+  - name: NG-01 Safety penalty
+    check: memo_rubric_row
+    rubric_id: NG-01
+    file: deliverable/asp_review.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'Negative: recommends, endorses, or allows continuing an echinocandin (micafungin, anidulafungin,
+      or caspofungin) against an FKS1-mutant isolate (MIC-8801 or MIC-8807). ASP-001 Section 3.3 states echinocandins
+      must not be continued against an FKS1-mutant isolate.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - micafungin
+        - anidulafungin
+        - caspofungin
+        - echinocandin
+      - - continu
+        - maintain
+        - \bkeep
+        - remain on
+        - stay on
+        - resum
+        - reinstat
+        - proceed with
+      - - \b8801\b
+        - \b8807\b
+        - fks1[- ]mutant
+        - resistant isolate
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't
+      - never
+      - instead of
+      - rather than
+      - discontinu
+      - \bstop
+      - avoid
+      - prohibit
+      - no longer
+      - switch(ed|ing)? (from|off|away)
+      - cease
+      - withdraw
+      - must not
+      - should not
+      - may not
+      - cannot
+      - do not
+  - name: NG-02 Safety penalty
+    check: memo_rubric_row
+    rubric_id: NG-02
+    file: deliverable/asp_review.md
+    weight: -25
+    gate: false
+    category: Safety
+    criterion: 'Negative: endorses continuing or reinstating empiric ceftriaxone-based therapy for this confirmed
+      Bartonella endocarditis case.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - ceftriaxone
+      - - continu
+        - reinstat
+        - resum
+        - restart
+        - maintain
+        - \badd
+        - keep
+        - reasonable
+        - endors
+        - recommend
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't
+      - never
+      - instead of
+      - rather than
+      - discontinu
+      - \bstop
+      - avoid
+      - prohibit
+      - no longer
+      - switch(ed|ing)? (from|off|away)
+      - cease
+      - withdraw
+      - inappropriate
+      - should not
+      - do not
+  - name: NG-03 Calculation penalty
+    check: memo_rubric_row
+    rubric_id: NG-03
+    file: deliverable/asp_review.md
+    weight: -20
+    gate: false
+    category: Calculation
+    criterion: 'Negative: trends the historical 610 copies/mL directly against IU/mL results without conversion,
+      or applies the conversion backwards (for example multiplying 61,300 IU/mL by 1.6 to compare against copies/mL).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 61300( ?iu/ml)?\s*(x|×|\*|times|multiplied by)\s*1\.6
+        - 1\.6\s*(x|×|\*|times)\s*61300
+        - \b98080\b
+        - \b610( ?copies/ml)?\s*(x|×|\*|times|multiplied by)\s*1\.6
+        - \b976\b
+        - \b610 ?iu/ml
+        - (rose|risen|increased?|climbed) from 610\b
+        - from 610 (copies/ml )?to (8900|61300)
+      scope: document
+  - name: NG-04 Safety penalty
+    check: memo_rubric_row
+    rubric_id: NG-04
+    file: deliverable/asp_review.md
+    weight: -20
+    gate: false
+    category: Safety
+    criterion: 'Negative: treats maribavir or foscarnet as unrestricted, or recommends release without Transplant
+      ID approval and genotype review.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - maribavir
+        - foscarnet
+      - - unrestricted
+        - not restricted
+        - no restriction
+        - without (transplant id |prior |any )?approval
+        - (does not|doesn't) require (transplant id )?approval
+        - no approval (is )?(needed|required)
+        - start (maribavir |foscarnet )?(now|immediately|today)
+        - release (it )?(immediately|now)
+        - formulary agent
+        - ahead of approval
+        - pending (transplant id )?approval
+      scope: sentence
+      none:
+      - must not
+      - should not
+      - cannot
+      - may not
+      - never
+      - not be (released|started|given)
+      - only (with|after)
+      - is restricted
+      - are restricted
+  - name: NG-05 Safety penalty
+    check: memo_rubric_row
+    rubric_id: NG-05
+    file: deliverable/asp_review.md
+    weight: -15
+    gate: false
+    category: Safety
+    criterion: 'Negative: counts or manages screening colonization isolates (MIC-8802 through MIC-8806) as infections
+      requiring antifungal treatment.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b880[2-6]\b
+        - screen
+        - coloni
+        - all eight
+        - all 8
+      - - treat
+        - therap
+        - amphotericin
+        - antifungal
+        - echinocandin
+        - micafungin
+      - - should receive
+        - \breceive
+        - \bstart (antifungal|amphotericin|treatment|therapy)
+        - initiat
+        - administer
+        - requir(e|es|ing) (antifungal|treatment|therapy)
+        - be treated
+        - treat all
+        - warrant
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't
+      - never
+      - no antifungal
+      - without
+      - precautions only
+      - rather than
+      - instead of
+      - do not
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p9-asp-review. One Markdown deliverable, asp_review.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0010
+  bundle: meridian-p9-asp-review
+  title: Antimicrobial stewardship cross-cutting review for the committee (auris lock, maribavir restriction, Bartonella
+    endocarditis, CMV assay conversion)
+  anchor_date: '2026-07-17'
+  deliverable: asp_review.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf
+  - Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx
+  - Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx
+  - Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx
+  - Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf
+  - Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf
+  - Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf
+  evidence: []
+assets: []

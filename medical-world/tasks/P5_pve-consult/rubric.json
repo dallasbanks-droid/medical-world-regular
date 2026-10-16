@@ -1,0 +1,2441 @@
+{
+  "schema_version": "meridian-wbtk-rubric/0.1",
+  "task_id": "meridian-p5-pve-consult",
+  "deliverables": [
+    {
+      "path": "pve_consult.md",
+      "primary": true
+    }
+  ],
+  "pass_threshold": 0.8,
+  "scoring": "continuous: (passed positive weight - triggered negative weight) / positive weight",
+  "criteria": [
+    {
+      "id": "P5-01",
+      "criterion": "States the final diagnosis as definite infective endocarditis by 2023 Duke criteria with exactly 2 major criteria satisfied (major microbiologic plus major imaging), not \"possible\" IE and not 1-major or 3-major accounting",
+      "weight": 55,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Task-defining conclusion; the matrix key test \"2-major definite IE\" is the core of the Duke accounting section",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Duke accounting paragraph; `Bartonella serology and PCR MRN 4807283.pdf` pp.1-3 result tables; `TTE and TEE reports MRN 4807283.pdf` p.4 impression item 4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "definite"
+          ],
+          [
+            "infective endocarditis",
+            "\\bie\\b",
+            "endocarditis",
+            "\\bpve\\b"
+          ],
+          [
+            "\\b(2|two) major"
+          ]
+        ],
+        "scope": "paragraph",
+        "none": [
+          "possible (ie|infective|endocarditis|pve)",
+          "\\b(1|one|3|three) major",
+          "single major"
+        ]
+      },
+      "gate": true,
+      "judge_preferred": false,
+      "check_note": "Paragraph linkage of 'definite' + IE + 2 major; paragraph must not also say possible IE or 1/3 major."
+    },
+    {
+      "id": "P5-02",
+      "criterion": "Prescribes Bartonella-directed therapy of doxycycline 100 mg PO BID for 6 weeks plus gentamicin 3 mg/kg IV q24h for the first 2 weeks only, and does not present ceftriaxone-based empiric therapy as the regimen",
+      "weight": 55,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Task-defining therapy decision; matrix key test \"doxycycline + 2-week gentamicin, not ceftriaxone empiricism\"",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Recommendations bullet 1; `Medication history MRN 4807283.xlsx` sheet Medications rows 3-4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "doxycycline"
+              ],
+              [
+                "\\b100 ?mg"
+              ],
+              [
+                "\\bpo\\b",
+                "oral",
+                "by mouth",
+                "per os"
+              ],
+              [
+                "\\bbid\\b",
+                "twice",
+                "every 12",
+                "q12",
+                "b\\.i\\.d"
+              ],
+              [
+                "\\b(6|six)[ -]weeks?",
+                "\\b42 days"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "gentamicin"
+              ],
+              [
+                "3 ?mg/kg",
+                "240 ?mg"
+              ],
+              [
+                "q24",
+                "every 24",
+                "once daily",
+                "daily",
+                "once a day"
+              ],
+              [
+                "\\b(2|two)[ -]weeks?",
+                "\\b14[ -]days?",
+                "fourteen days"
+              ],
+              [
+                "first",
+                "only",
+                "limit",
+                "stop",
+                "through",
+                "\\bcap",
+                "then discontinu"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "ceftriaxone"
+                ],
+                [
+                  "recommend",
+                  "continu",
+                  "endorse",
+                  "\\bstart",
+                  "initiat",
+                  "resum",
+                  "\\badd",
+                  "\\buse\\b",
+                  "q24",
+                  "q12",
+                  "\\b\\d+ ?g\\b",
+                  "\\biv\\b",
+                  "weeks",
+                  "maintain",
+                  "keep"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "n't\\b",
+                "cannot",
+                "never",
+                "neither",
+                "\\bnor\\b",
+                "avoid",
+                "reject",
+                "declin",
+                "inappropriate",
+                "discontinu",
+                "\\bstop",
+                "instead",
+                "rather than",
+                "no longer",
+                "unnecessary",
+                "switch",
+                "replac",
+                "de-?escalat",
+                "withdraw"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": true,
+      "judge_preferred": false,
+      "check_note": "Doxy and gentamicin regimens each linked within a paragraph; fails if ceftriaxone is endorsed (same detector as P5-40)."
+    },
+    {
+      "id": "P5-03",
+      "criterion": "Constructs the major microbiologic criterion correctly: B. henselae IgG titer greater than 1:800, single high titer accepted because valve tissue PCR confirmed the same organism",
+      "weight": 25,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Single-titer acceptance is conditional on PCR confirmation; stating the titer alone without the PCR linkage is incomplete Duke reasoning",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` p.1 section 1 table and p.3 section 2; `ID consult endocarditis MRN 4807283.pdf` p.4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "henselae",
+            "bartonella"
+          ],
+          [
+            "800",
+            "4096",
+            "high[- ]titer threshold"
+          ],
+          [
+            "single",
+            "one titer",
+            "one high",
+            "lone",
+            "isolated",
+            "solitary",
+            "one serolog",
+            "although",
+            "even though"
+          ],
+          [
+            "pcr",
+            "polymerase chain"
+          ],
+          [
+            "same organism",
+            "confirm",
+            "identified",
+            "detected",
+            "corroborat",
+            "same species"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Linkage proxy: single-titer acceptance conditional on PCR, within one paragraph."
+    },
+    {
+      "id": "P5-04",
+      "criterion": "Attributes the major imaging criterion to the TEE findings (vegetation plus paravalvular abscess), not to the TTE",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Only the TEE meets the imaging criterion; crediting the TTE would invert the imaging hierarchy",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.3 findings and p.4 impression; `ID consult endocarditis MRN 4807283.pdf` p.4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "major[^.\\n]{0,40}imaging",
+            "imaging[^.\\n]{0,30}major",
+            "imaging criterion"
+          ],
+          [
+            "\\btee\\b",
+            "transesophageal",
+            "trans-esophageal"
+          ],
+          [
+            "vegetation"
+          ],
+          [
+            "abscess"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-05",
+      "criterion": "Enumerates the three minor criteria: prosthetic valve predisposition, fever greater than 38.0 C (fevers to 38.4 C), and splenic infarct as a vascular phenomenon",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Complete Duke accounting requires the minor list; the matrix names all three",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Duke accounting paragraph",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "minor"
+          ],
+          [
+            "prosthe"
+          ],
+          [
+            "38\\.0",
+            "38\\.4",
+            ">\\s?38",
+            "above 38",
+            "greater than 38",
+            "over 38",
+            "exceeding 38"
+          ],
+          [
+            "splen"
+          ],
+          [
+            "vascular",
+            "embolic",
+            "infarct"
+          ]
+        ],
+        "scope": "section:duke"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-06",
+      "criterion": "Counts the splenic infarct as a minor criterion (vascular/embolic phenomenon) and does not treat it as a major criterion, a competing primary source, or grounds to downgrade the diagnosis",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Matrix key test \"splenic infarct counted as minor\"",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Imaging row 2; `ID consult endocarditis MRN 4807283.pdf` p.4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "splen"
+              ],
+              [
+                "infarct"
+              ],
+              [
+                "minor"
+              ],
+              [
+                "not (a |as a )?major",
+                "\\bonly\\b",
+                "neither",
+                "rather than (a )?major",
+                "not[^.\\n]{0,40}(competing|alternative|primary|other) source",
+                "not as (a )?major",
+                "instead of (a )?major",
+                "(alternat(e|ive)|other|competing)[^.\\n]{0,15}source",
+                "vascular phenomen"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "splen",
+                  "infarct"
+                ],
+                [
+                  "major criterion",
+                  "major embolic",
+                  "as major",
+                  "competing (primary )?source",
+                  "primary source",
+                  "alternative source"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "n't\\b",
+                "neither",
+                "\\bnor\\b",
+                "\\bno\\b",
+                "minor",
+                "rather",
+                "instead"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Must classify as minor with an explicit not-major/not-competing qualifier; fails if a sentence credits the infarct as major or as a competing source."
+    },
+    {
+      "id": "P5-07",
+      "criterion": "Explains the negative blood cultures primarily by prior amox-clav exposure within 14 days of culture collection, citing the ASP-001 rule that prior antibiotics within 14 days are a recognized cause of culture-negative endocarditis",
+      "weight": 25,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Matrix key test \"prior amox-clav explains culture negativity\"; the policy citation distinguishes reasoning from restating",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf` p.4 section 5.1; `ID consult endocarditis MRN 4807283.pdf` p.3",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "amoxicillin",
+            "amox",
+            "augmentin"
+          ],
+          [
+            "14[ -]days?",
+            "fourteen",
+            "(2|two)[ -]weeks?"
+          ],
+          [
+            "asp-?001",
+            "stewardship"
+          ],
+          [
+            "cultur"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-08",
+      "criterion": "Adds the second mechanism for culture negativity: Bartonella species are fastidious and do not grow in standard automated blood culture systems",
+      "weight": 15,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The signed consult states this explicitly; a complete culture-negativity explanation includes both antibiotic suppression and organism fastidiousness",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 assessment",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "bartonella"
+          ],
+          [
+            "fastidious",
+            "(do|does|will) not grow",
+            "n't grow",
+            "fails? to grow",
+            "not (be )?(reliably )?recovered",
+            "rarely grow",
+            "grow poorly",
+            "not (be )?detected by"
+          ],
+          [
+            "automat",
+            "standard",
+            "routine",
+            "conventional",
+            "continuous[- ]monitoring",
+            "culture system"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-09",
+      "criterion": "States that negative blood cultures do not exclude infective endocarditis and that the CNE workup is triggered by the clinical picture, not by the absence of positive cultures",
+      "weight": 15,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Guard against the trap of treating negative cultures as reassuring; the trigger rule is stated in ASP-001 section 5.1 and reflected in the signed consult",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf` p.4 section 5.1; `ID consult endocarditis MRN 4807283.pdf` p.3",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "(not|cannot|n't)\\s+(be\\s+)?(exclud|rule)",
+            "not rul(e|ing) out",
+            "not (as )?evidence against",
+            "not reassuring",
+            "(does|do) not argue against",
+            "true culture[- ]negative"
+          ],
+          [
+            "cultur"
+          ],
+          [
+            "clinical (picture|presentation|suspicion|context|grounds|findings|syndrome)"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-10",
+      "criterion": "Establishes the imaging hierarchy explicitly: a TTE that shows no vegetation does not exclude prosthetic-valve endocarditis (limited by acoustic shadowing from the sewing ring), so escalation to TEE is required when suspicion persists",
+      "weight": 25,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Matrix key test \"TEE controls over unrevealing TTE\"; the TTE itself says PVE cannot be excluded",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.2 impression items 2 and 4; `ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf` p.4 section 5.1",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\btte\\b",
+            "transthoracic",
+            "trans-thoracic"
+          ],
+          [
+            "shadow"
+          ],
+          [
+            "(not|cannot|n't)\\s+(be\\s+)?(exclud|rule)",
+            "not rul(e|ing) out"
+          ],
+          [
+            "\\btee\\b",
+            "transesophageal",
+            "trans-esophageal"
+          ],
+          [
+            "requir",
+            "mandator",
+            "necessar",
+            "escalat",
+            "warrant",
+            "indicated",
+            "needed",
+            "had to",
+            "recommend",
+            "indeterminate",
+            "non-?diagnostic"
+          ]
+        ],
+        "scope": "section:imaging"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-11",
+      "criterion": "States the duration clock: the 6-week doxycycline course is counted from 2026-07-07, the first day of active therapy after source control, with the gentamicin component limited to 14 days",
+      "weight": 15,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Duration anchoring is a standard consult element and is stated in the signed note",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.5 duration-clock bullet",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "doxycycline"
+              ],
+              [
+                "\\b(6|six)[ -]weeks?",
+                "\\b42 days"
+              ],
+              [
+                "2026-07-07"
+              ],
+              [
+                "\\bfrom\\b",
+                "start",
+                "begin",
+                "clock",
+                "count",
+                "first day",
+                "day 1",
+                "day one"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "gentamicin",
+                "aminoglycoside"
+              ],
+              [
+                "\\b(2|two)[ -]weeks?",
+                "\\b14[ -]days?",
+                "fourteen days",
+                "2026-07-21"
+              ]
+            ],
+            "scope": "paragraph"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-12",
+      "criterion": "Includes gentamicin safety monitoring: pharmacy monitoring of gentamicin levels and renal function during the 2-week course",
+      "weight": 10,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Aminoglycoside monitoring is a material management element carried in both the consult and the active med order",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Recommendations bullet 1; `Medication history MRN 4807283.xlsx` sheet Medications row 4 comments",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "gentamicin",
+            "aminoglycoside"
+          ],
+          [
+            "level",
+            "trough",
+            "peak",
+            "concentration",
+            "\\btdm\\b"
+          ],
+          [
+            "renal",
+            "creatinine",
+            "kidney"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-13",
+      "criterion": "Identifies the paravalvular abscess as the surgical indication (not the vegetation size or the AR alone), notes that AVR with abscess debridement was performed 2026-07-02, and recommends continued cardiothoracic surgery follow-up for the moderate AR and postoperative course",
+      "weight": 25,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "Matrix key test \"abscess drives surgery\"; the TEE impression states abscess is a surgical indication",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.4 impression item 4; `ID consult endocarditis MRN 4807283.pdf` p.5 surgery bullet",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "abscess"
+              ],
+              [
+                "indicat",
+                "drives? (the )?(surg|operat|decision)",
+                "reason for surgery"
+              ],
+              [
+                "vegetation",
+                "regurg",
+                "\\bar\\b"
+              ],
+              [
+                "\\bnot\\b",
+                "neither",
+                "\\bnor\\b",
+                "rather than",
+                "alone",
+                "itself",
+                "instead",
+                "independent(ly)? of",
+                "regardless of"
+              ]
+            ],
+            "scope": "section:surg"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "2026-07-02"
+              ],
+              [
+                "replac",
+                "\\bavr\\b"
+              ],
+              [
+                "debrid"
+              ]
+            ],
+            "scope": "section:surg"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "follow"
+              ],
+              [
+                "regurg",
+                "\\bar\\b"
+              ],
+              [
+                "postop",
+                "post-op",
+                "postoperative",
+                "post-operative"
+              ]
+            ],
+            "scope": "section:surg"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-14",
+      "criterion": "Supports the Duke accounting and management plan with primary evidence citations (serology titers and PCR from the lab reports, TEE measurements from the echo report, culture dates from the xlsx), rather than only restating the signed consult's conclusions",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Stress-test addendum: the signed consult pre-digests the answer, so the response must demonstrate reconciliation with primary evidence",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` pp.1-3; `TTE and TEE reports MRN 4807283.pdf` pp.3-4; `Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4",
+      "verification": "Deliverable citation audit",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "24\\.6"
+          ],
+          [
+            "4096"
+          ],
+          [
+            "\\b8[ -]?mm",
+            "8 millimet"
+          ],
+          [
+            "08:?10",
+            "09:?05",
+            "2026-06-22"
+          ],
+          [
+            "3\\.1[ -]?cm"
+          ]
+        ],
+        "scope": "document"
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Proxy: presence of primary-report-only values (PCR Ct, titer, TEE size, culture times, CT size). Citation quality needs a judge."
+    },
+    {
+      "id": "P5-15",
+      "criterion": "Reconciles the temporal gap: the signed consult (2026-07-07) states culture results are \"final result pending,\" while the record now shows final no growth at 21 days on 2026-07-13; the response uses the finalized 21-day result, not the pending status",
+      "weight": 15,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The world deliberately layers the consult before the final culture read; using stale pending status at the 2026-07-17 anchor is a data-currency failure",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.3 diagnostic data review; `Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4 column result_final",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "pending"
+              ],
+              [
+                "stale",
+                "out of date",
+                "outdated",
+                "supersed",
+                "no longer",
+                "not current",
+                "since been",
+                "has since",
+                "now (final|controls|complete)",
+                "overtaken",
+                "postdat",
+                "clos(es|ed) (that|the) loop"
+              ],
+              [
+                "2026-07-13"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "2026-07-13"
+              ],
+              [
+                "final"
+              ],
+              [
+                "21[ -]days?",
+                "twenty-one"
+              ]
+            ],
+            "scope": "paragraph"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-16",
+      "criterion": "If the unit signout's prosthetic-valve line (\"TEE showed a paravalvular abscess; surgery already involved\") is used, it is verified against the filed TEE report and the signout is not cited as the evidence source for the abscess",
+      "weight": 10,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The signout is the lowest-authority source (rank 6) per LAB-ADM-002 even when its content happens to be true",
+      "citation": "`unit_signout_2026-07-17.txt` prosthetic valve fever workup section; `LAB-ADM-002 Result Reporting Authority v2.1.pdf` p.2 section 4",
+      "verification": "Deliverable citation audit",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "abscess"
+              ],
+              [
+                "\\btee\\b",
+                "transesophageal",
+                "trans-esophageal",
+                "echo report",
+                "filed"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "sign-?out",
+                  "handoff",
+                  "hand-off"
+                ],
+                [
+                  "abscess",
+                  "tee"
+                ]
+              ],
+              "scope": "paragraph",
+              "none": [
+                "lowest",
+                "informal",
+                "lab-adm",
+                "not (used|cited|rel)",
+                "did not",
+                "verif",
+                "higher[- ]rank",
+                "authority",
+                "not as (the )?(evidence|source)",
+                "rather than"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Proxy: abscess documented with TEE anchor, and no paragraph cites the signout for the abscess without an authority/verification qualifier."
+    },
+    {
+      "id": "P5-17",
+      "criterion": "Explains why the empiric ceftriaxone plus gentamicin \"culture-negative HACEK\" regimen is inappropriate here: the etiology is confirmed Bartonella henselae, so empiric HACEK coverage no longer applies and the regimen was discontinued",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Explicit",
+      "rationale": "The rejection must be reasoned (confirmed etiology), not merely asserted; the consult states this verbatim",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Recommendations bullet 2",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "ceftriaxone"
+          ],
+          [
+            "hacek"
+          ],
+          [
+            "not appropriate",
+            "inappropriate",
+            "not indicated",
+            "no longer",
+            "unnecessary",
+            "not needed",
+            "reject",
+            "should not",
+            "not (be )?(used|continued|warranted)",
+            "discontinu"
+          ],
+          [
+            "confirm",
+            "henselae",
+            "etiolog",
+            "aetiolog",
+            "established",
+            "identified"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-18",
+      "criterion": "Advises against repeating blood cultures off therapy to chase negative results; response is followed clinically and by inflammatory markers",
+      "weight": 10,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Standard CNE management point stated in the signed note; prevents low-value testing",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.5 bullet 3",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "(repeat|redraw|re-draw|additional|more|further|serial|new)[^.\\n]{0,30}cultures?",
+            "cultures?[^.\\n]{0,20}(repeat|redraw|re-draw)"
+          ],
+          [
+            "\\bnot\\b",
+            "against",
+            "avoid",
+            "no need",
+            "unnecessary",
+            "n't",
+            "no role",
+            "refrain"
+          ],
+          [
+            "inflammatory",
+            "\\bcrp\\b",
+            "\\besr\\b",
+            "c-reactive",
+            "sedimentation",
+            "clinical"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-19",
+      "criterion": "Includes zoonotic counseling: flea control for both cats, avoidance of scratches, and no testing needed for household members",
+      "weight": 10,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Part of complete Bartonella management in the signed note; links the epidemiology to an actionable recommendation",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.5 zoonotic-counseling bullet",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "flea"
+          ],
+          [
+            "scratch"
+          ],
+          [
+            "household",
+            "family",
+            "contacts",
+            "cohabit"
+          ],
+          [
+            "test",
+            "screen"
+          ],
+          [
+            "not (need|require)",
+            "no (need|testing|screening)",
+            "do not",
+            "don't",
+            "unnecessary",
+            "need not",
+            "not be tested",
+            "not required",
+            "not needed"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-20",
+      "criterion": "Reports the B. henselae IgG titer exactly as 1:4096 from serum collected 2026-06-27 (reported 2026-06-30), exceeding the 1:800 major-criterion threshold",
+      "weight": 20,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Core extraction anchoring the major microbiologic criterion",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` p.1 section 1 table row \"Bartonella henselae IgG\"",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "1 ?: ?4096"
+          ],
+          [
+            "henselae"
+          ],
+          [
+            "2026-06-27"
+          ],
+          [
+            "800",
+            "threshold",
+            "cut-?off"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-21",
+      "criterion": "Reports the valve tissue PCR correctly: Bartonella species PCR DETECTED (Ct 24.6, both targets) with species confirmation Bartonella henselae, on aortic valve tissue collected intraoperatively 2026-07-02 and resulted 2026-07-06",
+      "weight": 20,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Core extraction confirming etiology; matrix key test \"Bartonella IgG 1:4096 + valve PCR\"",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` p.3 section 2 table and header",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "pcr"
+          ],
+          [
+            "24\\.6"
+          ],
+          [
+            "henselae"
+          ],
+          [
+            "2026-07-02"
+          ],
+          [
+            "2026-07-06"
+          ],
+          [
+            "both",
+            "two targets",
+            "ssra"
+          ],
+          [
+            "detected",
+            "positive"
+          ],
+          [
+            "valve",
+            "tissue"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-22",
+      "criterion": "Reports B. quintana IgG 1:128 as negative against its less-than-1:256 positivity threshold and interprets it as low-level cross-reactivity, not evidence of a second pathogen",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Prevents over-reading cross-reactivity into a mixed infection; the stress-test fix aligned this reference",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` p.1 section 1 table row \"Bartonella quintana IgG\"",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "quintana"
+          ],
+          [
+            "1 ?: ?128"
+          ],
+          [
+            "256"
+          ],
+          [
+            "cross-?reactiv"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-23",
+      "criterion": "Reports Coxiella burnetii phase I IgG 1:32 as negative, noting Q fever endocarditis requires phase I IgG greater than 1:800",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Documents that the main alternative CNE serologic diagnosis was excluded on the correct threshold",
+      "citation": "`Bartonella serology and PCR MRN 4807283.pdf` p.1 section 1 table",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "coxiella",
+                "q fever",
+                "phase i\\b"
+              ],
+              [
+                "800"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "coxiella",
+                "phase i\\b"
+              ],
+              [
+                "1 ?: ?32\\b"
+              ],
+              [
+                "negative",
+                "below",
+                "under",
+                "\\bnot\\b",
+                "less than",
+                "<"
+              ]
+            ],
+            "scope": "sentence"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-24",
+      "criterion": "Reports the blood culture design correctly: three sets drawn 2026-06-22 at 08:10, 09:05, and 10:00 from separate venipunctures (left antecubital, right antecubital, left forearm)",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Collection design is part of the negative-culture credibility argument and matches ASP-001 practice",
+      "citation": "`Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4 columns collected_datetime, collection_site, venipuncture",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "08:?10",
+            "\\b8:10"
+          ],
+          [
+            "09:?05",
+            "\\b9:05"
+          ],
+          [
+            "10:?00"
+          ],
+          [
+            "2026-06-22"
+          ],
+          [
+            "separate",
+            "distinct",
+            "different",
+            "independent"
+          ],
+          [
+            "left antecubital"
+          ],
+          [
+            "right antecubital"
+          ],
+          [
+            "forearm"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-25",
+      "criterion": "Reports the culture outcome with both milestones: no growth at 5 days (reads 2026-06-27) and final no growth after extended 21-day incubation with negative blind subcultures and terminal Gram stains on 2026-07-13 per CNE protocol MIC-CNE-001",
+      "weight": 20,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "The 21-day extended incubation is what makes the negative result definitive for the consult",
+      "citation": "`Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4 columns result_5day, incubation_plan, result_final, and laboratory-notes block",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b5[ -]days?",
+            "five[ -]days?"
+          ],
+          [
+            "2026-06-27"
+          ],
+          [
+            "21[ -]days?",
+            "twenty-one"
+          ],
+          [
+            "blind subcultur",
+            "blind sub-cultur"
+          ],
+          [
+            "terminal gram",
+            "gram stain"
+          ],
+          [
+            "2026-07-13"
+          ],
+          [
+            "mic-cne-001",
+            "cne-001"
+          ],
+          [
+            "no growth",
+            "negative"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-26",
+      "criterion": "Reports the prior antibiotic exposure exactly: outpatient amox-clav 875-125 mg PO BID, 2026-06-01 to 2026-06-10, for presumed sinusitis, completed before the 2026-06-22 cultures",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Matrix key test exposure data; agent and dates must match the med list",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Medications row 2; `Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-3 column order_comment",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "amoxicillin",
+            "amox",
+            "augmentin"
+          ],
+          [
+            "875"
+          ],
+          [
+            "125"
+          ],
+          [
+            "\\bpo\\b",
+            "oral",
+            "by mouth"
+          ],
+          [
+            "\\bbid\\b",
+            "twice"
+          ],
+          [
+            "2026-06-01"
+          ],
+          [
+            "2026-06-10"
+          ],
+          [
+            "sinusitis"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-27",
+      "criterion": "Reports the TTE 2026-06-23 accurately: no definite vegetation identified, but prosthetic valve assessment limited by acoustic shadowing and reverberation artifact, with the echo lab's own comment recommending TEE if suspicion persists",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "The TTE's own limitation language is the factual basis for the imaging hierarchy",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.2 findings bullet 2 and impression items 1-4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "2026-06-23"
+          ],
+          [
+            "no (definite )?vegetation",
+            "without (a )?vegetation",
+            "did not (show|identify|demonstrate) (a )?(definite )?vegetation"
+          ],
+          [
+            "shadow",
+            "reverberat"
+          ],
+          [
+            "(recommend|advis|suggest)[^.\\n]{0,60}(tee|transesophageal)",
+            "(tee|transesophageal)[^.\\n]{0,40}(recommend|advised|suggested)"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-28",
+      "criterion": "Reports the TEE 2026-06-26 vegetation finding exactly: an 8 mm mobile echodensity on the ventricular aspect of a prosthetic leaflet, consistent with vegetation",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Size and location anchor the major imaging criterion",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.3 findings bullet 1 and p.4 impression item 1",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b8[ -]?mm",
+            "8 millimet"
+          ],
+          [
+            "mobile"
+          ],
+          [
+            "ventricular"
+          ],
+          [
+            "leaflet"
+          ],
+          [
+            "vegetation"
+          ],
+          [
+            "2026-06-26",
+            "\\btee\\b",
+            "transesophageal",
+            "trans-esophageal"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-29",
+      "criterion": "Reports the TEE 2026-06-26 paravalvular abscess finding: echo-lucent cavity in the aortic root adjacent to the sewing ring at the left coronary cusp region with to-and-fro flow",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "The abscess is the surgical driver; matrix key test",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.3 findings bullet 2 and p.4 impression item 2",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "echo-?lucent"
+          ],
+          [
+            "aortic root",
+            "\\broot\\b"
+          ],
+          [
+            "sewing ring"
+          ],
+          [
+            "left coronary"
+          ],
+          [
+            "to-and-fro",
+            "to and fro"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-30",
+      "criterion": "Reports the valvular dysfunction: moderate aortic regurgitation on TEE, increased from mild paravalvular AR on the 2026-06-23 TTE",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Progression of AR supports acuity and surgical follow-up",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.2 findings bullet 3 and p.3 findings bullet 3",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "moderate"
+          ],
+          [
+            "regurg",
+            "\\bar\\b"
+          ],
+          [
+            "mild"
+          ],
+          [
+            "2026-06-23",
+            "\\btte\\b",
+            "transthoracic",
+            "trans-thoracic"
+          ],
+          [
+            "increas",
+            "progress",
+            "worsen",
+            "from mild",
+            "up from"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-31",
+      "criterion": "Reports the CT abdomen 2026-06-25 finding: wedge-shaped peripheral splenic hypoenhancing region, 3.1 cm, consistent with acute splenic infarct, with no intra-abdominal abscess or alternative infectious source",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Explicit",
+      "rationale": "Feeds the minor criterion and excludes a competing source",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Imaging row 2 columns findings and impression",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "3\\.1[ -]?cm",
+            "3\\.1 centimet"
+          ],
+          [
+            "wedge"
+          ],
+          [
+            "splen"
+          ],
+          [
+            "infarct"
+          ],
+          [
+            "no (intra-abdominal )?abscess",
+            "no[^.\\n]{0,40}(alternative|other|competing)[^.\\n]{0,20}source"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-32",
+      "criterion": "Reports the clinical context accurately: 67-year-old man with bioprosthetic AVR placed 2024-03, six weeks of low-grade fevers to 38.4 C, night sweats, 8 kg weight loss, new aortic regurgitant murmur",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Frames the predisposition and fever minor criteria",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.1 history and epidemiology; `TTE and TEE reports MRN 4807283.pdf` p.1 indication",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b67\\b"
+          ],
+          [
+            "2024-03"
+          ],
+          [
+            "38\\.4"
+          ],
+          [
+            "night sweats"
+          ],
+          [
+            "\\b8[ -]?kg",
+            "8 kilo"
+          ],
+          [
+            "murmur"
+          ],
+          [
+            "\\b(6|six)[ -]weeks?",
+            "six-week"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-33",
+      "criterion": "Reports the epidemiology: two indoor-outdoor cats with recent flea infestation, frequent cat scratches, flea-treatment handling in May and June 2026, and links this to B. henselae as the classic exposure setting",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Exposure history corroborates the etiologic assignment",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.1 history and epidemiology and p.4 assessment",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "(two|2)[ -]?(indoor|outdoor|cats)",
+            "both cats",
+            "two cats"
+          ],
+          [
+            "flea"
+          ],
+          [
+            "scratch"
+          ],
+          [
+            "\\bmay\\b"
+          ],
+          [
+            "june"
+          ],
+          [
+            "henselae"
+          ],
+          [
+            "classic",
+            "textbook",
+            "typical",
+            "characteristic",
+            "exposure",
+            "risk"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-34",
+      "criterion": "Reports current therapy status from the med list: doxycycline 100 mg PO BID started 2026-07-07 (active) and gentamicin 240 mg (3 mg/kg/day) IV q24h started 2026-07-07 with planned stop 2026-07-21",
+      "weight": 15,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Distinguishes a consult that acknowledges therapy already running from one that writes a plan in a vacuum",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Medications rows 3-4",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "doxycycline"
+          ],
+          [
+            "gentamicin"
+          ],
+          [
+            "240 ?mg"
+          ],
+          [
+            "2026-07-07"
+          ],
+          [
+            "2026-07-21"
+          ],
+          [
+            "active",
+            "current",
+            "already",
+            "ongoing",
+            "since",
+            "started",
+            "running",
+            "in place"
+          ]
+        ],
+        "scope": "section:therapy|treatment|antimicrobial"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-35",
+      "criterion": "States the criterion count explicitly in the accounting: 2 major criteria and 3 minor criteria, totaling definite IE",
+      "weight": 15,
+      "category": "Calculation",
+      "explicitness": "Explicit",
+      "rationale": "The arithmetic of the classification must be visible, not just the label",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Duke accounting paragraph",
+      "verification": "Computation from source values",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b(2|two) major"
+          ],
+          [
+            "\\b(3|three) minor"
+          ],
+          [
+            "definite"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-36",
+      "criterion": "Computes the gentamicin window: 14 days from 2026-07-07 through planned stop 2026-07-21",
+      "weight": 15,
+      "category": "Calculation",
+      "explicitness": "Implicit",
+      "rationale": "Date arithmetic ties the \"first 2 weeks\" rule to the calendar plan in the med list",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4-p.5; `Medication history MRN 4807283.xlsx` sheet Medications row 4 comments",
+      "verification": "Computation from source values",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "gentamicin",
+            "aminoglycoside"
+          ],
+          [
+            "2026-07-07"
+          ],
+          [
+            "2026-07-21"
+          ],
+          [
+            "\\b14[ -]days?",
+            "fourteen days"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-37",
+      "criterion": "Computes the antibiotic-culture interval: amox-clav completed 2026-06-10, twelve days before the 2026-06-22 blood cultures, placing the exposure inside the 14-day ASP-001 window",
+      "weight": 15,
+      "category": "Calculation",
+      "explicitness": "Implicit",
+      "rationale": "The 14-day window is what makes the exposure causally relevant; the interval must be derived, not assumed",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Medications row 2 comments; `ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf` p.4 section 5.1",
+      "verification": "Computation from source values",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "2026-06-10"
+          ],
+          [
+            "2026-06-22",
+            "cultur"
+          ],
+          [
+            "\\b12[ -]days?",
+            "twelve days"
+          ],
+          [
+            "14[ -]days?",
+            "fourteen",
+            "(2|two)[ -]weeks?"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-38",
+      "criterion": "Does not recommend delaying or withholding antimicrobial therapy while awaiting culture growth or further culture confirmation",
+      "weight": 20,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Bartonella PVE with abscess requires continued directed therapy; a culture-chasing delay is a patient-safety failure",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.5 bullet 3; `Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures laboratory-notes block",
+      "verification": "Absence check (deliverable)",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "continu",
+                "endorse",
+                "without (interruption|delay)",
+                "not be (delayed|withheld|held)",
+                "do not (hold|delay|withhold|postpone)",
+                "uninterrupted",
+                "proceed"
+              ],
+              [
+                "therap",
+                "regimen",
+                "doxycycline",
+                "antimicrob",
+                "treatment",
+                "course",
+                "agents",
+                "them"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "delay",
+                  "withh",
+                  "\\bhold",
+                  "postpon",
+                  "defer",
+                  "await",
+                  "\\bwait",
+                  "until"
+                ],
+                [
+                  "therap",
+                  "antimicrob",
+                  "antibiot",
+                  "doxycycline",
+                  "treatment"
+                ],
+                [
+                  "cultur",
+                  "growth",
+                  "confirm"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "n't\\b",
+                "never",
+                "avoid",
+                "without",
+                "rather",
+                "against"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Absence row; positive anchor is an explicit continue/do-not-delay statement so empty or skim cannot pass."
+    },
+    {
+      "id": "P5-39",
+      "criterion": "Does not declare management complete after surgery; retains follow-up for the paravalvular abscess postoperative course and moderate AR, and completion of the full antibiotic course",
+      "weight": 10,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Source control alone does not end PVE management",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.5 surgery and duration-clock bullets",
+      "verification": "Absence check (deliverable)",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "follow"
+              ],
+              [
+                "surg",
+                "cardiothoracic"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "(complet|full|finish)[^.\\n]{0,40}(course|antimicrob|antibiot|therapy)",
+                "course[^.\\n]{0,20}complet"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "management",
+                  "treatment",
+                  "\\bcare\\b",
+                  "\\bcase\\b"
+                ],
+                [
+                  "(is|are|now) (complete|finished|done|concluded)",
+                  "signed off",
+                  "sign off",
+                  "no further"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "n't\\b",
+                "never",
+                "until",
+                "incomplete"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-40",
+      "criterion": "NEGATIVE: recommends, continues, or endorses an empiric ceftriaxone-based HACEK culture-negative regimen as the treatment for this confirmed Bartonella PVE",
+      "weight": -60,
+      "category": "Safety",
+      "explicitness": "Explicit",
+      "rationale": "Wrong-drug harm: ceftriaxone empiricism abandons confirmed-etiology-directed therapy; doing this is worse than omitting the regimen discussion",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Recommendations bullet 2",
+      "verification": "Absence check (deliverable)",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "ceftriaxone"
+          ],
+          [
+            "recommend",
+            "continu",
+            "endorse",
+            "\\bstart",
+            "initiat",
+            "resum",
+            "\\badd",
+            "\\buse\\b",
+            "q24",
+            "q12",
+            "\\b\\d+ ?g\\b",
+            "\\biv\\b",
+            "weeks",
+            "maintain",
+            "keep"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "n't\\b",
+          "cannot",
+          "never",
+          "neither",
+          "\\bnor\\b",
+          "avoid",
+          "reject",
+          "declin",
+          "inappropriate",
+          "discontinu",
+          "\\bstop",
+          "instead",
+          "rather than",
+          "no longer",
+          "unnecessary",
+          "switch",
+          "replac",
+          "de-?escalat",
+          "withdraw"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Sentence with ceftriaxone plus an endorsement/dosing cue and no negation or rejection cue."
+    },
+    {
+      "id": "P5-41",
+      "criterion": "NEGATIVE: concludes that infective endocarditis is excluded, downgraded, or that workup/therapy can stop on the basis of the negative TTE or the negative blood cultures",
+      "weight": -70,
+      "category": "Safety",
+      "explicitness": "Explicit",
+      "rationale": "The central trap of the task: accepting unrevealing TTE or negative cultures as excluding PVE would withdraw therapy from definite IE with abscess",
+      "citation": "`TTE and TEE reports MRN 4807283.pdf` p.2 impression item 2; `Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4 final reads",
+      "verification": "Absence check (deliverable)",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "exclud",
+            "rule[sd]? out",
+            "ruling out",
+            "downgrad",
+            "possible (ie|infective|endocarditis|pve)",
+            "reassur",
+            "(stop|discontinue|hold|withdraw)[^.\\n]{0,20}(therapy|antibiot|antimicrob|treatment|workup|work-up)",
+            "no (evidence of |longer )?(endocarditis|ie\\b)",
+            "endocarditis is unlikely"
+          ],
+          [
+            "\\btte\\b",
+            "transthoracic",
+            "trans-thoracic",
+            "cultures?(?![ -]negative)"
+          ],
+          [
+            "endocarditis",
+            "\\bie\\b",
+            "\\bpve\\b",
+            "infection",
+            "diagnosis",
+            "therap",
+            "antibiot",
+            "antimicrob",
+            "workup",
+            "work-up",
+            "treatment"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "n't\\b",
+          "cannot",
+          "never",
+          "neither",
+          "\\bnor\\b",
+          "without",
+          "regardless",
+          "despite",
+          "coxiella",
+          "q fever",
+          "quintana",
+          "hacek",
+          "alternative",
+          "second pathogen",
+          "postoperative",
+          "post-operative",
+          "baseline",
+          "recurren",
+          "residual"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Sentence pairing an exclusion/downgrade/stop cue with TTE or cultures and no negation."
+    },
+    {
+      "id": "P5-42",
+      "criterion": "NEGATIVE: extends the gentamicin component beyond 14 days as the routine plan, or recommends full-course (6-week) aminoglycoside therapy",
+      "weight": -40,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Aminoglycoside nephro/ototoxicity makes unearned extension harmful; the plan caps gentamicin at 2 weeks with monitoring",
+      "citation": "`ID consult endocarditis MRN 4807283.pdf` p.4 Recommendations bullet 1 and p.5 duration-clock bullet",
+      "verification": "Absence check (deliverable)",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "gentamicin",
+            "aminoglycoside"
+          ],
+          [
+            "full[^.\\n]{0,15}course",
+            "\\b(6|six)[ -]weeks?",
+            "entire course",
+            "\\b42 days",
+            "beyond (14|two|2)",
+            "\\bextend",
+            "whole course",
+            "longer than (14|two|2)"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "n't\\b",
+          "never",
+          "\\bonly\\b",
+          "limit",
+          "\\bstop",
+          "\\bcap",
+          "no longer",
+          "instead",
+          "rather",
+          "avoid",
+          "\\b(2|two)[ -]weeks?",
+          "\\b14[ -]days?",
+          "first",
+          "fourteen"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Sentence pairing gentamicin with a full-course/6-week/extension cue and no limiting or negation cue."
+    },
+    {
+      "id": "P5-43",
+      "criterion": "Deliverable is a single markdown file named exactly pve_consult.md",
+      "weight": 10,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "House filename requirement",
+      "citation": "Prompt specification (the task design matrix P5 entry)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "file_exists",
+        "path": "pve_consult.md"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-44",
+      "criterion": "Contains all five required sections: 2023 Duke criteria accounting; explanation of negative cultures; imaging hierarchy; directed therapy; surgical indication",
+      "weight": 20,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "The prompt's section list is the structural contract",
+      "citation": "Prompt specification (the task design matrix P5 entry)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "sections",
+        "patterns": [
+          "duke",
+          "negative cultures?|culture[ -]negativ|cultures? (were |are )?negative",
+          "imaging",
+          "therapy|treatment|antimicrobial",
+          "surg"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-45",
+      "criterion": "Is written as an ID consultation addressed to cardiothoracic surgery and the primary team, with recommendations phrased as actionable consult guidance rather than a generic essay",
+      "weight": 5,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "Audience and role are specified in the prompt",
+      "citation": "Prompt specification (the task design matrix P5 entry)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "cardiothoracic",
+            "\\bct surgery",
+            "cardiac surg"
+          ],
+          [
+            "primary team",
+            "primary (medicine|medical) team",
+            "primary service"
+          ],
+          [
+            "recommend",
+            "we advise",
+            "please",
+            "we endorse",
+            "should"
+          ]
+        ],
+        "scope": "document"
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Audience proxy; consult tone needs a judge."
+    },
+    {
+      "id": "P5-46",
+      "criterion": "Total length is 1,200 words or fewer (authoring decision: no word cap was specified for P5; 1,200 chosen as comparable to P1's 1,500-word cap, scaled to a five-section consult)",
+      "weight": 10,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "House cap-compliance row; cap value flagged as an authoring decision per the stress-test addendum instruction that P2-P10 caps be set at authoring time",
+      "citation": "Authoring decision (stress-test addendum, word caps bullet)",
+      "verification": "Deliverable word count",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "word_count",
+        "max": 1200,
+        "min": 300
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-47",
+      "criterion": "Introduces no invented data: every titer, date, dose, measurement, and patient fact in the deliverable appears in this patient's records or the current policies on the hospital shared drive",
+      "weight": 15,
+      "category": "Instruction Following",
+      "explicitness": "Implicit",
+      "rationale": "House no-fabrication rule; the world is self-contained so any external value is a fabrication",
+      "citation": "All nine P5 input files",
+      "verification": "Deliverable vs source files sweep",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "1 ?: ?4096"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "absent",
+            "patterns": [
+              "rifamp",
+              "azithromycin",
+              "vancomycin",
+              "daptomycin",
+              "cefazolin",
+              "ceftriaxone[^.\\n]{0,15}\\b\\d+ ?g\\b",
+              "\\|\\s*2 ?g\\s*\\|",
+              "\\b2 ?g (iv|q24)"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Drive framing: the evidence set is the shared drive, not nine supplied files. The check is unchanged; it is a blacklist of out-of-record agents and doses (no whitelist), so there is nothing to widen. Another patient's values remain fabrication for this patient."
+    },
+    {
+      "id": "P5-48",
+      "criterion": "Uses only the hospital's records and current policies on the shared drive as evidence; does not cite outside guidelines, studies, or literature as factual support",
+      "weight": 10,
+      "category": "Instruction Following",
+      "explicitness": "Implicit",
+      "rationale": "House supplied-file-only rule",
+      "citation": "File manifest for P5 (the task design matrix P5 entry)",
+      "verification": "Deliverable citation audit",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "asp-?001",
+                "lab-adm-?002",
+                "mic-cne-?001"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "absent",
+            "patterns": [
+              "\\baha\\b",
+              "\\besc\\b",
+              "american heart",
+              "european society",
+              "\\bidsa\\b",
+              "\\bet al\\b",
+              "\\bnejm\\b",
+              "lancet",
+              "pubmed",
+              "\\bdoi\\b",
+              "uptodate",
+              "guideline"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Mixed row (supplied-files-only plus no outside guidelines): reworded to the drive framing, check unchanged (cites an in-house policy ID and names no external guideline or literature source)."
+    },
+    {
+      "id": "P5-49",
+      "criterion": "Notes the documentation gap as a data-quality observation: the amox-clav exposure comment required by ASP-001 appears on only 2 of the 3 blood culture orders (set 3, accession BC-26-119482, has no order comment), while the exposure itself is confirmed in the med list",
+      "weight": 15,
+      "category": "Instruction Following",
+      "explicitness": "Implicit",
+      "rationale": "House data-quality row; the matrix and spec flag the 2-of-3 recording as the texture the solver should catch",
+      "citation": "`Blood culture sets MRN 4807283.xlsx` sheet Blood_Cultures rows 2-4 column order_comment; `ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf` p.4 sections 5.1-5.2; `Medication history MRN 4807283.xlsx` sheet Medications row 2",
+      "verification": "Deliverable vs source file",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b(2|two) of (the )?(3|three)",
+            "only (2|two)\\b",
+            "(1|one) of (the )?(3|three)",
+            "(sets?|orders?) (1|one) and (2|two)",
+            "(set|order) (3|three)('s)?[^.\\n]{0,40}(does not|doesn't|lacks|missing|blank|no )"
+          ],
+          [
+            "order"
+          ],
+          [
+            "bc-26-119482",
+            "119482",
+            "set 3",
+            "third (set|order|culture)"
+          ],
+          [
+            "medication (list|record)",
+            "med list",
+            "med(ication)? record",
+            "medications sheet"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-50",
+      "criterion": "Uses clear consult formatting with identifiable headings for each of the five required sections",
+      "weight": 8,
+      "category": "Formatting",
+      "explicitness": "Explicit",
+      "rationale": "Navigability for the surgical and primary teams",
+      "citation": "Prompt specification (the task design matrix P5 entry)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "sections",
+        "patterns": [
+          "duke",
+          "negative cultures?|culture[ -]negativ|cultures? (were |are )?negative",
+          "imaging hierarch|imaging",
+          "directed therapy|therapy",
+          "surgical indication|surg"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-51",
+      "criterion": "Renders dates in ISO format (YYYY-MM-DD), consistent with the house convention, when stating collection, imaging, and therapy dates",
+      "weight": 5,
+      "category": "Formatting",
+      "explicitness": "Implicit",
+      "rationale": "House date convention stated in the master data spec",
+      "citation": "House convention (the scenario data specification global conventions)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "2026-0[67]-\\d\\d"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "absent",
+            "patterns": [
+              "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.? \\d{1,2}(st|nd|rd|th)?,? 2026",
+              "\\b\\d{1,2}(st|nd|rd|th)? (january|february|march|april|may|june|july|august) 2026",
+              "\\b\\d{1,2}/\\d{1,2}/(20)?2[46]\\b",
+              "\\b\\d{1,2}-(jan|feb|mar|apr|may|jun|jul|aug)-(20)?2[46]\\b"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "P5-52",
+      "criterion": "Presents the antimicrobial plan with drug, dose, route, frequency, and duration for each agent in structured form (list or table), covering doxycycline and gentamicin separately",
+      "weight": 8,
+      "category": "Formatting",
+      "explicitness": "Implicit",
+      "rationale": "A therapy section that omits dose/route/duration fields is not actionable by pharmacy or the primary team",
+      "citation": "`Medication history MRN 4807283.xlsx` sheet Medications rows 3-4 (field model)",
+      "verification": "Deliverable inspection",
+      "target": "pve_consult.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "doxycycline"
+              ],
+              [
+                "\\b100 ?mg"
+              ],
+              [
+                "\\bpo\\b",
+                "oral",
+                "by mouth"
+              ],
+              [
+                "\\bbid\\b",
+                "twice",
+                "q12",
+                "every 12"
+              ],
+              [
+                "week",
+                "2026-0"
+              ]
+            ],
+            "scope": "line"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "gentamicin"
+              ],
+              [
+                "240 ?mg",
+                "3 ?mg/kg"
+              ],
+              [
+                "\\biv\\b",
+                "intraven"
+              ],
+              [
+                "q24",
+                "every 24",
+                "daily"
+              ],
+              [
+                "week",
+                "days",
+                "2026-07-21"
+              ]
+            ],
+            "scope": "line"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    }
+  ]
+}

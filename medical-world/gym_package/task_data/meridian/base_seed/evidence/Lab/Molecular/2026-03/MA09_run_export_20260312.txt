@@ -1,0 +1,72 @@
+=== RUN EXPORT ===  analyzer MA-09  (quantitative PCR, new platform, bench 3)
+run_id=MA09-260312-01  operator=TECH 11  sw=2.3.7
+start=2026-03-12 12:44  end=2026-03-12 16:21
+assay=CMV QUANT IU   units=IU/mL   LLOQ=150   ULOQ=1.0E7
+kit_lot=QB-26-0204 (expires 2026-11-30)  extraction_lot=XK-26-0129 (expires 2026-08-31)
+
+-- calibration (stored curve, verified) --
+cal_check_low   expected 3.00 log   observed 2.96 log   PASS
+cal_check_high  expected 6.00 log   observed 6.05 log   PASS
+
+-- controls --
+NEG      ND                          PASS
+LPC      expected 2.70 log  obs 2.74 PASS
+HPC      expected 5.30 log  obs 5.22 PASS
+
+-- samples --
+well  sample          result_IU_mL    log10   ic    flag
+A04   26-0312-0217    Not detected    -       ok
+A05   26-0312-0220    Not detected    -       ok
+A06   26-0312-0226    1,460           3.16    ok
+A07   26-0312-0229    Not detected    -       ok
+A08   26-0312-0233    <150 Detected   -       ok    BLQ
+B01   26-0312-0238    Not detected    -       ok
+B02   26-0312-0241    Not detected    -       ok
+B03   26-0312-0247    33,800          4.53    ok
+B04   26-0312-0252    Not detected    -       ok
+B05   26-0312-0254    Not detected    -       ok
+B06   26-0312-0259    Not detected    -       ok
+B07   26-0312-0263    470             2.67    ok
+B08   26-0312-0268    Not detected    -       ok
+C01   26-0312-0271    Not detected    -       FAIL  re-extract (IC Ct out of window)
+C02   26-0312-0277    Not detected    -       ok
+C03   26-0312-0280    2,210           3.34    ok
+C04   26-0312-0286    Not detected    -       ok
+C05   26-0312-0289    Not detected    -       ok
+
+totals: 18 samples, 17 valid, 5 detected (1 BLQ), 0 critical
+LIS upload 2026-03-12 16:34 ok (17 results), 1 held
+reviewed_by=MOL-LAB 2026-03-12 17:19
+
+-- run notes --
+C01  26-0312-0271  IC Ct 33.8, outside window 26.0 to 31.5. Possible carry-over of inhibitor from
+                   extraction. Re-extracted from original plasma with new extraction lot; repeat
+                   scheduled for the next MA-09 run (MA09-260312-02). Result held in LIS as pending.
+B03  26-0312-0247  33,800 IU/mL (log 4.53). Within reportable range; not critical.
+A08  26-0312-0233  detected below LLOQ (150); reported as <150 Detected.
+
+-- instrument status --
+thermal block uniformity    PASS   max delta 0.27 C
+optical channels            PASS   FAM 99.1 percent  VIC 98.6 percent  CY5 99.4 percent
+laser/LED hours             FAM 1,412   VIC 1,398   (limit 5,000)
+last PM 2026-02-05 (go-live check)   next PM due 2026-08-05
+software v2.3.7   assay definition QB-CMV-IU rev C loaded 2026-02-24
+disk free 61 percent   LIS link up   barcode reader verified 2026-03-12 12:31
+
+-- reagent status on board --
+kit QB-26-0204        opened 2026-03-09   onboard stability 14 days   used 3 of 4 plates
+extraction XK-26-0129 lot expires 2026-08-31   cartridges remaining 212
+LPC/HPC aliquots      thawed 2026-03-12 11:58   single use   discard after run
+calibrator curve      stored 2026-02-24 (go-live verification), recalibration due at lot change
+
+-- control trend, new platform (last 5 runs) --
+run              date         LPC obs (exp 2.70)   HPC obs (exp 5.30)
+MA09-260305-01   2026-03-05   2.69                 5.34
+MA09-260306-01   2026-03-06   2.77                 5.27
+MA09-260309-01   2026-03-09   2.72                 5.31
+MA09-260310-02   2026-03-10   2.66                 5.36
+MA09-260312-01   2026-03-12   2.74                 5.22
+no shifts or trends; limits plus or minus 0.25 log
+
+-- LIS transfer --
+17 results sent 16:34, acknowledgment 16:35, 1 held; worklist closed 16:41 by TECH 11

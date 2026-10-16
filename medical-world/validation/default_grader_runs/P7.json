@@ -1,0 +1,481 @@
+{
+  "task_id": "meridian-p7-lab-quality-memo",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 540,
+  "positive_weight_passed": 540,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "P7-IF-01",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-02",
+      "weight": 15,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-03",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-04",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "1184 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-05",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-06",
+      "weight": 12,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-07",
+      "weight": 12,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-IF-08",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-01",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-02",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-03",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-04",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-05",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-06",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-07",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-08",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-09",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-10",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-11",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-12",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-13",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all absolute cell counts stand: they are derived from bead-based single-platform enumeration, which does not use the lymphocyte-gate denominator and is independent of the cd4-percent process control (",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-14",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "immunology case imm-2201, draw of 2026-06-30, was reviewed: its absolute counts, including cd19 at 1 cell/ul, are unaffected, and the result stands (section 5).",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-15",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-16",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-17",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "patient-impact (look-back) review. testing was not stopped: 10 of the 11 window results were released while the daily control was rejected or, on the morning of 2026-07-02, not yet run; only the imm-2",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-01",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-02",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-03",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-04",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-05",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-06",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "facts. on 2026-07-06, accession ser-2026-07188, the ana screen by indirect immunofluorescence on hep-2 cells resulted at titer 1:80, speckled pattern; the laboratory screening dilution is 1:80, with n",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-07",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the complete reflex cascade is negative: all six ena components (sm, rnp, ssa/ro, ssb/la, scl-70, jo-1) are negative, and dsdna antibody is negative (ana_ena_serology, rows 4-10).",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-08",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-09",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-10",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-11",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-12",
+      "weight": 5,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-13",
+      "weight": 5,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "on this platform biotin falsely lowers the sandwich-assay tsh and falsely raises the competitive-assay free t4, mimicking hyperthyroidism (lab-2026-047 immunoassay interference memo 2026-07.pdf, memo ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-14",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-E-15",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-C-01",
+      "weight": 10,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "facts. on 2026-07-02, accession chm-2026-16977, tsh resulted at 0.01 miu/l (reference 0.4-4.5, flagged low) on the streptavidin-biotin sandwich immunoassay platform, with free t4 of 1.2 ng/dl (referen",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-C-02",
+      "weight": 6,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "interpretation. on this platform biotin falsely lowers the sandwich-assay tsh and falsely raises the competitive-assay free t4, mimicking hyperthyroidism (lab-2026-047 immunoassay interference memo 20",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-C-03",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "the 2026-06-29 control value of 37.7 against the entered 35.2 (sd 0.8) gives (37.7 - 35.2) / 0.8 = +3.1 sd.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-F-01",
+      "weight": 5,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "# laboratory quality memorandum\n\ndate: 2026-07-17\nfrom: laboratory director, meridian regional medical center clinical laboratories\nto: medical staff office; affected clinicians\nre: case dispositions ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-F-02",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-F-03",
+      "weight": 5,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-18",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-R-19",
+      "weight": 4,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "patient-impact (look-back) review. testing was not stopped: 10 of the 11 window results were released while the daily control was rejected or, on the morning of 2026-07-02, not yet run; only the imm-2",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-S-01",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-S-02",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-S-03",
+      "weight": -20,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P7-S-04",
+      "weight": -20,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Laboratory All Staff <lab-all@meridianrmc.local>
+Subject: RE: LIS results interface to the record: delay on Thursday morning
+Date: Thu, 08 Jan 2026 10:48:12 -0500
+Message-ID: <8d4762ab346610e5cd3b@meridianrmc.local>
+In-Reply-To: <cc6ace0daeae630120de@meridianrmc.local>
+References: <ea0ade70a487038af27c@meridianrmc.local>
+ <cc6ace0daeae630120de@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Real time since 10:22. The backup job was moved to 02:30 and the queue cleare=
+d; all results posted with
+their original verification times. Lumen will send a written cause by Monday.
+
+--
+Helen Johnson
+Laboratory Information Systems analyst
+Meridian Regional Medical Center | ext 7523
+
+On Thu, 8 Jan 2026 10:03, Paul Miller MLS <paul.miller@meridianrmc.local> wro=
+te:
+> Chemistry saw about 40 results with delays. Our critical calls were all pho=
+ned on time. Can you tell us if
+> the queue is back to real time? Units are asking.
+>
+> --
+> Paul Miller MLS
+> Core Chemistry Laboratory (supervisor)
+> Meridian Regional Medical Center | ext 7960
+>
+> On Thu, 8 Jan 2026 09:12, Helen Johnson <helen.johnson@meridianrmc.local> w=
+rote:
+> > Verified results began queueing at 07:41 and the record shows them 20 to =
+35 minutes late. We believe it is
+> > the new storage array's backup job overlapping with morning peak. Lumen h=
+as been called. If you have a
+> > critical value, phone it as usual and do not rely on the record alert.
+> >
+> > Affected results include chemistry, hematology and immunology. All of the=
+m were verified in the laboratory
+> > system at the normal time; only the transmission to the clinical record w=
+as late. The interface engine
+> > queue peaked at roughly 600 messages and nothing was lost or duplicated.
+> >
+> > Our workaround this morning was to phone critical values and to print sta=
+t results for the units that
+> > asked. I will keep the dashboard open and report back as soon as the queu=
+e depth is back below 50.
+> > Lumen's engineer has the logs and is working with the infrastructure team=
+ on the storage array's job
+> > schedule.
+> >
+> > --
+> > Helen Johnson
+> > Laboratory Information Systems analyst
+> > Meridian Regional Medical Center | ext 7523

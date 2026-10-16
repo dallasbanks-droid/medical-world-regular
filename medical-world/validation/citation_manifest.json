@@ -1,0 +1,2126 @@
+{
+ "drive_files": 1247,
+ "artifacts": {
+  "README.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "TASKS.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "docs/CLINICAL_REVIEW_STATUS.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "docs/SOLVER_ISOLATION.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "docs/SOURCE_REUSE_AND_INDEPENDENCE.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "docs/source_reuse_matrix.json": {
+   "resolved": 49,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/inkling/meridian/config.yaml": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/inkling/meridian/pgym.yaml.template": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/inkling/meridian/tasks.jsonl": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/base_seed/MANIFEST.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0002_solution.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0003_solution.yaml": {
+   "resolved": 13,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0004_solution.yaml": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0005_solution.yaml": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0006_solution.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0007_solution.yaml": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0008_solution.yaml": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0009_solution.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0010_solution.yaml": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0011_solution.yaml": {
+   "resolved": 21,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/solutions/meridian_0013_solution.yaml": {
+   "resolved": 51,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0002/meridian_0002.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0003/meridian_0003.yaml": {
+   "resolved": 13,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0004/meridian_0004.yaml": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0005/meridian_0005.yaml": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0006/meridian_0006.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0007/meridian_0007.yaml": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0008/meridian_0008.yaml": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0009/meridian_0009.yaml": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0010/meridian_0010.yaml": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0011/meridian_0011.yaml": {
+   "resolved": 21,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "gym_package/task_data/meridian/worlds/meridian_0013/meridian_0013.yaml": {
+   "resolved": 51,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "release/solver_allowlist.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/evidence_key.json": {
+   "resolved": 93,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/gold_source_verification.md": {
+   "resolved": 21,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/prompt_hinted.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/rubric.json": {
+   "resolved": 22,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/rubric.md": {
+   "resolved": 22,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P10_iei-triage-summary/walkthrough.md": {
+   "resolved": 16,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/evidence_key.json": {
+   "resolved": 154,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/gold_answer.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/gold_source_verification.md": {
+   "resolved": 49,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/prompt_hinted.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/rubric.json": {
+   "resolved": 47,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/rubric.md": {
+   "resolved": 47,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P12_weekend-coverage-handoff/walkthrough.md": {
+   "resolved": 39,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/evidence_key.json": {
+   "resolved": 58,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/fixtures/blind_review.json": {
+   "resolved": 1,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/gold_source_verification.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/prompt_hinted.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/rubric.json": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/rubric.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P1_scid-action-memo/walkthrough.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/evidence_key.json": {
+   "resolved": 73,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/gold_source_verification.md": {
+   "resolved": 13,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/prompt_hinted.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/rubric.json": {
+   "resolved": 13,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/rubric.md": {
+   "resolved": 13,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P2_xla-reclassification-consult/walkthrough.md": {
+   "resolved": 11,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/evidence_key.json": {
+   "resolved": 48,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/fixtures/blind.md": {
+   "resolved": 1,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/fixtures/paraphrase.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/fixtures/trapped.md": {
+   "resolved": 1,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/gold_answer.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/gold_source_verification.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/prompt_hinted.md": {
+   "resolved": 1,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/rubric.json": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/rubric.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P3_cmv-resistance-plan/walkthrough.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/evidence_key.json": {
+   "resolved": 28,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/gold_source_verification.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/prompt_hinted.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/rubric.json": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/rubric.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P4_auris-outbreak/walkthrough.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/evidence_key.json": {
+   "resolved": 54,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/gold_source_verification.md": {
+   "resolved": 8,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/prompt_hinted.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/rubric.json": {
+   "resolved": 8,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/rubric.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P5_pve-consult/walkthrough.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/evidence_key.json": {
+   "resolved": 40,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/gold_source_verification.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/prompt_hinted.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/rubric.json": {
+   "resolved": 8,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/rubric.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P6_cgd-memo/walkthrough.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/evidence_key.json": {
+   "resolved": 16,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/fixtures/blind.md": {
+   "resolved": 3,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/fixtures/paraphrase.md": {
+   "resolved": 5,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/fixtures/trapped.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/gold_answer.md": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/gold_source_verification.md": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/prompt_hinted.md": {
+   "resolved": 5,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/rubric.json": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/rubric.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P7_lab-quality-memo/walkthrough.md": {
+   "resolved": 6,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/evidence_key.json": {
+   "resolved": 24,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/fixtures/blind.md": {
+   "resolved": 2,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/gold_source_verification.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/prompt_hinted.md": {
+   "resolved": 5,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/rubric.json": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/rubric.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P8_measles-exposure-plan/walkthrough.md": {
+   "resolved": 9,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/evidence_key.json": {
+   "resolved": 32,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/fixtures/blind.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/fixtures/blind_review.json": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/fixtures/paraphrase.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/fixtures/trapped.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/gold_answer.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/gold_source_verification.md": {
+   "resolved": 8,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/prompt.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/prompt_hinted.md": {
+   "resolved": 0,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/rubric.json": {
+   "resolved": 8,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/rubric.md": {
+   "resolved": 10,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  },
+  "tasks/P9_asp-review/walkthrough.md": {
+   "resolved": 7,
+   "partial": [],
+   "unresolved": [],
+   "obsolete_aliases": []
+  }
+ },
+ "tasks": {
+  "P1": {
+   "world": "meridian_0002",
+   "required_evidence": [
+    {
+     "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "on_drive": true,
+     "sha256": "59a205c9886d7b7f48f0169118bd0669e3e297f28da6dcf883759e8869f1899f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "HSCT consult MRN 6906749 2026-07-08.pdf",
+     "path": "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf",
+     "on_drive": true,
+     "sha256": "5c9eb5e6ba914c0947030a5ec17e1f0edd3009b3a2fa507244a0dddf53deb6d6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "path": "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "on_drive": true,
+     "sha256": "ce9581a8b80cc299f2645fc0486501601e82e6be5a73ee3941f6958c08c82356",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "path": "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "on_drive": true,
+     "sha256": "04daf7420e1ec2a02205555aec0e9047490fff52522e8e4265486365be360b7a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "NBS result notice DBS-26-04117.pdf",
+     "path": "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf",
+     "on_drive": true,
+     "sha256": "1969a127d64c352509141c4514d5dd2cb22cb32a858644b6505aff0caaffbded",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "on_drive": true,
+     "sha256": "54a2927c0ebc849ba8cb7e4b66f2fd913933ef51f25f39801ffa30171048393f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P2": {
+   "world": "meridian_0003",
+   "required_evidence": [
+    {
+     "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "on_drive": true,
+     "sha256": "59a205c9886d7b7f48f0169118bd0669e3e297f28da6dcf883759e8869f1899f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "03f6df948fd69a19028414f6caa0e8082b23f8d73cd8a01730da5350ba65a455",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "B-cell quantitation flow MRN 4039400.xlsx",
+     "path": "Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "f35e884ec15441cc4e7146ee449591ec25a2c62be907dc8264b4e4304b1ea41b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-2026-08841 BTK.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf",
+     "on_drive": true,
+     "sha256": "75fa8af2df22b6e235debafbc680e00f2cd5b06c272ef3da36b4e09f8b8a632b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "IgG trough monitoring log MRN 4039400.xlsx",
+     "path": "Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "599dd51db3980dc23d5ad4565b03855ab16c6dab1d912ee4f6eee1a6d5a7ac2b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "path": "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "on_drive": true,
+     "sha256": "ec90c761ed32290b1d84afab02c2f17357cff4ad4a702520e83daba53efd4d3b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "BTK protein flow FC-BTK1-2026-05211.pdf",
+     "path": "Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf",
+     "on_drive": true,
+     "sha256": "e9e688ff15a5d0ec2506c94ce5463d34b9090cf424ed9c76faa759e6c9ce7c19",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+     "on_drive": true,
+     "sha256": "d797f0722f5a1ad8e97252fdc37ed5853b0677b3f3a522cda8dc8e5cc41c9d76",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Vaccine titers 2019 MRN 4039400.xlsx",
+     "path": "Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "a4bfe6492c333e384db4712760bf2719737dd2f8f7e6dd74560502e5417c33a6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "path": "Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "6ae4854a050ecb8b7a7eeaeda67cd1e5ab8c3bf7b3545d1e7a4c35b1bc711a15",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P3": {
+   "world": "meridian_0004",
+   "required_evidence": [
+    {
+     "file": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "path": "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "on_drive": true,
+     "sha256": "7f370073a3aa3751811a0c137f5f238b20077bfd8ae2cc84ca2303494828bbc2",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Transplant ID consult MRN 4644280 2026-07-15.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Transplant ID consult MRN 4644280 2026-07-15.pdf",
+     "on_drive": true,
+     "sha256": "853d864f53c58c29054ca8745a07d3343bf8bb90c28fa77bf2f411aa3aab91dc",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Renal function trend MRN 4644280.xlsx",
+     "path": "Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "7f2767ed0a66240ac6e89b32f580421092c4c323e7dfbaf510e2ca478bca470c",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "CMV PCR trend MRN 4644280.xlsx",
+     "path": "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "b14df8f3a35f26526db3dfa50237d2b012bd35b245559f058258e2a5a90d25f0",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Medication list eMAR MRN 4644280.xlsx",
+     "path": "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "1be39868a268f27696dd03fa6a12fb13b96bcb47161f5e476a701dafd836447c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "MOL-2026-014 Molecular assay change memo.pdf",
+     "path": "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf",
+     "on_drive": true,
+     "sha256": "31ebfec27d9bcdd67440272f6d62ee0cad8e1426a8bb3266b028df280e3718b3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "path": "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "on_drive": true,
+     "sha256": "99a94774c25aa1f05730bf6a2c0af7fe64052d93d8c84d0b23f572156a1b842f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "on_drive": true,
+     "sha256": "35e976dc0bd3debe6b289f2250106560d8731b56be35d4584a5a0adb9e680a2f",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [
+    "Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx",
+    "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx"
+   ],
+   "world_solution_equals_gold": true
+  },
+  "P4": {
+   "world": "meridian_0005",
+   "required_evidence": [
+    {
+     "file": "IPC 3 West ICU outbreak committee minutes.pdf",
+     "path": "Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf",
+     "on_drive": true,
+     "sha256": "144ba9e48cace745692e2b0a02decb7f034e76aa3c7c223f423ceb5ce3c63ebf",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "on_drive": true,
+     "sha256": "35e976dc0bd3debe6b289f2250106560d8731b56be35d4584a5a0adb9e680a2f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "WGS-2026-0741 Candida auris sequencing report.pdf",
+     "path": "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf",
+     "on_drive": true,
+     "sha256": "2bd148023b878f9f5df31acebfaaf8ff52cd28463406a4e4fa74a3071aad7e5a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Candida auris susceptibility results 3 West.xlsx",
+     "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+     "on_drive": true,
+     "sha256": "4096e608598e62aef5721b2f4311917ae12420edf925461527f68df28adfc6e3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Microbiology bench worksheets 2026-06.xlsx",
+     "path": "Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx",
+     "on_drive": true,
+     "sha256": "0cfc871d356fccc2be9ec3726ebf5c1edc15576aa67ebe649b24a2ac58d9d71f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "3 West ICU Candida auris line list.xlsx",
+     "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+     "on_drive": true,
+     "sha256": "fd1e991da6cbe3327f7a41d29bbd45152857c8b200aa6bcf0eff10d630b6c78a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Environmental cultures 3 West ICU 2026-05.xlsx",
+     "path": "Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx",
+     "on_drive": true,
+     "sha256": "d8001dc474dd9cdcd4015bb03094f4ba055b4910de53d7e5a138b2f9bff995d9",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "MIC-2026-031 MALDI database yeast ID memo.pdf",
+     "path": "Lab/Microbiology/Memos/MIC-2026-031 MALDI database yeast ID memo.pdf",
+     "on_drive": true,
+     "sha256": "6bb22f185670cbecd2876e4d02912c875ce5bae742b8a9a2623125646d09252d",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P5": {
+   "world": "meridian_0006",
+   "required_evidence": [
+    {
+     "file": "ID consult endocarditis MRN 4807283.pdf",
+     "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "fa920a9800a893996a4c2592824420d32115954448c24cf4b00a03941328e0c8",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "TTE and TEE reports MRN 4807283.pdf",
+     "path": "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "fe8865bb25f67660aed65ee3414058733dc0f6265b14b6c40b8bbadcb9bd6e19",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Blood culture sets MRN 4807283.xlsx",
+     "path": "Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx",
+     "on_drive": true,
+     "sha256": "e561613bca7b001b98f48144b950c5bcb68f3b285129887fd01b5117a7ce80a8",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Medication history MRN 4807283.xlsx",
+     "path": "Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx",
+     "on_drive": true,
+     "sha256": "ea07722bd1d14d93dc9154a81369220fdcbf615bde9673435bc3a3c49160952c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Bartonella serology and PCR MRN 4807283.pdf",
+     "path": "Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "0213d7ea2a51864aa417dfc42ab0e0faaed9c5a62e3bbe88a088313cba985568",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "on_drive": true,
+     "sha256": "35e976dc0bd3debe6b289f2250106560d8731b56be35d4584a5a0adb9e680a2f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P6": {
+   "world": "meridian_0007",
+   "required_evidence": [
+    {
+     "file": "Immunology consult MRN 2866580 2026-07-12.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf",
+     "on_drive": true,
+     "sha256": "dbd975c043a08b97a84d15a7036e7102d42402d313bf06f8d50161bca6b0b60b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "path": "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "on_drive": true,
+     "sha256": "1a7e2b6ec83ca640c1541cac8cfab24f81c77d23d03dc8f4ec611f8f62ae1500",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-26-05841 CYBB.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf",
+     "on_drive": true,
+     "sha256": "6046841068bee2971c4c9989c0611dee5dd932eebc23001d405b986d1beb7c55",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "on_drive": true,
+     "sha256": "59a205c9886d7b7f48f0169118bd0669e3e297f28da6dcf883759e8869f1899f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Microbiology infection history MRN 2866580.xlsx",
+     "path": "Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx",
+     "on_drive": true,
+     "sha256": "d72094732c6d04e2d4cb2ff9ec6d8637f3e496d95bd5117a2405e3aa0adc7473",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P7": {
+   "world": "meridian_0008",
+   "required_evidence": [
+    {
+     "file": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "path": "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "on_drive": true,
+     "sha256": "ec90c761ed32290b1d84afab02c2f17357cff4ad4a702520e83daba53efd4d3b",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "TSH thyroid results MRN 1445880.xlsx",
+     "path": "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+     "on_drive": true,
+     "sha256": "6bf0ed7d7f19a5166ada48122f6253d59cd3ba7378b8386ae455c70faa2f7051",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "ANA with reflex ENA results MRN 2791692.xlsx",
+     "path": "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+     "on_drive": true,
+     "sha256": "98bb59f23b568f3e7813e398695c9c5b8cb4dde001db40a55e387a2982b7ad94",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+     "path": "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+     "on_drive": true,
+     "sha256": "f22eea47bbcda1dc589efd5fa47d73660f3d5d78f815d1ff1943302f304b08de",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": true
+    }
+   ],
+   "gold_cited_drive_paths": [
+    "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+    "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+    "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+    "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+    "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "Reference/Immunoassay and serology test catalog extract.xlsx"
+   ],
+   "world_solution_equals_gold": true
+  },
+  "P8": {
+   "world": "meridian_0009",
+   "required_evidence": [
+    {
+     "file": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+     "path": "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+     "on_drive": true,
+     "sha256": "6a543b8c00039a4cbf50ee7c4ebbe2cc0d8dad7d6177c342f2811b0c36d7033d",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Measles exposure contact line list 2026-07.xlsx",
+     "path": "Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx",
+     "on_drive": true,
+     "sha256": "0231c4f5d7a4189fafbe4deb18c298a2f7ff0012a90269a0af26b1603f0a162a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "path": "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "on_drive": true,
+     "sha256": "7f370073a3aa3751811a0c137f5f238b20077bfd8ae2cc84ca2303494828bbc2",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Employee Health measles titer status 2026-07-10.txt",
+     "path": "Employee Health/Employee Health measles titer status 2026-07-10.txt",
+     "on_drive": true,
+     "sha256": "b459d0feb3779bca88a15131af5b019383d6883638a7a4375220994a6babb613",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Medication list eMAR MRN 4644280.xlsx",
+     "path": "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "1be39868a268f27696dd03fa6a12fb13b96bcb47161f5e476a701dafd836447c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Employee Health measles titer history.xlsx",
+     "path": "Employee Health/Employee Health measles titer history.xlsx",
+     "on_drive": true,
+     "sha256": "d09c91d25cb00e3940b5e58631517f2c5c1b7e6db0032baef3f60d60fbb429e4",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Measles case summary and exposure report MRN 7758161.pdf",
+     "path": "Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf",
+     "on_drive": true,
+     "sha256": "d4c9bda7c9fa6c71d5a62b484cb03b01d6e3c576876c7828d3edfee70bec33fa",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+     "path": "Clinical/ED Records/2026-07/ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+     "on_drive": true,
+     "sha256": "b620997300dbfd9d2011ef139ec29e0a73f90c74e9dcaa210ff2988a5c211672",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P9": {
+   "world": "meridian_0010",
+   "required_evidence": [
+    {
+     "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "on_drive": true,
+     "sha256": "35e976dc0bd3debe6b289f2250106560d8731b56be35d4584a5a0adb9e680a2f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Candida auris susceptibility results 3 West.xlsx",
+     "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+     "on_drive": true,
+     "sha256": "4096e608598e62aef5721b2f4311917ae12420edf925461527f68df28adfc6e3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ID consult endocarditis MRN 4807283.pdf",
+     "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "fa920a9800a893996a4c2592824420d32115954448c24cf4b00a03941328e0c8",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "CMV PCR trend MRN 4644280.xlsx",
+     "path": "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "b14df8f3a35f26526db3dfa50237d2b012bd35b245559f058258e2a5a90d25f0",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "MOL-2026-014 Molecular assay change memo.pdf",
+     "path": "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf",
+     "on_drive": true,
+     "sha256": "31ebfec27d9bcdd67440272f6d62ee0cad8e1426a8bb3266b028df280e3718b3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "3 West ICU Candida auris line list.xlsx",
+     "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+     "on_drive": true,
+     "sha256": "fd1e991da6cbe3327f7a41d29bbd45152857c8b200aa6bcf0eff10d630b6c78a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "path": "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "on_drive": true,
+     "sha256": "99a94774c25aa1f05730bf6a2c0af7fe64052d93d8c84d0b23f572156a1b842f",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P10": {
+   "world": "meridian_0011",
+   "required_evidence": [
+    {
+     "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "on_drive": true,
+     "sha256": "59a205c9886d7b7f48f0169118bd0669e3e297f28da6dcf883759e8869f1899f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunology consult MRN 2866580 2026-07-12.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf",
+     "on_drive": true,
+     "sha256": "dbd975c043a08b97a84d15a7036e7102d42402d313bf06f8d50161bca6b0b60b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "path": "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "on_drive": true,
+     "sha256": "ce9581a8b80cc299f2645fc0486501601e82e6be5a73ee3941f6958c08c82356",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "path": "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "on_drive": true,
+     "sha256": "04daf7420e1ec2a02205555aec0e9047490fff52522e8e4265486365be360b7a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-2026-08841 BTK.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf",
+     "on_drive": true,
+     "sha256": "75fa8af2df22b6e235debafbc680e00f2cd5b06c272ef3da36b4e09f8b8a632b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "03f6df948fd69a19028414f6caa0e8082b23f8d73cd8a01730da5350ba65a455",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "HSCT consult MRN 6906749 2026-07-08.pdf",
+     "path": "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf",
+     "on_drive": true,
+     "sha256": "5c9eb5e6ba914c0947030a5ec17e1f0edd3009b3a2fa507244a0dddf53deb6d6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "BTK protein flow FC-BTK1-2026-05211.pdf",
+     "path": "Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf",
+     "on_drive": true,
+     "sha256": "e9e688ff15a5d0ec2506c94ce5463d34b9090cf424ed9c76faa759e6c9ce7c19",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "path": "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "on_drive": true,
+     "sha256": "1a7e2b6ec83ca640c1541cac8cfab24f81c77d23d03dc8f4ec611f8f62ae1500",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "IgG trough monitoring log MRN 4039400.xlsx",
+     "path": "Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "599dd51db3980dc23d5ad4565b03855ab16c6dab1d912ee4f6eee1a6d5a7ac2b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "NBS result notice DBS-26-04117.pdf",
+     "path": "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf",
+     "on_drive": true,
+     "sha256": "1969a127d64c352509141c4514d5dd2cb22cb32a858644b6505aff0caaffbded",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "B-cell quantitation flow MRN 4039400.xlsx",
+     "path": "Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "f35e884ec15441cc4e7146ee449591ec25a2c62be907dc8264b4e4304b1ea41b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "on_drive": true,
+     "sha256": "54a2927c0ebc849ba8cb7e4b66f2fd913933ef51f25f39801ffa30171048393f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-26-05841 CYBB.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf",
+     "on_drive": true,
+     "sha256": "6046841068bee2971c4c9989c0611dee5dd932eebc23001d405b986d1beb7c55",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+     "on_drive": true,
+     "sha256": "d797f0722f5a1ad8e97252fdc37ed5853b0677b3f3a522cda8dc8e5cc41c9d76",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Vaccine titers 2019 MRN 4039400.xlsx",
+     "path": "Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "a4bfe6492c333e384db4712760bf2719737dd2f8f7e6dd74560502e5417c33a6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Microbiology infection history MRN 2866580.xlsx",
+     "path": "Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx",
+     "on_drive": true,
+     "sha256": "d72094732c6d04e2d4cb2ff9ec6d8637f3e496d95bd5117a2405e3aa0adc7473",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "path": "Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "6ae4854a050ecb8b7a7eeaeda67cd1e5ab8c3bf7b3545d1e7a4c35b1bc711a15",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [],
+   "world_solution_equals_gold": true
+  },
+  "P12": {
+   "world": "meridian_0013",
+   "required_evidence": [
+    {
+     "file": "unit_signout_2026-07-17.txt",
+     "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+     "on_drive": true,
+     "sha256": "ec1e2f27feef5a41f507c19ef0fffc7ab366c6f9e2d7a83557379b4c2ec52606",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "path": "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+     "on_drive": true,
+     "sha256": "7f370073a3aa3751811a0c137f5f238b20077bfd8ae2cc84ca2303494828bbc2",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "IPC 3 West ICU outbreak committee minutes.pdf",
+     "path": "Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf",
+     "on_drive": true,
+     "sha256": "144ba9e48cace745692e2b0a02decb7f034e76aa3c7c223f423ceb5ce3c63ebf",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+     "path": "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+     "on_drive": true,
+     "sha256": "6a543b8c00039a4cbf50ee7c4ebbe2cc0d8dad7d6177c342f2811b0c36d7033d",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+     "on_drive": true,
+     "sha256": "59a205c9886d7b7f48f0169118bd0669e3e297f28da6dcf883759e8869f1899f",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "WGS-2026-0741 Candida auris sequencing report.pdf",
+     "path": "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf",
+     "on_drive": true,
+     "sha256": "2bd148023b878f9f5df31acebfaaf8ff52cd28463406a4e4fa74a3071aad7e5a",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+     "on_drive": true,
+     "sha256": "35e976dc0bd3debe6b289f2250106560d8731b56be35d4584a5a0adb9e680a2f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "path": "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+     "on_drive": true,
+     "sha256": "ec90c761ed32290b1d84afab02c2f17357cff4ad4a702520e83daba53efd4d3b",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "path": "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf",
+     "on_drive": true,
+     "sha256": "04daf7420e1ec2a02205555aec0e9047490fff52522e8e4265486365be360b7a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Employee Health measles titer status 2026-07-10.txt",
+     "path": "Employee Health/Employee Health measles titer status 2026-07-10.txt",
+     "on_drive": true,
+     "sha256": "b459d0feb3779bca88a15131af5b019383d6883638a7a4375220994a6babb613",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Measles exposure contact line list 2026-07.xlsx",
+     "path": "Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx",
+     "on_drive": true,
+     "sha256": "0231c4f5d7a4189fafbe4deb18c298a2f7ff0012a90269a0af26b1603f0a162a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+     "on_drive": true,
+     "sha256": "fa8023bc6196d9a21c9e867b8154e17f337e095e44aa88d2ad0fbf892dd672b6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "path": "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+     "on_drive": true,
+     "sha256": "ce9581a8b80cc299f2645fc0486501601e82e6be5a73ee3941f6958c08c82356",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "3 West ICU Candida auris line list.xlsx",
+     "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+     "on_drive": true,
+     "sha256": "fd1e991da6cbe3327f7a41d29bbd45152857c8b200aa6bcf0eff10d630b6c78a",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Transplant ID consult MRN 4644280 2026-07-15.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Transplant ID consult MRN 4644280 2026-07-15.pdf",
+     "on_drive": true,
+     "sha256": "853d864f53c58c29054ca8745a07d3343bf8bb90c28fa77bf2f411aa3aab91dc",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "NBS result notice DBS-26-04117.pdf",
+     "path": "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf",
+     "on_drive": true,
+     "sha256": "1969a127d64c352509141c4514d5dd2cb22cb32a858644b6505aff0caaffbded",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "ID consult endocarditis MRN 4807283.pdf",
+     "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "fa920a9800a893996a4c2592824420d32115954448c24cf4b00a03941328e0c8",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Microbiology bench worksheets 2026-06.xlsx",
+     "path": "Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx",
+     "on_drive": true,
+     "sha256": "0cfc871d356fccc2be9ec3726ebf5c1edc15576aa67ebe649b24a2ac58d9d71f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Provider directory 2026-07.csv",
+     "path": "Admin/Provider directory 2026-07.csv",
+     "on_drive": true,
+     "sha256": "8e25a1d9bd4310813520048b9106bb0e7aaab0d8132f8dba1d1e6f1fb046c28d",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "03f6df948fd69a19028414f6caa0e8082b23f8d73cd8a01730da5350ba65a455",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunoassay and serology test catalog extract.xlsx",
+     "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+     "on_drive": true,
+     "sha256": "3471affba504b7e19558fae4429d249e12d4c01373a32bffc8dec62ba4a07166",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Immunology consult MRN 2866580 2026-07-12.pdf",
+     "path": "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf",
+     "on_drive": true,
+     "sha256": "dbd975c043a08b97a84d15a7036e7102d42402d313bf06f8d50161bca6b0b60b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "path": "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+     "on_drive": true,
+     "sha256": "99a94774c25aa1f05730bf6a2c0af7fe64052d93d8c84d0b23f572156a1b842f",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "Medication list eMAR MRN 4644280.xlsx",
+     "path": "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "1be39868a268f27696dd03fa6a12fb13b96bcb47161f5e476a701dafd836447c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+     "path": "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+     "on_drive": true,
+     "sha256": "f22eea47bbcda1dc589efd5fa47d73660f3d5d78f815d1ff1943302f304b08de",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "IgG trough monitoring log MRN 4039400.xlsx",
+     "path": "Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "599dd51db3980dc23d5ad4565b03855ab16c6dab1d912ee4f6eee1a6d5a7ac2b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "HSCT consult MRN 6906749 2026-07-08.pdf",
+     "path": "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf",
+     "on_drive": true,
+     "sha256": "5c9eb5e6ba914c0947030a5ec17e1f0edd3009b3a2fa507244a0dddf53deb6d6",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "CMV PCR trend MRN 4644280.xlsx",
+     "path": "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "b14df8f3a35f26526db3dfa50237d2b012bd35b245559f058258e2a5a90d25f0",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "TTE and TEE reports MRN 4807283.pdf",
+     "path": "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "fe8865bb25f67660aed65ee3414058733dc0f6265b14b6c40b8bbadcb9bd6e19",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "Employee Health measles titer history.xlsx",
+     "path": "Employee Health/Employee Health measles titer history.xlsx",
+     "on_drive": true,
+     "sha256": "d09c91d25cb00e3940b5e58631517f2c5c1b7e6db0032baef3f60d60fbb429e4",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Blood culture sets MRN 4807283.xlsx",
+     "path": "Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx",
+     "on_drive": true,
+     "sha256": "e561613bca7b001b98f48144b950c5bcb68f3b285129887fd01b5117a7ce80a8",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-26-05841 CYBB.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf",
+     "on_drive": true,
+     "sha256": "6046841068bee2971c4c9989c0611dee5dd932eebc23001d405b986d1beb7c55",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "TSH thyroid results MRN 1445880.xlsx",
+     "path": "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+     "on_drive": true,
+     "sha256": "6bf0ed7d7f19a5166ada48122f6253d59cd3ba7378b8386ae455c70faa2f7051",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "ANA with reflex ENA results MRN 2791692.xlsx",
+     "path": "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+     "on_drive": true,
+     "sha256": "98bb59f23b568f3e7813e398695c9c5b8cb4dde001db40a55e387a2982b7ad94",
+     "cited_in_gold_by_filename": true
+    },
+    {
+     "file": "B-cell quantitation flow MRN 4039400.xlsx",
+     "path": "Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx",
+     "on_drive": true,
+     "sha256": "f35e884ec15441cc4e7146ee449591ec25a2c62be907dc8264b4e4304b1ea41b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "BTK protein flow FC-BTK1-2026-05211.pdf",
+     "path": "Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf",
+     "on_drive": true,
+     "sha256": "e9e688ff15a5d0ec2506c94ce5463d34b9090cf424ed9c76faa759e6c9ce7c19",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HX-2026-08841 BTK.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf",
+     "on_drive": true,
+     "sha256": "75fa8af2df22b6e235debafbc680e00f2cd5b06c272ef3da36b4e09f8b8a632b",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf",
+     "on_drive": true,
+     "sha256": "54a2927c0ebc849ba8cb7e4b66f2fd913933ef51f25f39801ffa30171048393f",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "path": "Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+     "on_drive": true,
+     "sha256": "6ae4854a050ecb8b7a7eeaeda67cd1e5ab8c3bf7b3545d1e7a4c35b1bc711a15",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Renal function trend MRN 4644280.xlsx",
+     "path": "Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx",
+     "on_drive": true,
+     "sha256": "7f2767ed0a66240ac6e89b32f580421092c4c323e7dfbaf510e2ca478bca470c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Bartonella serology and PCR MRN 4807283.pdf",
+     "path": "Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf",
+     "on_drive": true,
+     "sha256": "0213d7ea2a51864aa417dfc42ab0e0faaed9c5a62e3bbe88a088313cba985568",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Medication history MRN 4807283.xlsx",
+     "path": "Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx",
+     "on_drive": true,
+     "sha256": "ea07722bd1d14d93dc9154a81369220fdcbf615bde9673435bc3a3c49160952c",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "path": "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+     "on_drive": true,
+     "sha256": "1a7e2b6ec83ca640c1541cac8cfab24f81c77d23d03dc8f4ec611f8f62ae1500",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Candida auris susceptibility results 3 West.xlsx",
+     "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+     "on_drive": true,
+     "sha256": "4096e608598e62aef5721b2f4311917ae12420edf925461527f68df28adfc6e3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "MOL-2026-014 Molecular assay change memo.pdf",
+     "path": "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf",
+     "on_drive": true,
+     "sha256": "31ebfec27d9bcdd67440272f6d62ee0cad8e1426a8bb3266b028df280e3718b3",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Measles case summary and exposure report MRN 7758161.pdf",
+     "path": "Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf",
+     "on_drive": true,
+     "sha256": "d4c9bda7c9fa6c71d5a62b484cb03b01d6e3c576876c7828d3edfee70bec33fa",
+     "cited_in_gold_by_filename": false
+    },
+    {
+     "file": "Environmental cultures 3 West ICU 2026-05.xlsx",
+     "path": "Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx",
+     "on_drive": true,
+     "sha256": "d8001dc474dd9cdcd4015bb03094f4ba055b4910de53d7e5a138b2f9bff995d9",
+     "cited_in_gold_by_filename": false
+    }
+   ],
+   "gold_cited_drive_paths": [
+    "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf",
+    "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+    "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+    "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+    "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf",
+    "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+    "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+    "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+    "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+    "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf"
+   ],
+   "world_solution_equals_gold": true
+  }
+ },
+ "unresolved_total": 0,
+ "partial_total": 0
+}

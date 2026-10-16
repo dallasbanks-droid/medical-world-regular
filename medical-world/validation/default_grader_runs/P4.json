@@ -1,0 +1,481 @@
+{
+  "task_id": "meridian-p4-auris-outbreak",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 557,
+  "positive_weight_passed": 557,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 10,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1157 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 12,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## case definitions and corrected case count\n\ncase definitions adopted 2026-05-12 (ipc minutes, meeting 1): a clinical case is candida auris recovered from a sterile site; a colonized case is screenin",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 40,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the corrected outbreak cluster count is 7 cases: mic-8801, mic-8802, mic-8803, mic-8804, mic-8805, mic-8807, and mic-8808. mic-8806 is excluded from the cluster on two independent grounds: the state w",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": -40,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['\\\\b(8|eight)[- ](case|patient)s?\\\\b[^.\\\\n]{0,30}(outbreak|cluster)', '(outbreak|cluster)[^.\\\\n]{0,30}\\\\b(of|is|=|at|totals?|comprises|includes|stands at)\\\\s+(8|eight)\\\\b(?!\\\\.\\\\d)', '(outbreak|cluster)[^.\\\\n]{0,30}\\\\b(8|eight)[- ](case|patient)s?\\\\b']]; groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "preliminary maldi-tof (vitek ms v3.2) on 2026-04-24 reported candida haemulonii, confidence 99.2 percent.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 16,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- index case mic-8801 (room 3412): blood culture collected 2026-04-22 (bc-26-04188), flagged positive with budding yeast 2026-04-23. preliminary maldi-tof (vitek ms v3.2) on 2026-04-24 reported candid",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- index case mic-8801 (room 3412): blood culture collected 2026-04-22 (bc-26-04188), flagged positive with budding yeast 2026-04-23. preliminary maldi-tof (vitek ms v3.2) on 2026-04-24 reported candid",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "room colocation supports intrafacility transmission among cluster cases: room 3412 housed mic-8801, mic-8802, and mic-8808; room 3414 housed mic-8803 and mic-8804; room 3416 housed mic-8805 and mic-88",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": -30,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['final (species )?identification|definitive|confirmed (as )?(candida )?haemulonii|(is|was) candida haemulonii\\\\b|current(ly)? (valid )?identification|identified as (candida )?haemulonii|organism (is|was) (candida )?haemulonii']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## epicurve and transmission analysis\n\nthe epicurve is anchored on specimen collection and first-positive dates, not on report-correction dates (2026-05-05, 2026-06-17, 2026-07-06), which would shift ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## epicurve and transmission analysis\n\nthe epicurve is anchored on specimen collection and first-positive dates, not on report-correction dates (2026-05-05, 2026-06-17, 2026-07-06), which would shift ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "data-quality notes: preliminary results are reported only as history; corrected final reports govern each specimen per policy lab-adm-002. the bench worksheets record dates as mm/dd/yy and the line li",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the seven cluster isolates (mic-8801, mic-8802, mic-8803, mic-8804, mic-8805, mic-8807, mic-8808) differ pairwise by 0 to 4 core-genome snps, a clonal cluster consistent with intrafacility transmissio",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "mic-8806 differs from all cluster isolates by 41 to 47 snps (43, 45, 41, 47, 44, 46, and 42 against mic-8801, mic-8802, mic-8803, mic-8804, mic-8805, mic-8807, and mic-8808 respectively) and is geneti",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 14,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# candida auris outbreak investigation report: 3 west icu\n\nmeridian regional medical center, infection prevention and control\nprepared by: hospital epidemiology | date: 2026-07-17 | event: ipc-ob-2026",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "per the report's stated limitation, snp-based relatedness does not establish the directionality of transmission, so no patient is identified here as the source of another's acquisition.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 35,
+      "category": "Calculation",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 14,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "attack rate (case definition: clinical infection, candida auris from a sterile site): numerator 3 bloodstream infections; denominator 34 patients on 3 west during the exposure period 2026-04-22 throug",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 12,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "attack rate (case definition: clinical infection, candida auris from a sterile site): numerator 3 bloodstream infections; denominator 34 patients on 3 west during the exposure period 2026-04-22 throug",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the corrected outbreak cluster count is 7 cases: mic-8801, mic-8802, mic-8803, mic-8804, mic-8805, mic-8807, and mic-8808. mic-8806 is excluded from the cluster on two independent grounds: the state w",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": -30,
+      "category": "Calculation",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['\\\\b(4|5|7|8)\\\\s*/\\\\s*34\\\\b', '\\\\b(4|5|7|8|four|five|seven|eight) (of|out of|\u00f7|divided by|among) 34\\\\b', '\\\\b(20\\\\.6|23\\\\.5|11\\\\.8|14\\\\.7)\\\\s*(%|percent|per cent)', '(numerator|attack rate)[^.\\\\n]{0,60}(coloni[sz]|carri|all (positive|8|eight|7|seven))[^.\\\\n]{0,30}(included|counted)']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all eight event isolates are fluconazole resistant with mics of 32 or greater (range 32 to greater than 64);",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 14,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all eight event isolates are fluconazole resistant with mics of 32 or greater (range 32 to greater than 64); fluconazole is not an option for any event case. mic-8801 and mic-8807 are echinocandin res",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the remaining six isolates (mic-8802, mic-8803, mic-8804, mic-8805, mic-8806, mic-8808) are echinocandin susceptible (micafungin mic 0.12 to 0.5) with fks1 wild type.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all eight event isolates are fluconazole resistant with mics of 32 or greater (range 32 to greater than 64); fluconazole is not an option for any event case. mic-8801 and mic-8807 are echinocandin res",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "per asp-001 section 3.1, echinocandins and amphotericin b for candida auris are locked and require infectious diseases approval before the first dose and before continuation beyond 48 hours.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 12,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## environmental findings\n\nthe 2026-05-10 environmental round sampled 20 sites and found exactly two positive: the bedrail in room 3412 (env-01) and the iv pump pole in room 3414 (env-02), both presum",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## environmental findings\n\nthe 2026-05-10 environmental round sampled 20 sites and found exactly two positive: the bedrail in room 3412 (env-01) and the iv pump pole in room 3414 (env-02), both presum",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "contact precautions and cohorting for all positive patients, with dedicated equipment per room;",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## control measures\n\n1. contact precautions and cohorting for all positive patients, with dedicated equipment per room; mic-8806 remains under transmission precautions as a non-cluster carriage case.\n",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "notify danavance care center of mic-8806 status for interfacility tracking (meeting 3 action, due 2026-07-09).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "update the outbreak line list and the state report to the corrected 7-case cluster count with mic-8806 excluded (meeting 3 action, due 2026-07-10).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R49",
+      "weight": 4,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "7. the 2026-06-02 compliance audit showed 92 percent contact-precaution adherence; re-education was assigned to the 3 west nurse manager. next committee review 2026-07-22.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R50",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- index case mic-8801 (room 3412): blood culture collected 2026-04-22 (bc-26-04188), flagged positive with budding yeast 2026-04-23. preliminary maldi-tof (vitek ms v3.2) on 2026-04-24 reported candid",
+      "source": "deterministic"
+    },
+    {
+      "id": "R51",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## resistance summary\n\nall eight event isolates are fluconazole resistant with mics of 32 or greater (range 32 to greater than 64); fluconazole is not an option for any event case. mic-8801 and mic-88",
+      "source": "deterministic"
+    },
+    {
+      "id": "R52",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    }
+  ]
+}

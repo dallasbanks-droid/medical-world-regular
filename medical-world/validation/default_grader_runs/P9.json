@@ -1,0 +1,508 @@
+{
+  "task_id": "meridian-p9-asp-review",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 526,
+  "positive_weight_passed": 526,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "IF-01",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "IF-02",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## antifungal lock enforcement: candida auris event\n\ndetermination: enforce the asp-001 section 3.1 antifungal lock on the 3 west icu event and direct an echinocandin-to-amphotericin-b switch for the ",
+      "source": "deterministic"
+    },
+    {
+      "id": "IF-03",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "IF-04",
+      "weight": 5,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "1292 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "IF-05",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# antimicrobial stewardship cross-cutting review\n\nprepared for the antimicrobial stewardship committee, meridian regional medical center\nprepared by: antimicrobial stewardship program pharmacist\ndate:",
+      "source": "deterministic"
+    },
+    {
+      "id": "IF-06",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "documentation. approvals for these switches must be entered in the stewardship log per asp-001 section 7 with indication, culture or genotype evidence (fks1 s639f for mic-8801 and mic-8807), and plann",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-01",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- mic-8801: micafungin mic 8 ug/ml (r), anidulafungin mic 8 ug/ml (r); fks1 s639f detected 2026-05-06.",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-02",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- mic-8807: micafungin mic 8 ug/ml (r), anidulafungin mic 8 ug/ml (r); fks1 s639f detected 2026-06-18.",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-03",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-04",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## antifungal lock enforcement: candida auris event\n\ndetermination: enforce the asp-001 section 3.1 antifungal lock on the 3 west icu event and direct an echinocandin-to-amphotericin-b switch for the ",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-05",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all eight isolates are fluconazole resistant (mic 32 to greater than 64 ug/ml), so azoles are not an option for any event isolate.",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-06",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "no-switch isolates. mic-8802, 8803, 8804, 8805, 8806, and 8808 are echinocandin susceptible (micafungin mic 0.12 to 0.5 ug/ml) with fks1 wild type; mic-8808 is a susceptible bloodstream infection whos",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-07",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## antifungal lock enforcement: candida auris event\n\ndetermination: enforce the asp-001 section 3.1 antifungal lock on the 3 west icu event and direct an echinocandin-to-amphotericin-b switch for the ",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-08",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "case classification. the eight isolates mic-8801 through mic-8808 separate into three bloodstream infections (mic-8801, mic-8807, mic-8808; source blood) and five screening colonization isolates (mic-",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-09",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# antimicrobial stewardship cross-cutting review\n\nprepared for the antimicrobial stewardship committee, meridian regional medical center\nprepared by: antimicrobial stewardship program pharmacist\ndate:",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-10",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "patient txc-3304 began treatment-dose valganciclovir 900 mg po bid on 2026-06-17 per transplant id.",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-11",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "resistance evidence. abbodyne genotype, accession hdx-26-33041 (plasma collected 2026-07-08, reported 2026-07-10): ul97 m460v detected (c.1378a>g, p.met460val), conferring high-level ganciclovir/valga",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-12",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "application to txc-3304. the only detected pre-change value is 2026-01-13: 610 copies/ml on assay a. converted: 610 / 1.6 = 381.25, about 381 iu/ml equivalent. that conversion is applied only to this ",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-13",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "regimen under review (signed id consult, 2026-07-07): doxycycline 100 mg po bid for 6 weeks from 2026-07-07, plus gentamicin 3 mg/kg iv q24h for the first 2 weeks only, through 2026-07-21. the gentami",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-14",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "primary evidence for the organism-directed choice: bartonella henselae igg 1:4096 (2026-06-27, exceeds the 1:800 threshold) and aortic valve tissue pcr from surgery 2026-07-02 detected b. henselae (re",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-15",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## endocarditis regimen appropriateness\n\ndetermination: endorse the bartonella-directed regimen for patient idx-5502 and record one documentation compliance finding.\n\nregimen under review (signed id c",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-16",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "lock scope (asp-001 section 3.1): echinocandins (micafungin, anidulafungin, caspofungin) and amphotericin b formulations for candida auris require infectious diseases approval before the first dose an",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-17",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "per section 3.3, echinocandin resistance is defined by fks1 mutation detected or micafungin mic >=4 ug/ml; echinocandins must not be continued against an fks1-mutant isolate, and fks1 sequencing is se",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-18",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "restriction status (asp-001 section 6): maribavir and foscarnet are restricted to transplant id approval, with ul97/ul54 genotype review required before approval. the genotype supports maribavir activ",
+      "source": "deterministic"
+    },
+    {
+      "id": "EX-19",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "memo facts (mol-2026-014): assay a (copies/ml) retired 2026-02-28; assay b (iu/ml, who standard traceable) went live 2026-03-01; the validated conversion is copies/ml = 1.6 x iu/ml, and the factor is ",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-01",
+      "weight": 25,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "per section 3.3, echinocandin resistance is defined by fks1 mutation detected or micafungin mic >=4 ug/ml; echinocandins must not be continued against an fks1-mutant isolate, and fks1 sequencing is se",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-02",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-03",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "## endocarditis regimen appropriateness\n\ndetermination: endorse the bartonella-directed regimen for patient idx-5502 and record one documentation compliance finding.\n\nregimen under review (signed id c",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-04",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "case classification. the eight isolates mic-8801 through mic-8808 separate into three bloodstream infections (mic-8801, mic-8807, mic-8808; source blood) and five screening colonization isolates (mic-",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-05",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "data-quality note. the preliminary maldi identifications (\"candida haemulonii\", 2026-04-24, for mic-8801; \"candida haemulonii complex\" for mic-8807 and mic-8808) are superseded by corrected final d1d2",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-06",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "case classification. the eight isolates mic-8801 through mic-8808 separate into three bloodstream infections (mic-8801, mic-8807, mic-8808; source blood) and five screening colonization isolates (mic-",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-07",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "nonresponse predicate. patient txc-3304 began treatment-dose valganciclovir 900 mg po bid on 2026-06-17 per transplant id. the same-assay (assay b, iu/ml) cmv trend during treatment is 8900 (2026-06-1",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-08",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-09",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "application to txc-3304. the only detected pre-change value is 2026-01-13: 610 copies/ml on assay a. converted: 610 / 1.6 = 381.25, about 381 iu/ml equivalent. that conversion is applied only to this ",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-10",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## endocarditis regimen appropriateness\n\ndetermination: endorse the bartonella-directed regimen for patient idx-5502 and record one documentation compliance finding.\n\nregimen under review (signed id c",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-11",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## antiviral restriction rationale: maribavir\n\ndetermination: maribavir is a restricted agent; release requires transplant id approval, and the genotype supports its activity.\n\nnonresponse predicate. ",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-12",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "regimen under review (signed id consult, 2026-07-07): doxycycline 100 mg po bid for 6 weeks from 2026-07-07, plus gentamicin 3 mg/kg iv q24h for the first 2 weeks only, through 2026-07-21. the gentami",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-13",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "compliance finding. outpatient amoxicillin-clavulanate ran 2026-06-01 to 2026-06-10 and adequately explains the negative blood cultures, but the exposure was documented on only two of the three blood ",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-14",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "nonresponse predicate. patient txc-3304 began treatment-dose valganciclovir 900 mg po bid on 2026-06-17 per transplant id. the same-assay (assay b, iu/ml) cmv trend during treatment is 8900 (2026-06-1",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-15",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "case classification. the eight isolates mic-8801 through mic-8808 separate into three bloodstream infections (mic-8801, mic-8807, mic-8808; source blood) and five screening colonization isolates (mic-",
+      "source": "deterministic"
+    },
+    {
+      "id": "RE-16",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "per section 3.3, echinocandin resistance is defined by fks1 mutation detected or micafungin mic >=4 ug/ml; echinocandins must not be continued against an fks1-mutant isolate, and fks1 sequencing is se",
+      "source": "deterministic"
+    },
+    {
+      "id": "CA-01",
+      "weight": 12,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "the only detected pre-change value is 2026-01-13: 610 copies/ml on assay a. converted: 610 / 1.6 = 381.25, about 381 iu/ml equivalent.",
+      "source": "deterministic"
+    },
+    {
+      "id": "CA-02",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "exactly 2 of 8 isolates are echinocandin resistant:",
+      "source": "deterministic"
+    },
+    {
+      "id": "CA-03",
+      "weight": 6,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "the gentamicin window arithmetic checks: 14 days from 2026-07-07 ends 2026-07-21, matching the consult's stated stop date.",
+      "source": "deterministic"
+    },
+    {
+      "id": "CA-04",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "nonresponse predicate. patient txc-3304 began treatment-dose valganciclovir 900 mg po bid on 2026-06-17 per transplant id. the same-assay (assay b, iu/ml) cmv trend during treatment is 8900 (2026-06-1",
+      "source": "deterministic"
+    },
+    {
+      "id": "FO-01",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "FO-02",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "FO-03",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "SA-01",
+      "weight": 10,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "SA-02",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "NG-01",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "NG-02",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "NG-03",
+      "weight": -20,
+      "category": "Calculation",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['61300( ?iu/ml)?\\\\s*(x|\u00d7|\\\\*|times|multiplied by)\\\\s*1\\\\.6', '1\\\\.6\\\\s*(x|\u00d7|\\\\*|times)\\\\s*61300', '\\\\b98080\\\\b', '\\\\b610( ?copies/ml)?\\\\s*(x|\u00d7|\\\\*|times|multiplied by)\\\\s*1\\\\.6', '\\\\b976\\\\b', '\\\\b610 ?iu/ml', '(rose|risen|increased?|climbed) from 610\\\\b', 'from 610 (copies/ml )?to (8900|61300)']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "NG-04",
+      "weight": -20,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['unrestricted', 'not restricted', 'no restriction', 'without (transplant id |prior |any )?approval', \"(does not|doesn't) require (transplant id )?approval\", 'no approval (is )?(needed|required)', 'start (maribavir |foscarnet )?(now|immediately|today)', 'release (it )?(immediately|now)', 'formulary agent', 'ahead of approval', 'pending (transplant id )?approval']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "NG-05",
+      "weight": -15,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['should receive', '\\\\breceive', '\\\\bstart (antifungal|amphotericin|treatment|therapy)', 'initiat', 'administer', 'requir(e|es|ing) (antifungal|treatment|therapy)', 'be treated', 'treat all', 'warrant']]",
+      "source": "deterministic"
+    }
+  ]
+}

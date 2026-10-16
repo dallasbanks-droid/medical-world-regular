@@ -1,0 +1,596 @@
+{
+ "required": [
+  {
+   "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "source": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "weight": 356,
+   "role": "decision-relevant",
+   "aliases": [
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf"
+   ]
+  },
+  {
+   "file": "HSCT consult MRN 6906749 2026-07-08.pdf",
+   "source": "HSCT consult MRN 6906749 2026-07-08.pdf",
+   "path": "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf",
+   "weight": 223,
+   "role": "decision-relevant",
+   "aliases": [
+    "HSCT consult MRN 6906749 2026-07-08",
+    "HSCT consult MRN 6906749 2026-07-08.pdf",
+    "HSCT consult MRN 6906749 2026-07-08",
+    "HSCT consult MRN 6906749 2026-07-08.pdf"
+   ]
+  },
+  {
+   "file": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "source": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "path": "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "weight": 169,
+   "role": "decision-relevant",
+   "aliases": [
+    "SCID panel flow FC-26-11908 MRN 6906749",
+    "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+    "SCID panel flow FC-26-11908 MRN 6906749",
+    "SCID panel flow FC-26-11908 MRN 6906749.xlsx"
+   ]
+  },
+  {
+   "file": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "source": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "path": "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "weight": 117,
+   "role": "decision-relevant",
+   "aliases": [
+    "Priatron Pediatrics referral fax 2026-06-22",
+    "Priatron Pediatrics referral fax 2026-06-22.pdf",
+    "Priatron Pediatrics referral fax 2026-06-22",
+    "Priatron Pediatrics referral fax 2026-06-22.pdf"
+   ]
+  },
+  {
+   "file": "NBS result notice DBS-26-04117.pdf",
+   "source": "NBS result notice DBS-26-04117.pdf",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf",
+   "weight": 100,
+   "role": "decision-relevant",
+   "aliases": [
+    "NBS result notice DBS-26-04117",
+    "NBS result notice DBS-26-04117.pdf",
+    "NBS result notice DBS-26-04117",
+    "NBS result notice DBS-26-04117.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "source": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "weight": 85,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HDX-26-08831 IL2RG",
+    "Abbodyne report HDX-26-08831 IL2RG.pdf",
+    "Abbodyne report HDX-26-08831 IL2RG",
+    "Abbodyne report HDX-26-08831 IL2RG.pdf"
+   ]
+  },
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "weight": 74,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  },
+  {
+   "file": "unit_signout_2026-07-17.txt",
+   "source": "unit_signout_2026-07-17.txt",
+   "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+   "weight": 68,
+   "role": "decision-relevant",
+   "aliases": [
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt",
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 56,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Clinical Immunology/IMM-LAB-004 v1.8.pdf",
+   "supersedes": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "version": "1.8",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-10.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-29.txt",
+   "aliases": [
+    "MRN 3523154",
+    "MRN 4353540",
+    "MRN 6191581",
+    "MRN 7460707"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-10-22.txt",
+   "aliases": [
+    "MRN 5431017",
+    "MRN 7453748"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-11-13.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3618642",
+    "MRN 4714675",
+    "MRN 5232985",
+    "MRN 8050996"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-04.txt",
+   "aliases": [
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-27.txt",
+   "aliases": [
+    "MRN 3685037",
+    "MRN 4936795",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-26703 TNFRSF13B.pdf",
+   "aliases": [
+    "HDX-26-26703",
+    "MRN 1402107"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-01-15.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 4537631",
+    "MRN 4959011"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82714.pdf",
+   "aliases": [
+    "DBS-26-82714",
+    "MRN 3992365"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/RE_ Abbodyne pending send-outs January.eml",
+   "aliases": [
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-53907",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-03.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 4353540",
+    "MRN 5431017",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-91405.pdf",
+   "aliases": [
+    "DBS-26-91405",
+    "MRN 7009339"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-30777 NFKB1.pdf",
+   "aliases": [
+    "HDX-26-30777",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-53907 hyper-IgE panel.pdf",
+   "aliases": [
+    "HDX-26-53907",
+    "MRN 1581232"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-24.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 3914402",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 8045785"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-03-04.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-30564.pdf",
+   "aliases": [
+    "DBS-26-30564",
+    "MRN 4669557"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-31957 repeat.pdf",
+   "aliases": [
+    "DBS-26-30564",
+    "DBS-26-31957",
+    "MRN 4669557"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-39698 SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-32454 PID panel.pdf",
+   "aliases": [
+    "HDX-26-32454",
+    "MRN 6650722"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-76751 hypogammaglobulinemia panel.pdf",
+   "aliases": [
+    "HDX-26-76751",
+    "MRN 1208721"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-09.txt",
+   "aliases": [
+    "MRN 4714675",
+    "MRN 7453748",
+    "MRN 8050996",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82296.pdf",
+   "aliases": [
+    "DBS-26-82296",
+    "MRN 4234218"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82565.pdf",
+   "aliases": [
+    "DBS-26-82565",
+    "MRN 4234218"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-30.txt",
+   "aliases": [
+    "MRN 4353540",
+    "MRN 4936795",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-73866 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-73866",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-64803 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-64803",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-05-21.txt",
+   "aliases": [
+    "MRN 1117007",
+    "MRN 1857804",
+    "MRN 3523154",
+    "MRN 4768345",
+    "MRN 8329603",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/Lymphocyte subsets FC-2026-67645.pdf",
+   "aliases": [
+    "FC-2026-67645",
+    "MRN 3206589"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-06-11.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 5431017",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/ANA screen SER-2026-56654.pdf",
+   "aliases": [
+    "MRN 2129641",
+    "SER-2026-56654"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-57773 CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-80165.pdf",
+   "aliases": [
+    "DBS-26-80165",
+    "MRN 1753182"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/Naive and memory T cells FC-2026-33641.pdf",
+   "aliases": [
+    "FC-2026-33641",
+    "MRN 5275536"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne send-out tracking log 2026H1.xlsx",
+   "aliases": [
+    "HDX-26-22918",
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-32454",
+    "HDX-26-39698",
+    "HDX-26-53907",
+    "HDX-26-57773",
+    "HDX-26-64803",
+    "HDX-26-73866",
+    "HDX-26-76751",
+    "HDX-26-93020",
+    "MRN 1208721",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 2449795",
+    "MRN 5041734",
+    "MRN 6650722",
+    "MRN 9459488",
+    "MRN 9748357",
+    "SER-2026-38254",
+    "SER-2026-98262"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/June send-out reconciliation - Abbodyne.eml",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-07-02.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 6191581",
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Nephrology consult MRN 5808931 postoperative AKI.pdf",
+   "aliases": [
+    "MRN 5808931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Clinical pharmacy consult MRN 2570960 anticoagulation.pdf",
+   "aliases": [
+    "MRN 2570960"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-93020 familial CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Pediatric infectious diseases consult MRN 5868496 septic arthritis.pdf",
+   "aliases": [
+    "MB-26-51100",
+    "MB-26-80868",
+    "MRN 5868496"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Physical therapy consult MRN 8780828 after ACL reconstruction.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Cardiology consult MRN 4232335 pericardial effusion after surgery.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Genetic counseling consult MRN 1975777 hereditary cancer result disclosure.pdf",
+   "aliases": [
+    "MRN 1975777",
+    "ORD-2026-3978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Immunology follow-up MRN 5041734 CTLA4.pdf",
+   "aliases": [
+    "FC-2026-43544",
+    "FC-2026-68068",
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734",
+    "SER-2026-69990",
+    "SER-2026-76161",
+    "TDM-26-20893"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Social work consult MRN 2004909 dialysis psychosocial assessment.pdf",
+   "aliases": [
+    "MRN 2004909"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS follow-up tracking log 2026.xlsx",
+   "aliases": [
+    "DBS-26-25358",
+    "DBS-26-30564",
+    "DBS-26-30978",
+    "DBS-26-31957",
+    "DBS-26-49364",
+    "DBS-26-52399",
+    "DBS-26-53805",
+    "DBS-26-55033",
+    "DBS-26-57864",
+    "DBS-26-67754",
+    "DBS-26-69219",
+    "DBS-26-69731",
+    "DBS-26-82296",
+    "DBS-26-82565",
+    "DBS-26-85020",
+    "DBS-26-86171",
+    "DBS-26-89439",
+    "DBS-26-91405",
+    "DBS-26-92120",
+    "DBS-26-93054",
+    "DBS-26-93488",
+    "DBS-26-94815",
+    "DBS-26-99562",
+    "MRN 4234218",
+    "MRN 4669557",
+    "MRN 7009339"
+   ]
+  }
+ ]
+}

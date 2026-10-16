@@ -1,0 +1,408 @@
+{
+ "tasks": {
+  "P1": 9,
+  "P2": 13,
+  "P3": 10,
+  "P4": 10,
+  "P5": 8,
+  "P6": 7,
+  "P7": 6,
+  "P8": 9,
+  "P9": 7,
+  "P10": 21,
+  "P12": 47
+ },
+ "distinct_required_paths": 52,
+ "reused_required_paths": 49,
+ "reuse": {
+  "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf": [
+   "P1",
+   "P2",
+   "P6",
+   "P10",
+   "P12"
+  ],
+  "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf": [
+   "P6",
+   "P10",
+   "P12"
+  ],
+  "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx": [
+   "P1",
+   "P10",
+   "P12"
+  ],
+  "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf": [
+   "P1",
+   "P10",
+   "P12"
+  ],
+  "Clinical/Signouts/unit_signout_2026-07-17.txt": [
+   "P1",
+   "P2",
+   "P3",
+   "P5",
+   "P10",
+   "P12"
+  ],
+  "Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Reference/Immunoassay and serology test catalog extract.xlsx": [
+   "P1",
+   "P2",
+   "P4",
+   "P6",
+   "P7",
+   "P10",
+   "P12"
+  ],
+  "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf": [
+   "P1",
+   "P10",
+   "P12"
+  ],
+  "Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf": [
+   "P6",
+   "P10",
+   "P12"
+  ],
+  "Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf": [
+   "P1",
+   "P10",
+   "P12"
+  ],
+  "Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf": [
+   "P1",
+   "P10",
+   "P12"
+  ],
+  "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf": [
+   "P6",
+   "P10",
+   "P12"
+  ],
+  "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "P10",
+   "P12"
+  ],
+  "Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf": [
+   "P2",
+   "P10"
+  ],
+  "Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx": [
+   "P2",
+   "P10"
+  ],
+  "Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx": [
+   "P6",
+   "P10"
+  ],
+  "Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf": [
+   "P2",
+   "P10",
+   "P12"
+  ],
+  "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf": [
+   "P3",
+   "P8",
+   "P12"
+  ],
+  "Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf": [
+   "P4",
+   "P12"
+  ],
+  "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf": [
+   "P8",
+   "P12"
+  ],
+  "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf": [
+   "P4",
+   "P12"
+  ],
+  "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf": [
+   "P3",
+   "P4",
+   "P5",
+   "P9",
+   "P12"
+  ],
+  "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf": [
+   "P2",
+   "P7",
+   "P12"
+  ],
+  "Employee Health/Employee Health measles titer status 2026-07-10.txt": [
+   "P8",
+   "P12"
+  ],
+  "Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx": [
+   "P8",
+   "P12"
+  ],
+  "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx": [
+   "P4",
+   "P9",
+   "P12"
+  ],
+  "Clinical/Consult Notes/2026-07/Transplant ID consult MRN 4644280 2026-07-15.pdf": [
+   "P3",
+   "P12"
+  ],
+  "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf": [
+   "P5",
+   "P9",
+   "P12"
+  ],
+  "Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx": [
+   "P4",
+   "P12"
+  ],
+  "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf": [
+   "P3",
+   "P9",
+   "P12"
+  ],
+  "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx": [
+   "P3",
+   "P8",
+   "P12"
+  ],
+  "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf": [
+   "P7",
+   "P12"
+  ],
+  "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx": [
+   "P3",
+   "P9",
+   "P12"
+  ],
+  "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf": [
+   "P5",
+   "P12"
+  ],
+  "Employee Health/Employee Health measles titer history.xlsx": [
+   "P8",
+   "P12"
+  ],
+  "Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx": [
+   "P5",
+   "P12"
+  ],
+  "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx": [
+   "P7",
+   "P12"
+  ],
+  "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx": [
+   "P7",
+   "P12"
+  ],
+  "Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx": [
+   "P3",
+   "P12"
+  ],
+  "Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf": [
+   "P5",
+   "P12"
+  ],
+  "Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx": [
+   "P5",
+   "P12"
+  ],
+  "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx": [
+   "P4",
+   "P9",
+   "P12"
+  ],
+  "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf": [
+   "P3",
+   "P9",
+   "P12"
+  ],
+  "Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf": [
+   "P8",
+   "P12"
+  ],
+  "Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx": [
+   "P4",
+   "P12"
+  ]
+ },
+ "pairwise_shared_required_paths": {
+  "P1": {
+   "P2": 4,
+   "P3": 2,
+   "P4": 2,
+   "P5": 2,
+   "P6": 3,
+   "P7": 2,
+   "P8": 1,
+   "P9": 0,
+   "P10": 9,
+   "P12": 9
+  },
+  "P2": {
+   "P1": 4,
+   "P3": 2,
+   "P4": 2,
+   "P5": 2,
+   "P6": 3,
+   "P7": 3,
+   "P8": 1,
+   "P9": 0,
+   "P10": 12,
+   "P12": 11
+  },
+  "P3": {
+   "P1": 2,
+   "P2": 2,
+   "P4": 2,
+   "P5": 3,
+   "P6": 1,
+   "P7": 1,
+   "P8": 3,
+   "P9": 4,
+   "P10": 2,
+   "P12": 10
+  },
+  "P4": {
+   "P1": 2,
+   "P2": 2,
+   "P3": 2,
+   "P5": 2,
+   "P6": 2,
+   "P7": 2,
+   "P8": 1,
+   "P9": 3,
+   "P10": 2,
+   "P12": 9
+  },
+  "P5": {
+   "P1": 2,
+   "P2": 2,
+   "P3": 3,
+   "P4": 2,
+   "P6": 1,
+   "P7": 1,
+   "P8": 1,
+   "P9": 2,
+   "P10": 2,
+   "P12": 8
+  },
+  "P6": {
+   "P1": 3,
+   "P2": 3,
+   "P3": 1,
+   "P4": 2,
+   "P5": 1,
+   "P7": 2,
+   "P8": 1,
+   "P9": 0,
+   "P10": 7,
+   "P12": 6
+  },
+  "P7": {
+   "P1": 2,
+   "P2": 3,
+   "P3": 1,
+   "P4": 2,
+   "P5": 1,
+   "P6": 2,
+   "P8": 1,
+   "P9": 0,
+   "P10": 2,
+   "P12": 6
+  },
+  "P8": {
+   "P1": 1,
+   "P2": 1,
+   "P3": 3,
+   "P4": 1,
+   "P5": 1,
+   "P6": 1,
+   "P7": 1,
+   "P9": 0,
+   "P10": 1,
+   "P12": 8
+  },
+  "P9": {
+   "P1": 0,
+   "P2": 0,
+   "P3": 4,
+   "P4": 3,
+   "P5": 2,
+   "P6": 0,
+   "P7": 0,
+   "P8": 0,
+   "P10": 0,
+   "P12": 7
+  },
+  "P10": {
+   "P1": 9,
+   "P2": 12,
+   "P3": 2,
+   "P4": 2,
+   "P5": 2,
+   "P6": 7,
+   "P7": 2,
+   "P8": 1,
+   "P9": 0,
+   "P12": 18
+  },
+  "P12": {
+   "P1": 9,
+   "P2": 11,
+   "P3": 10,
+   "P4": 9,
+   "P5": 8,
+   "P6": 6,
+   "P7": 6,
+   "P8": 8,
+   "P9": 7,
+   "P10": 18
+  }
+ },
+ "p12_overlap_with_p1_p10": {
+  "P1": 9,
+  "P2": 11,
+  "P3": 10,
+  "P4": 9,
+  "P5": 8,
+  "P6": 6,
+  "P7": 6,
+  "P8": 8,
+  "P9": 7,
+  "P10": 18
+ },
+ "p12_required_paths_also_required_by_p1_p10": 46
+}

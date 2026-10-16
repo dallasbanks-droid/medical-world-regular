@@ -1,0 +1,54 @@
+SP-3A SYNDROMIC MODULE  -  DAILY TEST LOG  -  2026-06-08
+pouch lot RP-2602-077  expires 2027-02-28    QC lot EC-RP-0412
+---------------------------------------------------------------
+time   sample_id      panel  run_s  result                      ctrl
+06:14  26-0608-0031   RESP   2731   Rhinovirus/Enterovirus      PASS
+06:59  26-0608-0038   RESP   2714   None detected               PASS
+07:47  26-0608-0049   RESP   2742   None detected               PASS
+08:36  26-0608-0057   RESP   2726   Parainfluenza 3             PASS
+09:22  26-0608-0063   RESP   2719   None detected               PASS
+10:11  26-0608-0074   RESP   2733   SARS-CoV-2                  PASS
+10:58  26-0608-0081   RESP   2721   None detected               PASS
+11:43  26-0608-0092   RESP   -      POUCH ERROR 0x2F (fill)     -
+11:51  26-0608-0092   RESP   2738   None detected               PASS   rerun
+12:39  26-0608-0099   RESP   2716   Adenovirus                  PASS
+13:27  26-0608-0106   RESP   2729   None detected               PASS
+14:13  26-0608-0114   RESP   2724   Rhinovirus/Enterovirus      PASS
+15:02  26-0608-0121   RESP   2741   None detected               PASS
+15:49  26-0608-0127   RESP   2718   Human metapneumovirus       PASS
+16:37  26-0608-0133   RESP   2730   None detected               PASS
+17:24  26-0608-0142   RESP   2723   Parainfluenza 3             PASS
+18:16  26-0608-0151   RESP   2735   None detected               PASS
+19:03  26-0608-0158   RESP   2720   Rhinovirus/Enterovirus      PASS
+19:52  26-0608-0164   RESP   2727   None detected               PASS
+21:08  26-0608-0172   RESP   2732   None detected               PASS
+22:41  26-0608-0186   RESP   2725   Mycoplasma pneumoniae       PASS
+---------------------------------------------------------------
+tests 21 (1 rerun)   detected 10   none 11   errors 1
+weekly external QC due 2026-06-10
+log closed 23:52  TECH 14
+
+MODULE STATUS AT START OF DAY
+  self test 05:58 PASS   optics PASS   heater block 5 of 5 zones in range
+  pouch lot RP-2602-077   opened 2026-06-01   pouches on hand 188   reorder level 120
+  hydration solution lot HS-2604-11    sample buffer lot SB-2604-26
+  QC lot EC-RP-0412 (positive mix, negative control) stored 2 to 8 C   assigned values on file
+  ambient temperature at module 22.4 C   humidity 41 percent   fridge 4.3 C
+
+ERROR LOG
+  time   code   description                               action                          outcome
+  11:43  0x2F   pouch fill error (hydration step)         discarded pouch; reloaded       rerun 11:51 valid
+  no other module errors; no pouches discarded for visible leaks or damage
+
+TARGET SUMMARY FOR THE DAY (21 tests)
+  rhinovirus/enterovirus 3    parainfluenza 3 2    adenovirus 1    SARS-CoV-2 1
+  human metapneumovirus 1     Mycoplasma pneumoniae 1    none detected 11   error 1 (rerun counted once)
+  co-detections 0   pertussis 0   influenza A and B 0   RSV 0
+
+WEEK TO DATE (Monday 06-01 to Monday 06-08)
+  tests 138   invalid 3 (all repeated)   percent invalid 2.2   median run seconds 2726
+  weekly external QC completed 2026-06-03 14:26 TECH 09   all targets as expected
+
+PENDING
+  weekly external QC due 2026-06-10   pouch lot verification not required (lot unchanged)
+  log passed to the morning shift for review at handover

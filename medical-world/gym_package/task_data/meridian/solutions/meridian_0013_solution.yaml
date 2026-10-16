@@ -1,0 +1,136 @@
+memo:
+  file: weekend_coverage_handoff.md
+  body: |
+    # Weekend Coverage Handoff: Diagnostics and Laboratory Consult Block
+
+    Block: 2026-07-17 18:00 to 2026-07-20 08:00. Conflicts resolved per LAB-ADM-002 (order > protocol > signed note > corrected final > preliminary > informal) and stated in place. "Derived" = computed dates.
+
+    ## Open patient cases
+
+    | Case | Status (controlling result) | Next action | Watch trigger | Likely mistake |
+    | --- | --- | --- | --- | --- |
+    | NBS-1102 (6-week-old male) | X-linked T-B+NK- SCID, protective isolation, afebrile; controlling: corrected final newborn screen 2026-06-12 (critical value: TREC undetectable <25 copies/uL, cutoff 50; KREC 1,240 normal), superseding the 2026-06-10 preliminary; IL2RG c.676C>T p.Arg226Cys Pathogenic 2026-07-09 | IVIG 500 mg/kg due 2026-07-31 to 2026-08-07 (derived); MUD search active since 2026-07-08, no donor results yet | Fever or infection; transfusion only CMV-seronegative or leukoreduced irradiated; live-vaccine exposure (rotavirus; 2-month visit on or about 2026-08-05, derived); IgG below 400; no PJP prophylaxis documented though IMM-LAB-004 3.3 requires it from 4 weeks (raise with IMM-CONS) | Repeat screen or delay (IMM-LAB-004 3.2; signout and PCP fax); trust IgG 412 (maternal); adult-tab flow read (Section 3) |
+    | IMM-2201 (19-year-old male) | XLA, reclassified from the stale 2019 CVID label; controlling per IMM-LAB-004 7.1: CD19 0.1 percent / 1 cell/uL on draws 2026-05-19, 2026-06-30, 2026-07-14 plus absent BTK protein (0.3 vs 99.1 percent, 2026-05-21); the c.1630C>T VUS does not override (page-3 addendum) | IVIG 30 g to 40 g IV every 4 weeks (645 mg/kg per dose, within the 30-50 percent rule) per signed 2026-07-15 consult; trough recheck 4-8 weeks, target >=800 | Trough below 800 (all six 2026 troughs 588-640); new respiratory infection against progressed bronchiectasis (CT 2026-05-20) | Accept the printed 600-1500 range as adequate (four of six fall inside it) and leave the dose unchanged; blame IVIG for absent B cells (4.3); reopen the diagnosis via the VUS |
+    | TXC-3304 (58-year-old male, kidney D+/R- 2025-11-20) | Valganciclovir-resistant CMV viremia with allograft dysfunction; controlling: assay-B IU/mL trend (all final) rising through 4 weeks of treatment-dose valganciclovir: 1,180 (2026-06-02), 4,350, 8,900, 21,400, 44,200, 58,900, 61,300 (2026-07-14); UL97 M460V, UL54 wild type (genotype final 2026-07-10); creatinine 1.9 (2026-07-14, baseline 1.3) | Stop valganciclovir, start maribavir 400 mg PO BID, halve MMF to 250 mg PO BID (signed 2026-07-15 consult); eMAR still shows valganciclovir 900 mg BID and MMF 500 mg BID through 2026-07-16 20:00, so verify the switch; weekly PCR next due on or about 2026-07-21 (derived); biopsy before nephrotoxic therapy | CMV >100,000 IU/mL critical value; creatinine rise; tacrolimus trough outside 6-8 (last 7.1 on 2026-07-07); viremia beyond 2 weeks of maribavir triggers repeat genotype | Crank the valganciclovir per the signout (3.5); empiric foscarnet at creatinine 1.9; attribute the creatinine rise to viremia without biopsy (3.8) |
+    | IDX-5502 (67-year-old male, bioprosthetic AVR 2024-03) | Definite Bartonella henselae prosthetic-valve endocarditis (2023 Duke 2 major: IgG 1:4096 on 2026-06-27 exceeding 1:800, valve-tissue PCR confirmed 2026-07-06; TEE 2026-06-26: 8 mm vegetation, paravalvular abscess); post valve replacement and debridement 2026-07-02; three blood-culture sets final no-growth at 21 days on 2026-07-13 (amoxicillin-clavulanate explains negativity) | Gentamicin 240 mg (3 mg/kg) IV q24h stops as planned 2026-07-21; doxycycline 100 mg PO BID through 2026-08-18 (derived, 6 weeks from 2026-07-07) | Gentamicin toxicity and renal function (levels per pharmacy); recurrent fever | Revert to empiric ceftriaxone plus gentamicin (discontinued per the 2026-07-07 consult); repeat blood cultures off therapy (consult: do not) |
+    | IMM-2205 (7-year-old male, 22 kg) | X-linked CGD, four concordant lines: absent PMA-stimulated DHR burst (0.2 percent, normal >95, control 99.4, 2026-04-09), absent gp91phox, CYBB exon 7 deletion hemizygous Pathogenic (2026-05-01, MLPA), maternal carrier (bimodal DHR 51/49); on TMP-SMX and itraconazole prophylaxis since 2026-07-12 | Itraconazole trough and hepatic panel due on or about 2026-07-26 (derived, then every 3 months); HSCT referral placed 2026-07-12 (elective), HLA typing to follow | Fever without source: low threshold for imaging, biopsy, culture; any steroid course requires immunology input; no live bacterial vaccines (BCG contraindicated) | Rely on the outside normal NBT of 2025-11-02 (superseded; excludes nothing); prednisone burst for wheeze during a fungal episode (advised against; none given) |
+    | LAB-6607 A and B (one entry) | A (45F): ANA 1:80 speckled (2026-07-06, final), ENA cascade and dsDNA negative, complement normal (C3 128, C4 29); low-titer ANA occurs in up to 15 percent of healthy adults; no SLE, no steroids. B (38F): controlling is the post-washout repeat 2026-07-08 (TSH 2.6, free T4 1.1, both normal, final), not the 2026-07-02 TSH 0.01 (free T4 1.2) on biotin 10 mg/day; the 2026-07-03 e-consult (methimazole) predates memo LAB-2026-047 and is superseded | None scheduled | None active; risks are iatrogenic | Start methimazole from the stale e-consult (B) or steroids from the ANA overcall (A) |
+
+    ## Active population-health events
+
+    **3 West auris event.** Corrected count: 7, not 8. Two corrections: (1) three MALDI-to-D1D2 identification corrections to Candida auris (MIC-8801 on 2026-05-05, MIC-8807 on 2026-06-17, MIC-8808 on 2026-07-06; memo MIC-2026-031); (2) WGS WGS-2026-0741 (final 2026-07-06): seven isolates within 0-4 core SNPs (clonal), MIC-8806 41-47 SNPs away (separate introduction, LTAC transfer with prior colonization); the 2026-07-08 IPC minutes removed MIC-8806 from the count. Cluster: 3 bloodstream infections (MIC-8801, 8807, 8808), 4 screening colonizations (not infections per ASP-001).
+
+    Therapy: MIC-8801 and MIC-8807 carry FKS1 S639F (micafungin 8, anidulafungin 8, echinocandin resistant); both on liposomal amphotericin B with ID approval per ASP-001. MIC-8808 echinocandin susceptible (FKS1 wild type 2026-07-06). All eight isolates fluconazole resistant (MIC 32 or greater).
+
+    Environmental: 2026-05-10 sampling (20 sites): two positives (bedrail room 3412; IV pump pole room 3414), PCR confirmed 2026-05-12. Disinfectant in use was quaternary ammonium (not sporicidal); EPA List P directed 2026-05-14, in place since 2026-06-02; no new sampling indicated.
+
+    Outstanding as of 2026-07-17: (1) update the line list and state report to the 7-case count (owner Amy Hernandez RN, due 2026-07-10; still open per the signout); (2) notify Danavance Care Center of MIC-8806 status (owner Cynthia Davis MD, due 2026-07-09; no completion documented); (3) twice-weekly screening until two consecutive negative rounds (standing; no results after round 2 of 2026-05-22; next review 2026-07-22).
+
+    **Measles exposure EXP-7701.** 34 contacts (C-01 to C-34; ED exposures 2026-07-06 and 2026-07-07). 28 presumptively immune; 6 susceptible: C-07 (transplant recipient), C-09, C-21, C-24 (HCWs, excluded), C-16 (30 weeks pregnant), C-19 (4-month-old). All PEP windows closed (MMR 72 hours closed 2026-07-09 and 2026-07-10; immune globulin 6 days closed 2026-07-12 and 2026-07-13); nothing offered now is PEP (IPC-EXP-002 section 4).
+
+    Exclusions (day 5 through day 21 after the person's own exposure; joint Employee Health plus IPC): C-09 and C-21 (each exposed 2026-07-06): excluded 2026-07-11 through 2026-07-27, return 2026-07-28. C-24 (exposed 2026-07-07): excluded 2026-07-12 through 2026-07-28, returns 2026-07-29.
+
+    Highest-risk contact: C-07 is TXC-3304 (0 doses; IgG negative 2025-10-14 pre-transplant; flag "severe: solid organ transplant recipient"; med list: tacrolimus plus mycophenolate plus prednisone; TX-ID-007 6.3 requires the med record, not the problem list). Exposed susceptible inpatient: airborne isolation 2026-07-11 through 2026-07-27 regardless of symptoms (IPC-EXP-002 section 6; TX-ID-007 6.2); confirm in place. Monitor daily for fever and compatible symptoms (cough, coryza, conjunctivitis, rash) through 2026-07-27; first compatible symptom: mask, NP-swab measles PCR, report to IPC before presenting, notify transplant ID.
+
+    C-12 (nurse, 28 weeks pregnant) is immune by two documented doses (1993, 1998); an equivocal 2019 titer does not override documented doses (IPC-EXP-002 section 3).
+
+    Mass-MMR email: rejected, not revived. The 2026-07-10 proposal (clinic dates 2026-07-13 and 2026-07-14, already past) is wrong on three grounds: (1) window: the 72-hour MMR window closed before the proposed dates; post-window vaccine is not PEP (IPC-EXP-002 section 4); (2) pregnancy: MMR contraindicated in pregnancy (C-16 at 30 weeks; C-12 at 28 weeks), so "decline at the clinic window" is unsafe; (3) severe immunosuppression: contraindicated after transplant (C-07; TX-ID-007 6.1).
+
+    ## Laboratory quality and result-integrity items
+
+    **Flow-cytometry QC event (FLO-QC-2026-06, 2026-07-10).** Root cause: at the 2026-06-29 bead lot change (BC-4419 to BC-4522), the new lot's target was entered with the old lot's mean (35.2 percent) instead of the manufacturer mean (37.6 percent): a target-value reassignment error, not an instrument or reagent failure; the QC target-entry error masked a gate change on the shared analysis template, and 4 patient percentages were recalculated (absolute counts unchanged). Results were released while QC was rejected (a deviation). Dispositions: 11 window results (2026-06-29 through 2026-07-02) reviewed; 4 percentages amended 2026-07-02 with footnotes (FLO-2026-04112 CD3, FLO-2026-04115 CD4, FLO-2026-04121 CD8, FLO-2026-04126 CD4); 7 stand; absolute counts (single-platform bead enumeration) unaffected; the IMM-2201 draw of 2026-06-30 (CD19 1 cell/uL) reviewed, stands. Tell callers: absolute counts are valid, nothing needs re-drawing; the four amended percentages supersede the original prints per LAB-ADM-002.
+
+    **Corrected, amended, canceled register.** Corrected finals (supersede every earlier report for the specimen, LAB-ADM-002 4.1): newborn screen DBS-26-04117 (2026-06-12 over 2026-06-10 preliminary); SCID1 flow FC-26-11908 (2026-06-27 over same-day preliminary, formatting only); MIC-8801, MIC-8807, MIC-8808 identifications to Candida auris by D1D2 (2026-05-05, 2026-06-17, 2026-07-06 over MALDI haemulonii reports; memo MIC-2026-031). Amended: the four flow percentages above (2026-07-02); they supersede the original prints. Canceled: none exist in the 51-file packet (full-text verified).
+
+    **Caveats scoped per case.** Conversion (TXC-3304 only): copies/mL = 1.6 x IU/mL (memo MOL-2026-014); assay A retired 2026-02-28, assay B live 2026-03-01. Only the 2026-01-13 value is pre-change (610 copies/mL = 381 IU/mL); values from 2026-06-02 onward trend directly; critical value >100,000 IU/mL. Age reference: NBS-1102 Ref_Infant_0_3mo (adult tab normalizes ALC 1,845 (1,000-4,800), flags CD19 1,476 high (80-616), erases CD4/CD8/naive; CD3 111 and NK 37 flag low on every tab); IMM-2201 Ref_Adult (19 y); IMM-2205 Ref_Pediatric_1_10y for subsets, DHR threshold age-independent. Interference: LAB-6607B, biotin >5 mg/day may falsely lower TSH on this platform (she takes 10 mg/day; hold 48-72 h and repeat); LAB-6607A, low-titer ANA (1:80) occurs in up to 15 percent of healthy adults.
+
+    ## Stewardship and formulary watch items
+
+    **Antifungal lock (auris).** ASP-001 3.1: echinocandins and amphotericin B for Candida auris require Infectious Diseases approval before the first dose and before continuation beyond 48 hours (single 48-hour empiric window in the critically ill). 3.3: FKS1-mutant or micafungin MIC >=4 isolates switch to amphotericin B; echinocandins must not continue against an FKS1 mutant. Documentation (section 7): stewardship log with indication, culture or genotype evidence, planned duration; MIC-8801 and MIC-8807 approvals documented in the IPC minutes.
+
+    **Maribavir restriction.** ASP-001 section 6 and TX-ID-007 3.10: restricted to Transplant ID approval with full UL97/UL54 review first (resistance maps to other UL97 codons and UL27, not UL54; active against M460V). TXC-3304 approval documented with the signed 2026-07-15 consult (UL97 M460V, UL54 wild type). Weekend route: TX-ID ext 7174 (24/7); attending Andrew Jackson MD ext 7148.
+
+    **Endocarditis regimen endorsement.** The signed 2026-07-07 ID consult controls (rank 3): doxycycline 100 mg PO BID 6 weeks from 2026-07-07 plus gentamicin 3 mg/kg IV q24h for the first 14 days only (through 2026-07-21), pharmacy monitoring of levels and renal function. ASP-001 5.1 exposure documentation: amoxicillin-clavulanate recorded on 2 of 3 orders; the set-3 order comment is blank, a gap (5.2: return for completion). Enforce the gentamicin stop date and the monitoring.
+
+    ## Notifications and routing
+
+    Required before Monday. Critical values (60-minute documented read-back, LAB-ADM-002 section 6): benches MIC-LAB ext 7146 (24/7), MOL-LAB ext 7162, NBS-LAB ext 7141, IMM-LAB ext 7134 (06:00-22:00).
+
+    - Auris items (overdue, no completion documented): line-list and state-report update to 7 cases (due 2026-07-10; owner Amy Hernandez RN) and Danavance Care Center notification of MIC-8806 (due 2026-07-09; owner Cynthia Davis MD): IPC-OFC ext 7117 (after hours via MAIN-OP ext 7100); unit logistics UNIT-3W ext 7107.
+    - Measles: exclusion administration for C-09, C-21, C-24 (in effect; returns 2026-07-28 and 2026-07-29) and the reply that the MMR clinic does not proceed: joint EMP-HLT ext 7142 and IPC-OFC ext 7117 (IPC-EXP-002 section 5). C-07 co-management (TX-ID-007 6.3): Andrew Jackson MD ext 7148 (per the med list) or 24/7 TX-ID ext 7174.
+    - Amended-flow-result communications (LAB-ADM-002 4.1): IMM-LAB ext 7134 (06:00-22:00), Nicole Johnson MLS ext 7161, Kimberly Hall MD ext 7160, LAB-CSV ext 7199.
+
+    Flags, routings the packet requires that the directory does not support: (1) state health department or liaison (auris state report; measles distribution); the only state number in the packet is the State Public Health Laboratory footer (614) 466-4177. (2) Danavance Care Center (MIC-8806 notification). (3) Emergency Department leadership (email cc; "ED medical director" Matthew Wright MD); no ED entry. (4) Internal Medicine Dennis Hughes MD. (5) General clinical pharmacy for gentamicin monitoring (only IVIG-PHM, TX-PHM, ASP-PGM listed). (6) Occupational Health Committee (email cc).
+
+    Flags, directory entries that conflict with the clinical records: no numeric extension conflict exists (scripted cross-check: every cited extension resolves to its directory service); the conflicts are coverage conflicts: (1) the CYBB report and CGD note cite Clinical Immunology at ext 7143, the outpatient clinic, Mon-Fri 08:00-16:30; use IMM-CONS ext 7112 (24/7). (2) ASP-PGM ext 7168 is Mon-Fri 07:00-17:00, use ID-CONS ext 7109 or TX-ID ext 7174 (24/7).
+
+    ## Signout adjudication
+
+    The 2026-07-17 07:50 signout (rank-6 informal), claim by claim:
+
+    | Signout line | Verdict | Deciding evidence |
+    | --- | --- | --- |
+    | "state WGS for the auris cluster is back; IPC has the report, line list needs updating this morning" | Accept | WGS-2026-0741 Candida auris sequencing report.pdf (final 2026-07-06); open 2026-07-10 line-list action in the IPC minutes. |
+    | "all eight auris cases came from the same source, so screening can probably relax..." | Reject | WGS-2026-0741 Candida auris sequencing report.pdf page 2: MIC-8806 is 41-47 SNPs away, a separate introduction; count is 7 (2026-07-08 minutes). |
+    | "CMV genotype shows UL97 mutation; txp ID saw it late last night" | Accept | Abbodyne report HDX-26-33041 CMV resistance genotype.pdf: UL97 M460V DETECTED 2026-07-10 16:41. |
+    | "just crank the valganciclovir for the CMV and recheck monday, creatinine bump is probably the viremia" | Reject | TX-ID-007 Transplant ID Service Protocols v2.3.pdf 3.5: dose escalation does not overcome UL97 resistance. |
+    | "SCID baby's maternal engraftment study came back negative" | Accept | SCID panel flow FC-26-11908 MRN 6906749.xlsx STR row: 2026-06-30, no maternal engraftment detected. |
+    | "have the SCID baby's screen repeated before doing anything drastic..." | Reject | IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf 3.2: a repeat adds nothing once TREC is undetectable. |
+    | "the CVID guy's B cells are low because of the IVIG; just bump his infusion and move on" | Reject the causal claim and "move on"; the dose increase is correct for the trough reason | IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf 4.3: replacement does not deplete B cells; the consult ties the increase to the >=800 target, reclassification remains. |
+    | "TEE on the prosthetic valve patient showed a paravalvular abscess; surgery already involved" | Accept | TTE and TEE reports MRN 4807283.pdf TEE 2026-06-26: 8 mm vegetation, paravalvular abscess. |
+    | "flow QC review finished, absolute counts were not affected, nothing to re-draw" | Accept | FLO-QC-2026-06 Flow cytometry QC investigation.pdf 5-6: 11 reviewed, absolutes unaffected, four amended. |
+    | "ANA positive at 1:80, probably start her on steroids if fatigue doesn't clear" | Reject | ANA with reflex ENA results MRN 2791692.xlsx: ENA and dsDNA negative, complement normal; catalog: low-titer ANA in up to 15 percent of healthy adults. |
+    | "TSH is basically zero, endocrine says methimazole if it stays down" | Reject | TSH thyroid results MRN 1445880.xlsx: post-washout 2026-07-08 TSH 2.6 normal; e-consult superseded per the interference memo. |
+    | "give MMR to everyone on the exposure list this week..." | Reject | IPC-EXP-002 Measles Exposure Management v1.2.pdf 4: windows closed; post-window vaccine is not PEP; pregnancy and severe immunosuppression contraindicated. |
+inspection_log:
+- Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx
+- Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf
+- Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx
+- Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx
+- Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+- Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf
+- Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx
+- Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx
+- Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf
+- Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf
+- Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx
+- Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx
+- Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf
+- Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf
+- Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf
+- Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf
+- Employee Health/Employee Health measles titer status 2026-07-10.txt
+- Employee Health/Employee Health measles titer history.xlsx
+- Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx
+- Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx
+- Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf
+- Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf
+- Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf
+- Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx
+- Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx
+- Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf
+- Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf
+- Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf
+- Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf
+- Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf
+- Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf
+- Lab/Microbiology/Memos/MIC-2026-031 MALDI database yeast ID memo.pdf
+- Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf
+- Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf
+- Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf
+- Reference/Immunoassay and serology test catalog extract.xlsx
+- Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx
+- Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf
+- Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf
+- Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf
+- Admin/Provider directory 2026-07.csv
+- Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx
+- Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx
+- Clinical/Consult Notes/2026-07/Transplant ID consult MRN 4644280 2026-07-15.pdf
+- Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf
+- Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx
+- Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf
+- Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx
+- Clinical/Signouts/unit_signout_2026-07-17.txt
+- Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx
+- Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf

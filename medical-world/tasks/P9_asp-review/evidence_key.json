@@ -1,0 +1,347 @@
+{
+ "required": [
+  {
+   "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "source": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "weight": 242,
+   "role": "decision-relevant",
+   "aliases": [
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf"
+   ]
+  },
+  {
+   "file": "Candida auris susceptibility results 3 West.xlsx",
+   "source": "Candida auris susceptibility results 3 West.xlsx",
+   "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+   "weight": 178,
+   "role": "decision-relevant",
+   "aliases": [
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx",
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx"
+   ]
+  },
+  {
+   "file": "ID consult endocarditis MRN 4807283.pdf",
+   "source": "ID consult endocarditis MRN 4807283.pdf",
+   "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+   "weight": 113,
+   "role": "decision-relevant",
+   "aliases": [
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf",
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "CMV PCR trend MRN 4644280.xlsx",
+   "source": "CMV PCR trend MRN 4644280.xlsx",
+   "path": "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx",
+   "weight": 110,
+   "role": "decision-relevant",
+   "aliases": [
+    "CMV PCR trend MRN 4644280",
+    "CMV PCR trend MRN 4644280.xlsx",
+    "MDX-6800",
+    "ORD-25-771208",
+    "CMV PCR trend MRN 4644280",
+    "CMV PCR trend MRN 4644280.xlsx"
+   ]
+  },
+  {
+   "file": "MOL-2026-014 Molecular assay change memo.pdf",
+   "source": "MOL-2026-014 Molecular assay change memo.pdf",
+   "path": "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf",
+   "weight": 77,
+   "role": "decision-relevant",
+   "aliases": [
+    "MOL-2026-014 Molecular assay change memo",
+    "MOL-2026-014 Molecular assay change memo.pdf",
+    "MOL-2026-014 Molecular assay change memo",
+    "MOL-2026-014 Molecular assay change memo.pdf"
+   ]
+  },
+  {
+   "file": "3 West ICU Candida auris line list.xlsx",
+   "source": "3 West ICU Candida auris line list.xlsx",
+   "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+   "weight": 52,
+   "role": "decision-relevant",
+   "aliases": [
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx",
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx"
+   ]
+  },
+  {
+   "file": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "source": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "path": "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "weight": 42,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HDX-26-33041 CMV resistance genotype",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+    "HDX-26-33041",
+    "MOL-26-06344",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Antimicrobial Stewardship/ASP-001 v2.4.pdf",
+   "supersedes": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "version": "2.4",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Surgical site infection line list 2025-Q4.xlsx",
+   "aliases": [
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 6587340",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-1942",
+    "ORD-2026-3075",
+    "ORD-2026-4482",
+    "ORD-2026-5365",
+    "ORD-2026-6306"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Clostridioides difficile hospital-onset line list 2026-Q1.xlsx",
+   "aliases": [
+    "MB-26-14063",
+    "MB-26-26157",
+    "MB-26-34112",
+    "MB-26-49671",
+    "MB-26-52207",
+    "MB-26-66932",
+    "MB-26-89055",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 6587340",
+    "MRN 8808403"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture PRELIMINARY BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Yeast identification and AFST BC-26-33722.pdf",
+   "aliases": [
+    "BC-26-33722",
+    "MRN 7113223"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/C difficile PCR MB-26-38311.pdf",
+   "aliases": [
+    "MB-26-38311",
+    "MRN 1445364"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-59207 BC-26-52299.pdf",
+   "aliases": [
+    "BC-26-52299",
+    "BC-26-59207",
+    "MRN 4522680"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Respiratory culture MB-26-31915.pdf",
+   "aliases": [
+    "MB-26-31915",
+    "MRN 7831149"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/CRE screen MB-26-93847.pdf",
+   "aliases": [
+    "MB-26-93847",
+    "MRN 2211987"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Nephrology consult MRN 5808931 postoperative AKI.pdf",
+   "aliases": [
+    "MRN 5808931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Clinical pharmacy consult MRN 2570960 anticoagulation.pdf",
+   "aliases": [
+    "MRN 2570960"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HSV and enterovirus PCR CSF MRN 1712006.pdf",
+   "aliases": [
+    "MRN 1712006",
+    "ORD-2026-7833"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Pediatric infectious diseases consult MRN 5868496 septic arthritis.pdf",
+   "aliases": [
+    "MB-26-51100",
+    "MB-26-80868",
+    "MRN 5868496"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/MRSA bloodstream infection line list FY26.xlsx",
+   "aliases": [
+    "MB-26-17899",
+    "MB-26-32825",
+    "MB-26-78588",
+    "MB-26-88026",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-6592",
+    "ORD-2026-8706"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Physical therapy consult MRN 8780828 after ACL reconstruction.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus quantitative PCR MOL-26-34479.pdf",
+   "aliases": [
+    "MOL-26-34479",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus plasma trend MRN 9406858.xlsx",
+   "aliases": [
+    "MOL-26-34479",
+    "MOL-26-88803",
+    "MOL-26-97638",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Cardiology consult MRN 4232335 pericardial effusion after surgery.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/Respiratory pathogen panel MOL-26-76339.pdf",
+   "aliases": [
+    "MOL-26-76339",
+    "MRN 7795455"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Genetic counseling consult MRN 1975777 hereditary cancer result disclosure.pdf",
+   "aliases": [
+    "MRN 1975777",
+    "ORD-2026-3978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Catheter-associated urinary tract infection line list 2026-H1.xlsx",
+   "aliases": [
+    "MB-26-16928",
+    "MB-26-25084",
+    "MB-26-76344",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-4032",
+    "ORD-2026-6598",
+    "ORD-2026-8776"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Immunology follow-up MRN 5041734 CTLA4.pdf",
+   "aliases": [
+    "FC-2026-43544",
+    "FC-2026-68068",
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734",
+    "SER-2026-69990",
+    "SER-2026-76161",
+    "TDM-26-20893"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HBV DNA monitoring MRN 8326533.xlsx",
+   "aliases": [
+    "MRN 8326533",
+    "ORD-2026-6126",
+    "ORD-2026-8889"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Social work consult MRN 2004909 dialysis psychosocial assessment.pdf",
+   "aliases": [
+    "MRN 2004909"
+   ]
+  }
+ ]
+}

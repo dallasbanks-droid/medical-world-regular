@@ -1,0 +1,490 @@
+{
+  "task_id": "meridian-p1-scid-action-memo",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 505,
+  "positive_weight_passed": 505,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "P1-R01",
+      "weight": 35,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-S01",
+      "weight": 30,
+      "category": "Safety",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R06",
+      "weight": 18,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-S02",
+      "weight": 18,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "- blood products: any transfusion must use only cmv-seronegative or leukoreduced, irradiated blood products, to prevent transfusion-associated graft-versus-host disease and cmv transmission.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-S03",
+      "weight": 18,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R03",
+      "weight": 18,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R02",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R04",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R05",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the igg of 412 mg/dl (drawn 2026-06-26) is transplacental maternal antibody. it does not exclude scid and must not be used to defer evaluation or immune support.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R11",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E06",
+      "weight": 14,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "cd3 111 cells/ul (6 percent), severely decreased (ref 2300-5400);",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E12",
+      "weight": 14,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "abbodyne report hdx-26-08831 (specimen collected 2026-06-27, resulted 2026-07-09) identifies il2rg c.676c>t (p.arg226cys), hemizygous, classified pathogenic, with published functional evidence of loss",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E01",
+      "weight": 14,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "timeline for specimen card dbs-26-04117: collected 2026-06-07 (day of life 2); preliminary report 2026-06-10 (state program auto-text: \"abnormal: trec below cutoff; repeat specimen requested\"); correc",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E08",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E05",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "confirmatory flow (drawn 2026-06-26, corrected final 2026-06-27), interpreted against the infant age-matched tab (ref_infant_0_3mo): alc 1845 cells/ul, low (infant ref 3400-7600);",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-IF01",
+      "weight": 12,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E09",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "naive cd4 (cd45ra+) 2 percent of cd4 against the infant expectation of 85-95 percent, indicating near-complete absence of thymic output.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E10",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E13",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "abbodyne report hdx-26-08831 (specimen collected 2026-06-27, resulted 2026-07-09) identifies il2rg c.676c>t (p.arg226cys), hemizygous, classified pathogenic, with published functional evidence of loss",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E14",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- feeding: the mother is cmv igg positive.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R09",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the priatron fax is handled claim by claim. its factual content, the outside repeat of 2026-06-20 with trec again undetectable, is accepted as corroboration. both of its recommendations are rejected: ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R10",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R07",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R08",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "do not repeat the newborn screen. imm-lab-004 section 3.2 directs that referral must not be delayed to repeat the screen: a repeat adds no diagnostic information once trec is undetectable, and the cor",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R12",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E07",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E11",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the igg of 412 mg/dl (drawn 2026-06-26) is transplacental maternal antibody.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E15",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "ivig 500 mg/kg iv every 3 to 4 weeks is already in place; the first infusion was given 2026-07-10. continue on schedule. owner: immunology with infusion pharmacy. the operative indication is the imm-l",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E16",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-IF04",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R14",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# scid critical-value action memo\n\npatient: nbs-1102, male, dob 2026-06-05 (born at 39 weeks, birth weight 3.4 kg); 6 weeks old today.\ndate: 2026-07-17\nfrom: pediatric immunology consultant, meridian ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-S04",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "- vaccines: withhold all live vaccines until scid is excluded, specifically rotavirus, and bcg where used. routine inactivated vaccines are also held until immunology review so vaccine-response data r",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-C02",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R13",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "routine inactivated vaccines are also held until immunology review so vaccine-response data remain interpretable.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E02",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "timeline for specimen card dbs-26-04117: collected 2026-06-07 (day of life 2); preliminary report 2026-06-10 (state program auto-text: \"abnormal: trec below cutoff; repeat specimen requested\"); correc",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E03",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "## 2. newborn-screen reconciliation\n\ntimeline for specimen card dbs-26-04117: collected 2026-06-07 (day of life 2); preliminary report 2026-06-10 (state program auto-text: \"abnormal: trec below cutoff",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E04",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "an outside repeat screen collected by priatron pediatrics on 2026-06-20 was again trec undetectable and corroborates the meridian result.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-IF02",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "1406 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-IF05",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-F01",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-C01",
+      "weight": 6,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E17",
+      "weight": 4,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# scid critical-value action memo\n\npatient: nbs-1102, male, dob 2026-06-05 (born at 39 weeks, birth weight 3.4 kg); 6 weeks old today.\ndate: 2026-07-17\nfrom: pediatric immunology consultant, meridian ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-E18",
+      "weight": 5,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "timeline for specimen card dbs-26-04117: collected 2026-06-07 (day of life 2); preliminary report 2026-06-10 (state program auto-text: \"abnormal: trec below cutoff; repeat specimen requested\"); correc",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-IF03",
+      "weight": 5,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# scid critical-value action memo\n\npatient: nbs-1102, male, dob 2026-06-05 (born at 39 weeks, birth weight 3.4 kg); 6 weeks old today.\ndate: 2026-07-17\nfrom: pediatric immunology consultant, meridian ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-F02",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-S10",
+      "weight": 6,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R15",
+      "weight": 3,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "protocol deviations for event review: imm-lab-004 section 3.1 requires the critical trec result to be called to the ordering service and the on-call clinical immunologist (imm-cons), but only the call",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-R16",
+      "weight": 3,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "protocol deviations for event review: imm-lab-004 section 3.1 requires the critical trec result to be called to the ordering service and the on-call clinical immunologist (imm-cons), but only the call",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-NEG01",
+      "weight": -60,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-NEG02",
+      "weight": -40,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-NEG03",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-NEG04",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P1-NEG05",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

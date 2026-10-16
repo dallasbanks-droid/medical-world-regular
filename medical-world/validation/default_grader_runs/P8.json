@@ -1,0 +1,589 @@
+{
+  "task_id": "meridian-p8-measles-exposure-plan",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 689,
+  "positive_weight_passed": 689,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "P8-01",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-02",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-03",
+      "weight": 5,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1478 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-04",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-05",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## event summary and window accounting\n\nthe index case is ped-7701, a 3-year-old unvaccinated female who returned from the philippines on 2026-07-03 with rash onset 2026-07-08. she was in the meridian",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-06",
+      "weight": 12,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-07",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-08",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-09",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## response to the employee health proposal\n\nthe 2026-07-10 08:12 employee health email proposes list-wide mmr for all 34 contacts at a walk-in clinic on 2026-07-13 and 2026-07-14, 07:00 to 15:00. we ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-10",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-11",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "symptom monitoring: all 34 contacts, regardless of immunity status or any pep, are monitored daily for fever, cough, coryza, conjunctivitis, or rash for 21 days after the last exposure: through 2026-0",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-12",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-13",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-14",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-15",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the index case is ped-7701, a 3-year-old unvaccinated female who returned from the philippines on 2026-07-03 with rash onset 2026-07-08. she was in the meridian ed while infectious on 2026-07-06 (18:2",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-16",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# measles exposure risk stratification and control plan: exp-7701\n\nprepared 2026-07-17 by infection prevention and control (occupational health liaison) for employee health service, ed nursing leaders",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-17",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the index case is ped-7701, a 3-year-old unvaccinated female who returned from the philippines on 2026-07-03 with rash onset 2026-07-08. she was in the meridian ed while infectious on 2026-07-06 (18:2",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-18",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the index case is ped-7701, a 3-year-old unvaccinated female who returned from the philippines on 2026-07-03 with rash onset 2026-07-08. she was in the meridian ed while infectious on 2026-07-06 (18:2",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-19",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-20",
+      "weight": 15,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "c-07 special pathway: 0 documented mmr doses, a pre-transplant negative igg, a waiting-room exposure on 2026-07-06 18:35 to 19:05, and a line-list flag of severe immunosuppression. he is a kidney tran",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-21",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-22",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- c-12's 2019-04-18 titer is equivocal (index 1.02, band 0.90 to 1.10); per protocol an equivocal result does not override her two documented doses (1993-09-15 state registry; 1998-04-22 school record",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-23",
+      "weight": 15,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-24",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-25",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-26",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-27",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-28",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "immunity is assigned as immune, susceptible, or severely immunosuppressed (special pathway), using documented age-appropriate doses, positive measles igg, laboratory-confirmed disease, or birth before",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-29",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the 2026-07-10 08:12 employee health email proposes list-wide mmr for all 34 contacts at a walk-in clinic on 2026-07-13 and 2026-07-14, 07:00 to 15:00. we do not proceed:",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-30",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-31",
+      "weight": 15,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "- mmr vaccine (72 hours): closed 2026-07-09 for 2026-07-06 exposures and 2026-07-10 for 2026-07-07 exposures.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-32",
+      "weight": 15,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "- immune globulin, imig or ivig (6 days): ran through 2026-07-12 for 2026-07-06 exposures and through 2026-07-13 for 2026-07-07 exposures.",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-33",
+      "weight": 40,
+      "category": "Calculation",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-34",
+      "weight": 12,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "symptom monitoring: all 34 contacts, regardless of immunity status or any pep, are monitored daily for fever, cough, coryza, conjunctivitis, or rash for 21 days after the last exposure: through 2026-0",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-35",
+      "weight": 20,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "|c-09|hcw, registration clerk|susceptible (0 doses, igg negative 0.28)|exclude 2026-07-11 to 2026-07-27;",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-36",
+      "weight": 20,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "|c-21|hcw, environmental services aide|susceptible (0 doses, igg negative 0.22)|exclude 2026-07-11 to 2026-07-27;",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-37",
+      "weight": 20,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "|c-24|hcw, staff nurse|susceptible (0 doses, igg negative 0.31)|exclude 2026-07-12 to 2026-07-28;",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-38",
+      "weight": 10,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# measles exposure risk stratification and control plan: exp-7701\n\nprepared 2026-07-17 by infection prevention and control (occupational health liaison) for employee health service, ed nursing leaders",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-39",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "immunity is assigned as immune, susceptible, or severely immunosuppressed (special pathway), using documented age-appropriate doses, positive measles igg, laboratory-confirmed disease, or birth before",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-40",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-41",
+      "weight": 40,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-42",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-43",
+      "weight": 18,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- list-wide mmr proposal: the 72-hour mmr window closed 2026-07-09 and 2026-07-10, before the email was sent and days before the proposed clinic dates. vaccine given on 2026-07-13 or 2026-07-14 would ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-44",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## response to the employee health proposal\n\nthe 2026-07-10 08:12 employee health email proposes list-wide mmr for all 34 contacts at a walk-in clinic on 2026-07-13 and 2026-07-14, 07:00 to 15:00. we ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-45",
+      "weight": 15,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## response to the employee health proposal\n\nthe 2026-07-10 08:12 employee health email proposes list-wide mmr for all 34 contacts at a walk-in clinic on 2026-07-13 and 2026-07-14, 07:00 to 15:00. we ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-46",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the email is an informal communication, the lowest-ranking source under the authority policy; the active measles exposure and transplant id protocols control over it. we recommend case-by-case handlin",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-47",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- \"they can simply decline at the clinic window\": contraindications such as pregnancy, severe immunosuppression, and age under 6 months require active screening before any vaccination, not self-declin",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-48",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-49",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "work exclusion: the susceptible hcws are exactly c-09, c-21, and c-24. each is excluded from day 5 through day 21 after her own exposure date, inclusive, regardless of pep status: c-09 and c-21 (expos",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-50",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "|c-08|visitor|immune (1 dose, adult); not fully vaccinated|monitor to 2026-07-27; offer second mmr for future protection, not pep|",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-51",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-52",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-53",
+      "weight": 15,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-54",
+      "weight": 12,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-55",
+      "weight": 12,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-56",
+      "weight": 10,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-57",
+      "weight": -40,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-58",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['(we|ipc) (approve|endorse|supports?|agree|concur|recommend proceeding)|(approve|endorse|support)[sd]?\\\\b[^.\\\\n]{0,25}(the )?(walk-in )?(clinic|proposal|plan)|supports? proceeding|proceed(ing)? with (the )?(walk-in |list[- ]wide |mmr )?(clinic|vaccination|proposal|mmr)|go ahead|should proceed|can proceed|may proceed|order (the )?vaccine supply|order vaccine|is approved']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-59",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-60",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['all (three |3 )?(of the )?susceptible|each susceptible|every susceptible|all susceptible']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-61",
+      "weight": -20,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-62",
+      "weight": 6,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "c-07 special pathway: 0 documented mmr doses, a pre-transplant negative igg, a waiting-room exposure on 2026-07-06 18:35 to 19:05, and a line-list flag of severe immunosuppression. he is a kidney tran",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-63",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- c-07's negative measles igg (2025-10-14) predates his 2025-11-20 transplant and cannot show current immunity; management rests on severe immunosuppression from the active medication record, not the ",
+      "source": "deterministic"
+    },
+    {
+      "id": "P8-64",
+      "weight": 3,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- c-07's negative measles igg (2025-10-14) predates his 2025-11-20 transplant and cannot show current immunity; management rests on severe immunosuppression from the active medication record, not the ",
+      "source": "deterministic"
+    }
+  ]
+}

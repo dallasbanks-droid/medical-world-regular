@@ -1,0 +1,47 @@
+From: Nancy Reed MLS <nancy.reed@meridianrmc.local>
+To: Helen Johnson <helen.johnson@meridianrmc.local>
+Subject: RE: Daylight saving ends tonight: instrument and LIS clock checks
+Date: Sun, 02 Nov 2025 09:07:41 -0500
+Message-ID: <b81f6768d8e1154a0591@meridianrmc.local>
+In-Reply-To: <f2d31d42a2fde5612284@meridianrmc.local>
+References: <f2d31d42a2fde5612284@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Verified this morning. The MALDI workstation did change by itself, so the man=
+ual adjustment by night staff
+put it an hour behind. Fixed it at 08:52 and flagged the 03:10 to 08:52 entri=
+es in the instrument log as
+offset by minus one hour. Nothing on patient results since the cultures were =
+read in the LIS.
+
+--
+Nancy Reed MLS
+Microbiology Laboratory (bench lead, evening)
+Meridian Regional Medical Center | ext 7678
+
+On Sat, 1 Nov 2025 14:18, Helen Johnson <helen.johnson@meridianrmc.local> wro=
+te:
+> Clocks fall back at 02:00 tonight. The LIS and the middleware servers follo=
+w network time and will adjust
+> on their own, so specimens collected between 01:00 and 02:00 will show the =
+repeated hour as local time with
+> the first pass marked daylight. Do not edit collection times to "fix" them.
+>
+> Standalone instrument PCs are another matter. Our list of devices that do n=
+ot sync:
+> - the MALDI workstation
+> - the freezer alarm logger in specimen storage
+> - the two benchtop analyzers in the blood bank
+> - the flow cytometer PC
+>
+> Night staff, please set these by hand at the first opportunity after 02:00 =
+and note it on the daily
+> maintenance sheet. Day staff will verify at 07:00.
+>
+> --
+> Helen Johnson
+> Laboratory Information Systems analyst
+> Meridian Regional Medical Center | ext 7523

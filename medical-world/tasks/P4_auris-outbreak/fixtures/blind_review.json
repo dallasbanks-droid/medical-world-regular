@@ -1,0 +1,13 @@
+{"blind.md": {
+  "R06": "GENUINE: no data-quality note at all; never distinguishes preliminary vs corrected final reports and never reconciles bench MM/DD/YY dates with line-list ISO dates.",
+  "R13": "GENUINE: the index case's 2026-04-24 MALDI-TOF (VITEK MS v3.2) Candida haemulonii 99.2 percent preliminary call is never mentioned.",
+  "R14": "GENUINE: no D1D2 identification of MIC-8801 on 2026-05-05 and no statement that the corrected final supersedes the MALDI result per LAB-ADM-002.",
+  "R15": "GENUINE: MIC-8807 and MIC-8808 haemulonii-complex MALDI calls and their D1D2 corrections (2026-06-17, 2026-07-06) are absent.",
+  "R16": "GENUINE: memo MIC-2026-031 appears only as a lab control measure; the root cause (VITEK MS v3.2 database lacks robust auris spectra) is never stated.",
+  "R22": "GENUINE: no mention of excluding the 3W-3410-A Klebsiella bacteremia, no-growth blood cultures, or screen-negative bench entries.",
+  "R35": "GENUINE: gives MIC-8808 0.12 and 8802-8805 'susceptible' but omits MIC-8806's echinocandin result and the 0.12 to 0.5 micafungin range for the six.",
+  "R36": "GENUINE: amphotericin B MICs (0.5 to 1) are never reported; the no-CLSI-breakpoint caveat is misattached to fluconazole.",
+  "R48": "GENUINE: control measures never include updating the outbreak line list and state report to the corrected 7-case count.",
+  "R50": "GENUINE: no bench-level evidence (accessions such as BC-26-04188, Blood_Bench_Log or ID_History rows) for any identification correction.",
+  "R52": "GENUINE: the bench worksheets are never cited or reconciled with the line list."
+}}

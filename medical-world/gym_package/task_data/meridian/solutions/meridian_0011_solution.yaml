@@ -1,0 +1,74 @@
+memo:
+  file: iei_triage_summary.md
+  body: |
+    # IEI Triage Summary: NBS-1102, IMM-2201, IMM-2205
+
+    Prepared for the combined immunology-HSCT triage conference, 2026-07-17, from the 21 supplied records.
+
+    ## Side-by-side diagnostic certainty
+
+    | Element | NBS-1102 (male, DOB 2026-06-05; 6 weeks old) | IMM-2201 (male, 19 years, 62 kg) | IMM-2205 (male, 7 years, 22 kg) |
+    | --- | --- | --- | --- |
+    | Diagnosis | X-linked T-B+NK- severe combined immunodeficiency (SCID), laboratory confirmed; the typical IL2RG pattern | X-linked agammaglobulinemia (XLA); the 2019 CVID label is stale and is retired | X-linked chronic granulomatous disease (CGD), confirmed |
+    | Certainty | High: screen, flow, and genetics concordant | High: protein and flow phenotype diagnostic regardless of the VUS | High: four concordant lines of evidence |
+    | Trigger | Corrected final newborn screen 2026-06-12 (critical value, read-back documented): TREC undetectable (<25 copies/uL; validated cutoff 50), KREC 1,240 copies/uL (normal >=500) | Referred for re-evaluation of a 2019 CVID label never confirmed by protein or genetic testing | Characteristic infections prompted neutrophil function testing |
+    | Cellular or functional evidence | SCID1 flow (drawn 2026-06-26, corrected final 2026-06-27) against Ref_Infant_0_3mo: ALC 1,845 cells/uL (ref 3,400-7,600, LOW); CD3 111 (2,300-5,400); CD4 74 (1,600-4,000); CD8 37 (560-1,700); CD19 1,476 (600-1,900, normal); NK 37 (170-900, LOW); naive CD4 2 percent of CD4 (infant expectation 85-95 percent) | BCELL1 draws 2026-05-19, 2026-06-30, and 2026-07-14 against Ref_Adult: CD19 0.1 percent / 1 cell/uL and CD20 0.1 percent on all three; switched memory B cells not assessable. BTK protein flow 2026-05-21: BTK protein absent in monocytes, 0.3 percent positive events vs internal control 99.1 percent; maternal sample bimodal | DHR study 2026-04-09 (accession FC-2026-04118): PMA-stimulated burst 0.2 percent DHR-positive granulocytes (normal >95 percent), unstimulated 0.1 percent, internal control 99.4 percent; gp91phox (NOX2) protein absent on patient granulocytes; mother bimodal 51 percent positive / 49 percent negative; father normal 98.8 percent |
+    | Genetics | IL2RG c.676C>T, p.Arg226Cys, hemizygous, classified Pathogenic (resulted 2026-07-09); mother heterozygous for the same variant on the companion accession (2026-07-11), consistent with X-linked carrier status | BTK c.1630C>T, p.Arg544Cys, hemizygous, classified VUS (resulted 2026-06-02); mother heterozygous for the familial variant (2026-06-20) | CYBB deletion of exon 7, hemizygous, classified Pathogenic (resulted 2026-05-01, confirmed by MLPA); mother heterozygous for the same deletion (carrier) |
+    | Confounder and status checks | Maternal engraftment (STR) not detected (resulted 2026-06-30). IgG 412 mg/dL (2026-06-26) is transplacental maternal antibody and does not exclude SCID. The corrected final screen controls over the 2026-06-10 preliminary report and over the PCP fax | The 2026-06-30 draw fell within the 2026-06-29 to 2026-07-02 flow QC window; the in-file QC note states absolute counts were unaffected, so the result stands | Outside NBT of 2025-11-02 reported "normal reduction"; NBT is subjective and superseded and a normal NBT does not exclude CGD; DHR with PMA stimulation is the reference standard |
+    | Age-matched reference tab | Ref_Infant_0_3mo | Ref_Adult (patient is 19) | Ref_Pediatric_1_10y for cell-subset ranges; the DHR >95 percent burst threshold is age-independent |
+
+    Per-patient notes:
+
+    - NBS-1102 reference-tab check: applying Ref_Adult would falsely normalize the infant ALC (1,845 prints within the adult 1,000-4,800), would falsely flag CD19 HIGH (1,476 against the adult 80-616), and would erase the CD4, CD8, and naive CD4 assessment; the CD3 count of 111 cells/uL flags low under every tab, below even the adult floor of 570, and NK 37 cells/uL flags low under every tab (adult 90-600). The infant tab controls.
+    - IMM-2201 CVID label: retired because CVID requires preserved B-cell numbers and is incompatible with absent BTK protein and absent circulating B cells (IMM-LAB-004 section 7.5). The valid endogenous evidence is the 2019 pre-IVIG titers: tetanus IgG 0.12 IU/mL (marginal, protective >=0.1), pneumococcal 3 of 14 serotypes >=1.3 ug/mL (21 percent; adequate is >=70 percent: poor), Hib 0.4 ug/mL (nonprotective, protective >=1.0). Titers drawn on replacement reflect donor antibody and are uninterpretable for endogenous response; do not order new titers for that purpose.
+    - IMM-2201 troughs: six pre-infusion troughs, 598 (2026-01-14), 612 (02-11), 640 (03-10), 601 (04-08), 612 (05-19), and 588 mg/dL (06-16). All six are below the >=800 mg/dL bronchiectasis target; four of the six fall within the printed adult reference range of 600-1500 (598 and 588 fall below it), so the printed range does not make them therapeutic. CT chest 2026-05-20 shows bilateral lower-lobe bronchiectasis progressed versus the outside 2023 scan, which is what triggers the >=800 mg/dL target.
+    - IMM-2205 infection pattern: 2025-10-14 Serratia marcescens cervical lymphadenitis (tissue culture) and 2026-03-09 Aspergillus fumigatus pneumonia (BAL galactomannan index 3.1, culture positive); both are characteristic CGD organisms. Interim management is TMP-SMX plus itraconazole prophylaxis, with the caution to avoid systemic corticosteroids during active fungal infection (the ED prednisone-burst suggestion during the March admission was correctly advised against).
+
+    ## Urgency ranking
+
+    1. NBS-1102, emergent. Urgent HSCT is indicated; no HLA-matched sibling donor; the matched-unrelated-donor search was initiated 2026-07-08; IVIG 500 mg/kg every 3-4 weeks was started 2026-07-10. Next action: continue the MUD search and hold the infection-prevention bundle while a donor is identified.
+    2. IMM-2205, elective HSCT. The curative referral was placed 2026-07-12 and is non-emergent; a gene-therapy clinical trial is the documented alternative. Next action: schedule the transplant evaluation and complete HLA typing of patient and family.
+    3. IMM-2201, dose optimization without HSCT. Next action: increase IVIG from 30 g IV every 4 weeks (interval lengthened from every 3 weeks after the 2026-01-14 infusion) to 40 g IV every 4 weeks (645 mg/kg per dose, a 33 percent increase, within the 30-50 percent increase IMM-LAB-004 specifies when the trough is below target) and recheck the trough in 4-8 weeks, target >=800 mg/dL.
+
+    ## Genetic strategy per case
+
+    - NBS-1102: sequencing is accepted as confirmatory here. The IL2RG variant is classified Pathogenic with published functional evidence of lost common gamma chain signaling and with maternal segregation, so no protein assay is required before acting.
+    - IMM-2201: protein beats sequencing. Absent BTK protein in monocytes with absent peripheral B cells is diagnostic of XLA regardless of sequencing results or variant classification (IMM-LAB-004 section 7.1). The Abbodyne page-3 addendum states BTK sequencing does not detect all variant classes, including deep-intronic and large structural variants, and recommends protein analysis whenever XLA is suspected. The VUS therefore does not override the protein-based diagnosis.
+    - IMM-2205: phenotype-first. The absent DHR burst plus absent gp91phox protein directed CYBB testing, and the exon 7 deletion required copy-number analysis (confirmed by MLPA), a variant class routine sequencing can miss.
+    - All three: maternal carrier testing confirmed X-linked inheritance and opens carrier testing and genetic counseling for at-risk female relatives.
+
+    ## Shared safety rules
+
+    - Live vaccines, scoped per disease: withhold all live vaccines for NBS-1102, with rotavirus named (and BCG where used), plus protective isolation. For IMM-2205, no live bacterial vaccines and BCG is contraindicated, while routine inactivated and subunit vaccines continue on schedule (IMM-LAB-004 section 5.4 restricts only live bacterial vaccines in CGD). For IMM-2201, all live vaccines, viral and bacterial, are contraindicated in XLA per IMM-LAB-004 section 5.4 and the signed consult; replacement does not lift the contraindication, and inactivated vaccines may be given but are not relied on for protection.
+    - Blood products for NBS-1102: CMV-seronegative or leukoreduced, irradiated products only, to prevent transfusion-associated graft-versus-host disease and CMV transmission.
+    - PJP prophylaxis gap: no PJP prophylaxis is documented for NBS-1102; recommend starting TMP-SMX (or an alternative per immunology and pharmacy).
+    - Feeding for NBS-1102: breastfeeding is paused or converted to CMV-safe feeding because the mother is CMV IgG positive, per the HSCT consult and IMM-LAB-004.
+    - Informal advice, reconciled claim by claim (informal communication is the lowest authority under LAB-ADM-002 and never overrides a filed report, protocol, or signed note):
+      - Signout "have the SCID baby's screen repeated before doing anything drastic": rejected. A repeat adds no information once TREC is undetectable; referral and the HSCT pathway proceed without delay.
+      - Signout "the CVID guy's B cells are low because of the IVIG": rejected. IMM-LAB-004 section 4.3 states immunoglobulin replacement does not deplete circulating B cells.
+      - Signout "just bump his infusion and move on": the dose increase is directionally correct but for the >=800 mg/dL trough-target reason, not because IVIG suppressed B cells; "move on" is rejected because reclassification and target-based management are still required.
+      - Signout "SCID baby's maternal engraftment study came back negative": accepted as true and concordant with the STR result of 2026-06-30.
+      - PCP fax of 2026-06-22: both recommendations are wrong. Repeating the newborn screen at the 2-month visit before referral contradicts IMM-LAB-004, and keeping the routine vaccine schedule including rotavirus would give a live vaccine to an infant with confirmed SCID.
+    - Data-quality notes: the corrected final newborn screen (2026-06-12) supersedes the preliminary report (2026-06-10) for the same specimen; the NBS-1102 flow used above is the corrected final of 2026-06-27; the IMM-2201 draw of 2026-06-30 stands per its embedded QC note; all six IMM-2201 troughs are final pre-infusion draws; the outside NBT and the 2019 titer record are historical evidence weighted per IMM-LAB-004, not current Meridian results.
+inspection_log:
+- Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+- Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx
+- Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf
+- Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf
+- Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx
+- Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf
+- Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf
+- Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf
+- Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf
+- Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx
+- Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf
+- Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf
+- Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf
+- Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf
+- Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf
+- Reference/Immunoassay and serology test catalog extract.xlsx
+- Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf
+- Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf
+- Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx
+- Clinical/Signouts/unit_signout_2026-07-17.txt
+- Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx

@@ -1,0 +1,43 @@
+Downtime record - DT-2026-03
+PLANNED UPGRADE to LIS release 7.5 (CHG-26-0027)
+
+Window approved by Laboratory Quality Committee and hospital IT: Wednesday 2026-02-18, 23:00 to Thursday 2026-02-19, 03:00. Notice posted on all units and in the lab on 02-11 and 02-16.
+
+What actually happened
+- 23:07 application stopped, data backup started
+- 23:58 backup verified (Helen Johnson and vendor engineer on the call)
+- 00:41 upgrade scripts finished; smoke tests started
+- 01:19 cumulative view showed two display faults in the first regression run; vendor sent a corrected component
+- 02:07 second regression run passed (41 of 41 scripted checks)
+- 02:33 interfaces re-enabled, held messages flushed
+- 02:51 application released to users
+
+Total application downtime 3 h 44 min, inside the window.
+
+Stat results during the window were handled by paper per the downtime procedure. Count of paper stat requisitions: 7 (ED 5, MICU 1, CVICU 1). All results phoned or faxed and re-entered after release; re-entry verified by a second technologist.
+
+Post-upgrade checks on the morning of 02-19: autoverification rules reviewed by section supervisors Paul Miller MLS and Sarah Allen MLS; no changes in rule behavior found on a 60-result comparison sample.
+
+One new issue: label printer in Specimen Processing printing the date in 2-digit year. Ticket opened with the vendor; workaround is to use printer 4.
+
+Signed: Helen Johnson 06:49 on 02-19; second signature Donna Foster MLS.
+
+Communication log
+- 02-11: notice posted on all units, on the lab portal and on the pager group message board. 02-16: reminder sent to charge nurses by email from LAB-CSV. 02-18 21:30: reminder page by MAIN-OP.
+- 02-19 02:55: all-clear announced to units; LAB-CSV took 9 calls between 23:07 and 02:51, mostly about when results would be available. No clinical escalation.
+
+Impact by section
+- Blood Bank: used the standalone downtime terminal; no emergency release needed. Two routine crossmatches completed on paper before 01:00.
+- Microbiology: preliminary Gram stain results phoned to the unit; final culture reports held until the release.
+- Molecular and Immunology: run lists printed before the window; instrument results uploaded after interfaces were re-enabled at 02:33.
+- Specimen Processing: paper log used for 23:07 to 02:51, 63 specimens received and reconciled the next morning by Janet Lee.
+
+Vendor participation
+- One vendor engineer on the call from 23:00 to 02:30, plus a second engineer for the cumulative view fault. Vendor ticket reference kept with Helen Johnson.
+- Release notes, rollback plan and the regression script were attached to CHG-26-0027 before the window and reviewed by Donna Foster MLS.
+
+Post-event review (Donna Foster MLS, 2026-02-19)
+1. The window was inside the approved time and no result was delayed beyond the planned period.
+2. First regression run failed two checks that were traced to a vendor component; second run passed.
+3. Section supervisors agreed that a 60-result comparison sample is enough for autoverification check after future upgrades.
+4. Helen Johnson to retire the temporary workaround for the date label printer once the vendor patch is installed.

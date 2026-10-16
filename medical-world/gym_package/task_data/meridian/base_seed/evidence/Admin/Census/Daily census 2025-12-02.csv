@@ -1,0 +1,17 @@
+Census date,Unit,Licensed beds,Staffed beds,Midnight census,Admits 24h,Discharges 24h,Transfers in,Transfers out,Expected d/c today,Occupancy % (of staffed),Staffing note,Bed status note,Discharge barrier note,Flow plan,Reported by
+2025-12-02,2 North Med-Surg,48,48,44,7,7,3,0,2,91.7,fully staffed,"one bed out of service, maintenance ticket open",no barriers reported,admission from the ED expected by evening,Patrick Sanchez
+2025-12-02,2 South Med-Surg,48,48,44,6,6,4,4,7,91.7,charge RN covering a patient assignment,two beds awaiting terminal clean,pending final physician note,two discharges planned before 1100,Patrick Sanchez
+2025-12-02,3 East Oncology,40,40,36,5,5,3,4,3,90.0,"one RN call-out, float covered",bed held for ED admission,waiting on durable equipment delivery,one transfer in expected from the ICU,Patrick Sanchez
+2025-12-02,3 West ICU,20,20,16,3,2,1,4,1,80.0,sitter requested for one patient,one bed held for scheduled admission,no barriers reported,transfer to step-down expected after noon rounds,Patrick Sanchez
+2025-12-02,4 East Transplant,32,30,25,5,4,1,0,2,83.3,"full complement, orientee on days",two beds awaiting terminal clean,no barriers reported,weekend staffing limits late discharges,Patrick Sanchez
+2025-12-02,4 West Cardiac Stepdown,36,36,33,7,7,4,3,5,91.7,"full complement, orientee on days",no bed holds,pending final physician note,bed request pending from the procedure area,Patrick Sanchez
+2025-12-02,5 North Pediatrics,36,36,26,4,4,1,0,1,72.2,two beds closed for staffing,no bed holds,no barriers reported,admission from the ED expected by evening,Patrick Sanchez
+2025-12-02,5 South Women's Health,44,44,33,5,5,2,2,5,75.0,sitter requested for one patient,discharge lounge in use,awaiting dialysis chair placement,weekend staffing limits late discharges,Patrick Sanchez
+2025-12-02,NICU,36,36,28,6,5,1,4,2,77.8,charge RN covering a patient assignment,all open beds clean and ready,no barriers reported,transfer to step-down expected after noon rounds,Patrick Sanchez
+2025-12-02,PICU,16,14,10,2,2,2,0,1,71.4,charge RN covering a patient assignment,two beds awaiting terminal clean,no barriers reported,bed request pending from the procedure area,Patrick Sanchez
+2025-12-02,MICU,24,24,20,4,4,3,0,2,83.3,"one open RN position, overtime offered",no bed holds,no barriers reported,no flow concerns reported,Patrick Sanchez
+2025-12-02,CVICU,20,20,17,3,3,2,2,1,85.0,fully staffed,no bed holds,no barriers reported,discharge huddle at 0930 to confirm list,Patrick Sanchez
+2025-12-02,Behavioral Health 6 West,40,36,36,8,8,1,0,4,100.0,float pool RN from 2 South,two beds awaiting terminal clean,awaiting home health start of care,two discharges planned before 1100,Patrick Sanchez
+2025-12-02,Labor and Delivery,24,20,13,2,2,3,1,1,65.0,"one RN call-out, float covered",one bed held for scheduled admission,no barriers reported,discharge huddle at 0930 to confirm list,Patrick Sanchez
+2025-12-02,Clinical Decision Unit,16,16,12,13,12,4,2,1,75.0,two beds closed for staffing,one bed awaiting equipment replacement,no barriers reported,discharge huddle at 0930 to confirm list,Patrick Sanchez
+2025-12-02,HOSPITAL TOTAL,480,468,393,80,76,35,26,38,84.0,8 open nursing shifts house-wide for the next 24 hours,3 staffed beds open and clean at 0600,see unit notes above,admission from the ED expected by evening,Patrick Sanchez

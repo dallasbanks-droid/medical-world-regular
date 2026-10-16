@@ -1,0 +1,67 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+Electronic Consultation (E-Consult) Message Thread
+Service: Nephrology e-consults (NEPH-CON; e-consults reviewed Mon-Fri)
+Print of in-basket thread for the record, printed 2026-07-14 10:15
+
+E-consult number: EC-NEP-2026-0192
+Patient: MRN 1139039 | 63M
+Requesting service: Pulmonary Clinic
+Specialty requested: Nephrology
+Request type: Question for specialist review (no visit requested)
+Request submitted: 2026-07-13 16:22
+Reply sent: 2026-07-14 09:58
+Thread status: Reply sent; e-consult closed by reviewer 2026-07-14 09:58
+
+------------------------------------------------------------
+MESSAGE 1  |  2026-07-13 16:22  |  From: Pulmonary Clinic  |  To: Nephrology e-consult pool
+------------------------------------------------------------
+Clinical question:
+Creatinine has risen from 1.0 to 1.5 mg/dL over five weeks after an exacerbation admission that included a contrast CT. He now needs a PET-CT and possibly a contrast-enhanced chest CT for staging. Is it safe to proceed, and what precautions should we take? Should we hold any of his medications?
+
+Pertinent history entered by requester:
+63M with COPD and a recently identified right upper lobe lung mass, type 2 diabetes on metformin, hypertension on amlodipine, former pipefitter. Admitted in early June for a COPD exacerbation; received iodinated contrast on 2026-06-09 (80 mL). Discharged on a systemic steroid burst that is completed. Currently feels well; no urinary symptoms, no edema, no new medications other than a triple inhaler and a nicotine patch. Takes ibuprofen occasionally for knee pain (about twice a week, and counseled to stop).
+
+Results entered by requester:
+Creatinine 1.0 (2026-06-09), 1.2 (2026-06-22), 1.4 (2026-07-02), 1.5 (2026-07-13); eGFR now about 49 mL/min/1.73 m2.
+Urinalysis 2026-07-13: specific gravity 1.014, protein trace, glucose negative, no blood, no casts.
+Potassium 4.4, bicarbonate 25, hemoglobin A1c 7.1 percent (2026-06).
+Blood pressure at home 128 to 138 over 76 to 82.
+
+Data packet auto-attached by the e-consult template:
+- Problem list: COPD; lung mass, under evaluation; type 2 diabetes; hypertension; tobacco use disorder
+- Active prescription medications: amlodipine 5 mg daily; metformin 1000 mg twice daily; omeprazole 20 mg daily; budesonide-glycopyrrolate-formoterol inhaler
+- Allergies: no known drug allergies
+- Most recent vitals: 2026-07-13 14:07, BP 134/80, HR 80, weight 78.9 kg
+- Template note: over-the-counter medicines are not included in the auto-attached data packet; requesters may type them into the question if relevant.
+
+Urgency selected: soon (reply within 1 business day, staging imaging pending)
+
+------------------------------------------------------------
+MESSAGE 2  |  2026-07-13 16:41  |  System
+------------------------------------------------------------
+E-consult EC-NEP-2026-0192 queued to the Nephrology e-consult pool. Next review session: 2026-07-14 morning.
+
+------------------------------------------------------------
+MESSAGE 3  |  2026-07-14 09:58  |  From: William Alvarez MD (Nephrology e-consult reviewer)  |  To: Pulmonary Clinic
+------------------------------------------------------------
+Reply:
+Short answer: you can proceed with the staging studies. Please do the following first, and send a new e-consult or request a visit if the creatinine continues to rise.
+
+What I think is going on. The slow, steady rise over five weeks, beginning after the contrast dose of 2026-06-09 and continuing after the expected recovery window of 3 to 5 days, is not the typical pattern of contrast-associated acute kidney injury, which peaks at 3 to 5 days and then recovers. The more likely contributors are the following, in order: (1) intermittent NSAID use, which can reduce glomerular perfusion in a diabetic with hypertension; (2) the recent high-dose corticosteroid burst with hyperglycemia and osmotic diuresis, plus reduced oral intake; (3) underlying diabetic and hypertensive kidney disease that had not been recognized because the baseline creatinine was normal at 1.0 (eGFR was likely already in the 70s and the albumin to creatinine ratio has not been measured); and (4) less likely a persisting tubular injury. The bland urine sediment argues against glomerulonephritis and acute interstitial nephritis, though I would like a quantitative urine albumin to creatinine ratio.
+
+Recommendations:
+1. Stop ibuprofen and all NSAIDs permanently; use acetaminophen or topical agents. Repeat the basic metabolic panel in 1 to 2 weeks.
+2. Imaging: a PET-CT is generally done with a low-dose, noncontrast CT for attenuation correction, so it does not carry contrast risk. If a diagnostic contrast-enhanced chest CT, or MRI of the brain with a gadolinium agent, is needed for staging, it is acceptable at eGFR 49: the risk of contrast-associated kidney injury is low when eGFR is above 45. Use the lowest effective dose of a low-osmolar contrast agent, avoid giving it on the same day as other nephrotoxins, and hydrate (oral fluids 1 to 1.5 liters in the preceding 12 hours; intravenous isotonic saline is not required at this level unless he is volume depleted). Macrocyclic gadolinium agents are safe at this eGFR.
+3. Metformin: eGFR above 45, so no need to hold it for PET-CT. If a contrast-enhanced CT is done, it is not necessary to hold metformin at eGFR 45 or above, unless there is an acute kidney injury; if the eGFR falls under 45 and he is to receive intravenous contrast, hold the metformin on the day and for 48 hours afterward and check creatinine before restarting. Reduce the dose to 500 mg twice daily if eGFR is persistently between 30 and 45.
+4. Add a urine albumin to creatinine ratio, a lipid panel, and a repeat hemoglobin A1c. If albuminuria is present above 30 mg/g, starting an ACE inhibitor or ARB in place of amlodipine would offer renal protection; consider an SGLT2 inhibitor (it also helps with COPD-related cardiovascular risk), but not until the staging work-up and surgery decisions are made, because these drugs should be held before major surgery.
+5. Pending surgery or chemotherapy: if a platinum-based regimen or a lobectomy is planned, we should be told. Cisplatin would require special consideration and carboplatin dosing will need an accurate eGFR; consider measuring cystatin C for a better estimate in a man with low muscle mass.
+6. Blood pressure target below 130/80. Home readings are close; no change today.
+
+No visit is needed at present. This advice was prepared without contact with the patient. If the creatinine reaches 1.8 or the urine protein rises, please refer to the nephrology clinic.
+
+William Alvarez MD, Nephrology e-consult reviewer. Time spent on review: 24 minutes.
+
+------------------------------------------------------------
+MESSAGE 4  |  2026-07-14 09:58  |  System
+------------------------------------------------------------
+Reply sent to requester. E-consult closed by reviewer. Requesting clinician notified in the in-basket at 10:03.

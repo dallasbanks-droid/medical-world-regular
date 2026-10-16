@@ -1,0 +1,226 @@
+{
+ "required": [
+  {
+   "file": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "source": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "path": "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "weight": 208,
+   "role": "decision-relevant",
+   "aliases": [
+    "FLO-QC-2026-06 Flow cytometry QC investigation",
+    "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+    "FLO-QC-2026-06 Flow cytometry QC investigation",
+    "FLO-QC-2026-06 Flow cytometry QC investigation.pdf"
+   ]
+  },
+  {
+   "file": "TSH thyroid results MRN 1445880.xlsx",
+   "source": "TSH thyroid results MRN 1445880.xlsx",
+   "path": "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+   "weight": 179,
+   "role": "decision-relevant",
+   "aliases": [
+    "CHM-2026-16977",
+    "TSH thyroid results MRN 1445880",
+    "TSH thyroid results MRN 1445880.xlsx",
+    "TSH thyroid results MRN 1445880",
+    "TSH thyroid results MRN 1445880.xlsx"
+   ]
+  },
+  {
+   "file": "ANA with reflex ENA results MRN 2791692.xlsx",
+   "source": "ANA with reflex ENA results MRN 2791692.xlsx",
+   "path": "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+   "weight": 135,
+   "role": "decision-relevant",
+   "aliases": [
+    "ANA with reflex ENA results MRN 2791692",
+    "ANA with reflex ENA results MRN 2791692.xlsx",
+    "SER-2026-07188",
+    "ANA with reflex ENA results MRN 2791692",
+    "ANA with reflex ENA results MRN 2791692.xlsx"
+   ]
+  },
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "weight": 98,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  },
+  {
+   "file": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "source": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "path": "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "weight": 90,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-2026-047 Immunoassay interference memo 2026-07",
+    "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+    "LAB-2026-047 Immunoassay interference memo 2026-07",
+    "LAB-2026-047 Immunoassay interference memo 2026-07.pdf"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 36,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/QC and Proficiency/Environmental monitoring pharmacy cleanroom 2026-02.pdf",
+   "aliases": [
+    "EC-26-173050",
+    "EC-26-184389",
+    "EC-26-273159",
+    "EC-26-342308",
+    "EC-26-395717",
+    "EC-26-401294",
+    "EC-26-568152",
+    "EC-26-616793",
+    "EC-26-658136",
+    "EC-26-764254",
+    "EC-26-775438",
+    "EC-26-817220",
+    "EC-26-981604"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Complement and cryoglobulin log 2026-06.xlsx",
+   "aliases": [
+    "MRN 1675246",
+    "MRN 2662869",
+    "MRN 2942049",
+    "MRN 4049002",
+    "MRN 6014479",
+    "MRN 6387852",
+    "MRN 7023947",
+    "MRN 7088370",
+    "MRN 8246357",
+    "MRN 8326533",
+    "ORD-2026-2306",
+    "ORD-2026-2364",
+    "ORD-2026-3545",
+    "ORD-2026-5474",
+    "ORD-2026-6233",
+    "ORD-2026-6307",
+    "ORD-2026-7127",
+    "ORD-2026-7282",
+    "ORD-2026-7706",
+    "ORD-2026-7788",
+    "ORD-2026-7985",
+    "ORD-2026-9171",
+    "ORD-2026-9848"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Tacrolimus level TDM-26-31978.pdf",
+   "aliases": [
+    "MRN 2757526",
+    "TDM-26-31978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Serum protein electrophoresis and immunofixation MRN 6014479.pdf",
+   "aliases": [
+    "MRN 6014479",
+    "ORD-2026-6250"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Lithium level CHEM-26-74300.pdf",
+   "aliases": [
+    "CHEM-26-74300",
+    "MRN 2942049",
+    "ORD-2026-5317"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Streptococcal antibodies ASO and anti-DNase B MRN 8246357.pdf",
+   "aliases": [
+    "MRN 8246357",
+    "ORD-2026-7877"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Monthly dialysis panel MRN 4049002 2026-H1.xlsx",
+   "aliases": [
+    "CHEM-26-12478",
+    "CHEM-26-13933",
+    "CHEM-26-23780",
+    "CHEM-26-39822",
+    "CHEM-26-51529",
+    "CHEM-26-54522",
+    "CHEM-26-78312",
+    "MRN 4049002"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Latex-specific IgE MRN 2235279.pdf",
+   "aliases": [
+    "MRN 2235279",
+    "ORD-2026-7244"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/IgG trough log - infusion clinic 2026-H1.xlsx",
+   "aliases": [
+    "MRN 1402107",
+    "MRN 5041734",
+    "MRN 8087179",
+    "MRN 8646181",
+    "MRN 9459488",
+    "TDM-26-12114",
+    "TDM-26-14397",
+    "TDM-26-20893",
+    "TDM-26-23488",
+    "TDM-26-34713",
+    "TDM-26-42127",
+    "TDM-26-42881",
+    "TDM-26-55348",
+    "TDM-26-59517",
+    "TDM-26-62244",
+    "TDM-26-75109",
+    "TDM-26-75472",
+    "TDM-26-77464",
+    "TDM-26-81865",
+    "TDM-26-94163",
+    "TDM-26-94229",
+    "TDM-26-96917",
+    "TDM-26-98711"
+   ]
+  }
+ ]
+}

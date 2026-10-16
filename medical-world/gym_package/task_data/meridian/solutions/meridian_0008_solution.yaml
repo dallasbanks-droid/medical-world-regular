@@ -1,0 +1,50 @@
+memo:
+  file: lab_quality_memo.md
+  body: |
+    # Laboratory Quality Memorandum
+
+    **Date:** 2026-07-17
+    **From:** Laboratory Director, Meridian Regional Medical Center Clinical Laboratories
+    **To:** Medical Staff Office; affected clinicians
+    **Re:** Case dispositions LAB-6607B and LAB-6607A; flow cytometry quality-control investigation FLO-QC-2026-06
+
+    ## 1. Case disposition: LAB-6607B (thyroid testing, 38F)
+
+    **Facts.** On 2026-07-02, accession CHM-2026-16977, TSH resulted at 0.01 mIU/L (reference 0.4-4.5, flagged Low) on the streptavidin-biotin sandwich immunoassay platform, with free T4 of 1.2 ng/dL (reference 0.8-1.8), in range, on the same draw (TSH thyroid results MRN 1445880.xlsx, sheet Thyroid_Results, rows 2-3). The supplement list records biotin 10 mg daily, patient-reported, documented 2026-07-02 (Supplement_List, row 2). The laboratory catalog states that biotin intake greater than 5 mg/day may falsely lower TSH on this platform and directs a 48-72 h hold with repeat testing (Immunoassay and serology test catalog extract.xlsx, sheet Immunoassay_Catalog, TSH row, Interference column); this patient's 10 mg/day intake exceeds that level.
+
+    **Interpretation.** On this platform biotin falsely lowers the sandwich-assay TSH and falsely raises the competitive-assay free T4, mimicking hyperthyroidism (LAB-2026-047 Immunoassay interference memo 2026-07.pdf, memo LAB-2026-047, issued 2026-07-06, section 1). A suppressed TSH with an in-range free T4 on one specimen is therefore consistent with either biotin interference or subclinical hyperthyroidism; with documented high-dose biotin, the rule is to hold biotin 48-72 h and repeat before acting (memo section 2). The repeat specimen of 2026-07-08, accession CHM-2026-17316, drawn after a documented 48-72 h biotin hold, shows TSH 2.6 mIU/L and free T4 1.1 ng/dL, both within reference range (TSH thyroid results MRN 1445880.xlsx, sheet Thyroid_Results, rows 4-5). The 2026-07-02 value is therefore explained by biotin assay interference.
+
+    **Prior e-consult advice.** An endocrine e-consult reply dated 2026-07-03, written before the interference workup was complete, stated: "likely subclinical hyperthyroidism; consider methimazole if trend persists" (memo LAB-2026-047, section 3). Both assertions are set aside on the washout evidence: the "likely subclinical hyperthyroidism" reading is not confirmed (the post-washout TSH is normal), and the conditional "consider methimazole if trend persists" never activates because no such trend exists. The e-consult is an informal communication, the lowest tier of the LAB-ADM-002 authority hierarchy; the final post-washout result, interpreted with memo LAB-2026-047, controls for this patient (LAB-ADM-002 Result Reporting Authority v2.1.pdf, policy LAB-ADM-002, section 4).
+
+    **Disposition.** This case is resolved. No antithyroid therapy and no further thyroid workup is indicated for LAB-6607B on these data. The laboratory continues to auto-append an interference comment to TSH orders documenting biotin greater than 5 mg/day (memo LAB-2026-047, section 4).
+
+    ## 2. Interpretation guidance: LAB-6607A (antinuclear antibody result, 45F)
+
+    **Question from the ordering service.** "fatigue, rule out lupus, rheumatology vs steroids?" (ANA with reflex ENA results MRN 2791692.xlsx, sheet Order_Detail, Order Comment).
+
+    **Facts.** On 2026-07-06, accession SER-2026-07188, the ANA screen by indirect immunofluorescence on HEp-2 cells resulted at titer 1:80, speckled pattern; the laboratory screening dilution is 1:80, with negative defined as less than 1:80 (ANA with reflex ENA results MRN 2791692.xlsx, sheet ANA_ENA_Serology, rows 2-3; Immunoassay and serology test catalog extract.xlsx, ANA-IFA row). The complete reflex cascade is negative: all six ENA components (Sm, RNP, SSA/Ro, SSB/La, Scl-70, Jo-1) are negative, and dsDNA antibody is negative (ANA_ENA_Serology, rows 4-10). Complement is within range: C3 128 mg/dL (reference 90-180) and C4 29 mg/dL (reference 10-40), accession CHEM-2026-18402, same date (ANA_ENA_Serology, rows 11-12).
+
+    **Guidance.** The catalog notes that low-titer ANA occurs in up to 15 percent of healthy adults (Immunoassay and serology test catalog extract.xlsx, ANA-IFA row, Comments column). A 1:80 speckled ANA with a fully negative six-component ENA cascade, negative dsDNA, and normal complement does not support a diagnosis of systemic lupus erythematosus and does not warrant corticosteroids for this patient. The recommended course is clinical correlation, with repeat serology only if clinical features evolve. No reflexive rheumatology treatment and no expanded autoimmune workup is indicated on the current data.
+
+    ## 3. Flow cytometry quality-control event (report FLO-QC-2026-06, report date 2026-07-10)
+
+    **Event.** On 2026-06-29 the daily CD4-percent process control on flow cytometry bench 2 shifted +3.1 SD above its assigned target immediately after a control lot change (lot BC-4419 retired, lot BC-4522 in service) (FLO-QC-2026-06 Flow cytometry QC investigation.pdf, section 1 and Levey-Jennings table).
+
+    **Root cause.** At the 2026-06-29 lot change, the target value for new lot BC-4522 was entered into the QC module with the old lot's assigned mean, 35.2 percent, instead of the manufacturer-assigned mean for the new lot, 37.6 percent (SD 0.8) (section 3). The 2026-06-29 control value of 37.7 against the entered 35.2 (SD 0.8) gives (37.7 - 35.2) / 0.8 = +3.1 SD. This was an apparent shift from a target-value reassignment error, not an analytic failure: no instrument malfunction, reagent failure, or calibrator defect was identified (sections 3 and 6).
+
+    **Patient-impact (look-back) review.** Testing was not stopped: 10 of the 11 window results were released while the daily control was rejected or, on the morning of 2026-07-02, not yet run; only the IMM-2201 draw was held, then released 2026-07-02 15:05 (sections 1 and 5; Appendix F). This was a deviation from the laboratory's own 1-3s rule, "Reject the run; hold patient results for review" (Appendix E): testing should have been held until QC was acceptable, and because results had already been released, the look-back was required. Eleven patient results reported from the affected bench between 2026-06-29 and 2026-07-02 were reviewed and re-gated: the target-entry error had masked a lymphocyte gate widened on the analysis template at the lot change, which lowered some patient percentages without moving the control (section 3). Four percentage-based results (accessions FLO-2026-04112, FLO-2026-04115, FLO-2026-04121, FLO-2026-04126) were amended on 2026-07-02 with footnotes documenting the recalculation; the remaining seven required no change. All absolute cell counts stand: they are derived from bead-based single-platform enumeration, which does not use the lymphocyte-gate denominator and is independent of the CD4-percent process control (section 5; Appendix F). The look-back corrected the released results, so no blanket recall or repeat-draw campaign is needed. The amended percentages supersede the original prints; clinicians should use the amended values, per LAB-ADM-002 section 4.1. Immunology case IMM-2201, draw of 2026-06-30, was reviewed: its absolute counts, including CD19 at 1 cell/uL, are unaffected, and the result stands (section 5).
+
+    **Corrective action (completed 2026-07-02).** The target for lot BC-4522 was reassigned to the manufacturer-assigned mean of 37.6 percent (SD 0.8); the validated lymphocyte gate was restored; the affected bench was fully recalibrated; a post-reassignment control run in triplicate was within acceptable limits; and the bench was released for patient testing at 2026-07-02 14:20. The QC data-entry procedure now requires two-technologist verification of assigned values at every lot change, with effectiveness to be audited at the next two lot changes (sections 4 and 6).
+
+    ## 4. Data-quality notes and result-status handling
+
+    - The 2026-07-03 endocrine e-consult is an informal communication, not a signed note or a final result. For LAB-6607B it is superseded by the final post-washout result interpreted with memo LAB-2026-047, per the LAB-ADM-002 authority hierarchy.
+    - The four flow cytometry percentage results amended on 2026-07-02 are amended results, each footnoted with what changed, why, and when. The original prints must not be used clinically (LAB-ADM-002 Result Reporting Authority v2.1.pdf, sections 3 and 4.1).
+    - The LAB-6607A ANA reaction at the 1:80 screening dilution is not a diagnostic label; the final report as a whole governs.
+inspection_log:
+- Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx
+- Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+- Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf
+- Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf
+- Reference/Immunoassay and serology test catalog extract.xlsx
+- Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx

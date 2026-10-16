@@ -1,0 +1,49 @@
+CARDIMARK REGIONAL BLOOD CENTER - SHIPMENT MANIFEST / RECEIPT CHECK
+consignee: Meridian Regional Medical Center, Blood Bank and Transfusion Service
+shipment no. NS-260122-0419        route: standing order, Thursday AM
+packed 2026-01-22 07:12    received 2026-01-22 10:37    courier: supplier van
+cooler temps on receipt: RBC cooler 4.6 C (ok)   platelet box 21.8 C (ok)   frozen shipper
+  -29 C, dry ice present (ok)
+
+line  product                              ABO/Rh   qty   attributes                  check
+1     RBC, leukoreduced, AS-3              O POS    12    -                           ok
+2     RBC, leukoreduced, AS-3              O NEG     6    -                           ok
+3     RBC, leukoreduced, AS-3              A POS    10    -                           ok
+4     RBC, leukoreduced, AS-3              B POS     3    -                           ok
+5     RBC, leukoreduced, AS-3              O NEG     2    CMV seronegative            ok
+6     RBC, leukoreduced, AS-3              O POS     2    Hgb S negative              ok
+7     Apheresis platelets, PAS             A POS     2    pathogen reduced            ok
+8     Apheresis platelets, PAS             O POS     1    pathogen reduced            ok
+9     Plasma, frozen within 24 h           AB        4    -                           ok
+10    Plasma, frozen within 24 h           A         6    -                           ok
+11    Cryoprecipitate, pooled (5)          A         2    -                           SHORT 1 (backordered)
+
+totals ordered 51   received 50   discrepancies 1
+visual inspection: no hemolysis, no clots, no leaks; one RBC unit (line 3) label slightly creased, readable
+discrepancy note: line 11 short one pool; supplier confirmed backorder by phone 10:52, ETA next scheduled run
+received and checked by Joseph Green MLS 2026-01-22 10:58; entered in blood bank system 11:02
+
+UNIT-LEVEL INSPECTION (sample of units, label vs manifest)
+  line  unit number          group   expiry       label vs manifest   segment/seal   comment
+  1     NR42 26 304112       O POS   expires 2026-02-26   match               intact
+  1     NR42 26 304119       O POS   expires 2026-02-26   match               intact
+  3     NR42 26 304287       A POS   expires 2026-02-23   match               intact        label crease, readable
+  5     NR42 26 304391       O NEG   expires 2026-02-27   match               intact        CMV seronegative tag present
+  6     NR42 26 304418       O POS   expires 2026-02-25   match               intact        Hgb S negative tag present
+  7     NR42 26 304522       A POS   expires 2026-01-27   match               intact        platelet unit, pathogen reduced
+  9     NR42 26 304601       AB      expires 2026-12-31   match               frozen        plasma, thaw label present
+
+TEMPERATURE RECORDS
+  RBC cooler data logger        min 3.8 C   max 5.2 C   time out of range 0 min
+  platelet box                  min 20.9 C  max 22.7 C  agitation not required in transit, resumed on agitator 10:49
+  frozen shipper                -31 C at packing, -29 C on receipt; dry ice remaining about 2 kg
+
+STORAGE AFTER RECEIPT
+  RBC placed in blood bank refrigerator BBR-2 by 10:54; platelets to agitator PA-1 at 10:49;
+  frozen plasma to freezer BBF-1 at 10:56; inventory counts updated in the blood bank system 11:02.
+  RBC on hand after receipt: O POS 31   O NEG 14   A POS 22   A NEG 6   B POS 9   AB POS 5
+
+FOLLOW-UP
+  shortage of 1 cryoprecipitate pool reported to supplier customer service; on-hand cryoprecipitate
+  covers the current weekend; order for next scheduled delivery increased by 1 pool.
+  copy of manifest scanned to the blood bank shipment folder 11:07

@@ -1,0 +1,32 @@
+Nights to days signout, 2026-04-30, 07:55, from night float (medicine)
+
+CVICU
+- MRN 4936795, 24F, readmitted after discharge with fever 38.6 and wound erythema at the sternal incision, blood cultures x2 sent at 02:50, wound swab sent. Started vancomycin and cefepime, pharmacy dosing. CT surgery (CTS-URG) aware. If purulent drainage or instability, call them again.
+- Informal idea from the PA: skip imaging and just open the wound at bedside. Not my call; surgery to decide.
+
+MICU
+- MRN 4353540, 32F, anticoagulated, INR/anti-Xa within range this morning. Plan for discharge teaching today.
+
+ED
+- MRN 9291931, 70M, third visit this quarter for CHF, social work consulted for medication access. Home health referral drafted.
+
+LAB / PHARMACY
+- Vancomycin level for the CVICU patient due at 14:00 before the 4th dose.
+- Reminder: the antibiotic time-out prompt now appears on day 3 orders.
+
+
+OVERNIGHT EVENTS:
+- CVICU: the patient above was admitted from the ED at 02:30, rapid response was not needed. Wound looks red over 6 cm with mild induration, no drainage. Sternum feels stable on exam. Heart rate 104, BP 118/72, temp now 37.9 after acetaminophen.
+- MICU: quiet night, one patient transferred to the floor at 04:50.
+- ED: 38 arrivals overnight, 3 boarders at 07:20, medicine bed requests pending for two.
+
+PENDING AT SIGNOUT:
+- Blood cultures x2 on the CVICU patient, drawn 02:50 before the first antibiotic dose, no growth yet. Wound swab Gram stain pending.
+- Lactate 1.4 at 03:10, repeat at 08:30.
+- CT chest not ordered yet; surgery wants to examine first.
+- INR on the MICU patient this morning pending from the 05:30 draw.
+- Home health nurse for the ED patient confirmed for Friday.
+
+STAFFING: CVICU has a float RN until noon. Day team please check that the PICC for the MICU patient has a dressing change scheduled today.
+
+Signout complete 07:55.

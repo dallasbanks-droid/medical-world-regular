@@ -1,0 +1,32 @@
+{
+  "command": "python3 -B medical-world/release/startup.py",
+  "python_version": "3.9.6",
+  "started_at_utc": "2026-10-16T00:35:46.592487+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "check_scope": "Package startup only: manifest checksums, configuration references, task discovery and evidence count. No model run or full suite.",
+  "source_commit": "96cbbbacc4c8cb2227dc544f12a06106c5974d94",
+  "package_files_after_startup": 1451,
+  "exact_source_matches_after_startup": 1451,
+  "source_mismatches_after_startup": [],
+  "extra_core_files_after_startup": 0,
+  "missing_core_files_after_startup": 0,
+  "bytecode_cache_directories": 0,
+  "task_count": 11,
+  "task_ids": [
+    "meridian_0002",
+    "meridian_0003",
+    "meridian_0004",
+    "meridian_0005",
+    "meridian_0006",
+    "meridian_0007",
+    "meridian_0008",
+    "meridian_0009",
+    "meridian_0010",
+    "meridian_0011",
+    "meridian_0013"
+  ],
+  "evidence_file_count": 1247,
+  "stdout_file": "startup-output.txt",
+  "git_repository_created": false
+}

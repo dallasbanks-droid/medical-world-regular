@@ -1,0 +1,28 @@
+SIGNOUT TO DAY SERVICES   2026-02-24 07:36   (night float resident)
+
+AMBULATORY SURGERY / PACU HOLDS
+- MRN 3914402, 18F, laparoscopic appendectomy, held overnight for pain and nausea. Ondansetron effective. Tolerating clears at 05:30. Discharge when she has eaten and pain is oral-controlled. No fever.
+- MRN 8045785, 36F, laparoscopic cholecystectomy, urine retention after surgery, straight cath x1 at 04:20 for 600 mL. If she can't void by 10:00 call surgery for a Foley.
+
+BEHAVIORAL HEALTH 6 WEST
+- MRN 5232985, 36F, QTc 478 on admission ECG, now on a new antipsychotic. Repeat ECG today at 09:15. If QTc > 500 hold the next dose and call pharmacy.
+- MRN 3618642, 95M, delirium improved after the daughter visited. Pharmacy removed two sedating drugs from the list. No antibiotics for the earlier urine sample; culture was mixed flora.
+
+5 SOUTH WOMEN'S HEALTH
+- MRN 4959011, 94F, back with a urinary tract infection, urine culture pending, afebrile. Empiric ceftriaxone started at 02:30. Penicillin reaction listed as rash in childhood, nurse already asked.
+
+
+OVERNIGHT EVENTS:
+- PACU hold: 4 patients overnight in total, 2 listed. A third was a knee arthroscopy discharged at 05:15 with crutches. A fourth is a hysterectomy awaiting a bed.
+- 6 West: one patient had a panic episode at 02:10, resolved with PRN lorazepam and quiet room.
+- 5 South: the 94 year old recovered from the nausea after the first dose of ceftriaxone. No hives, no wheeze.
+
+PENDING AT SIGNOUT:
+- Urine culture on the 94 year old, sent 02:20, will be a 24 to 48 h wait.
+- ECG for 6 West patient at 09:15 as noted above. Pharmacy to review the QT list in parallel.
+- Postoperative day 1 labs on both surgical patients drawn at 05:50, results by 07:55.
+- Surgery rounds at 07:15 will decide the Foley question for the cholecystectomy patient.
+
+LAB NOTE: Quality control for the glucose meters ran at 03:20; one meter was pulled from service and sent to the point-of-care office.
+
+Signout complete 07:36. Page me before 08:30 if unclear.

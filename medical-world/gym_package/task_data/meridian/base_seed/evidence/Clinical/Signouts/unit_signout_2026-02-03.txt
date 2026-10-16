@@ -1,0 +1,33 @@
+UNIT SIGNOUT (NIGHTS TO DAYS)
+Date/time: 2026-02-03 07:49
+From: night float resident, medicine    To: day services, 4 East / MICU / ED
+
+4 EAST TRANSPLANT
+- MRN 8769612, 32M, on posttransplant day 41 per the surgical note, mild diarrhea x2 days, stool studies sent last night, C. difficile PCR negative. Likely medication related. If more than 6 stools per day, get a creatinine and call TX-NEPH.
+- MRN 1857804, 33M, clinic appointment moved to Thursday; no action.
+
+MICU
+- MRN 4353540, 32F, readmitted from floor with worsening dyspnea, CT chest ordered, results awaited at 06:00. PE protocol, not a contrast problem (creatinine 0.7).
+  - if CT positive, start heparin drip per protocol and call the MICU attending
+
+ED
+- MRN 9291931, 70M, the heart failure patient from the last time, back with weight gain and edema. Diuresis started. Cardiology aware. Just bump his home furosemide dose at discharge, no need for new studies; echo was within the last year.
+- MRN 5431017, 55F, headache 4 hours, afebrile, neck supple, CT head normal. LP not needed per ED attending. Discharge likely.
+
+Labs: troponin assay recalibration at 06:00 caused a 20-minute delay. Results are flowing again.
+
+
+OVERNIGHT EVENTS:
+- Rapid response at 01:35 on 4 West for chest tightness, ECG unchanged, troponin flat at 0 and 2 h, resolved after antacid and reassurance. Cardiology fellow reviewed.
+- MICU admitted the 32 year old at 22:30; she is stable on 3 L oxygen, awaiting CT as above.
+- One planned discharge from 2 North delayed because the transport service is short; attending informed.
+
+PENDING AT SIGNOUT:
+- Stool studies on the 4 East patient: C. difficile PCR negative, the rest of the GI panel due this afternoon.
+- CT chest for the MICU patient, radiology says read by 06:40 once images upload; I looked at 06:50 and it was still unread.
+- Creatinine this morning on the 4 East patient was 1.3, up from 1.1; repeat at 14:25.
+- Daily weight on the ED patient with edema 3.1 kg above last clinic weight.
+
+PHARMACY: the satellite has new labels for tacrolimus products; same product, new barcode. Check against the order, not the old label.
+
+Done 07:49.

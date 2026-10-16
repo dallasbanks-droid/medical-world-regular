@@ -1,0 +1,20 @@
+{"blind.md": {
+  "EX-04": "GENUINE: MIC-8806's echinocandin susceptibility and FKS1 status are never given, and the 0.12-0.5 micafungin range for the six susceptible isolates is absent (screening row says only 'echinocandin S').",
+  "EX-05": "GENUINE: fluconazole is never mentioned; the all-eight fluconazole resistance (32 to >64) is absent.",
+  "EX-06": "GENUINE: only 'Amphotericin B MICs were 1' for MIC-8801/8807; no 0.5-1 range across all eight and no epidemiologic-cutoff note.",
+  "EX-08": "GENUINE: MIC-8806 SNP distance, Danavance and prior colonization are present, but the 2026-05-04 admission date is absent.",
+  "EX-11": "GENUINE: genotype omits the c.1378A>G / p.Met460Val notation ('UL97 M460V detected').",
+  "EX-14": "GENUINE: IgG 1:4096 (2026-06-27) and tissue PCR (2026-07-06) are given, but the >1:800 diagnostic threshold is absent and the PCR is not tied to the 2026-07-02 surgical specimen.",
+  "EX-16": "GENUINE: the 48-hour allowance appears only as 'the single 48-hour allowance' for MIC-8808; its critically-ill condition is absent and it is not part of the stated Section 3.1 lock scope.",
+  "EX-17": "GENUINE: Section 3.3 FKS1 definition and MIC >=4 are stated, but the reflex FKS1 sequencing for persistent fungemia on an echinocandin is absent.",
+  "EX-18": "GENUINE: maribavir's Transplant ID approval with genotype review is stated; foscarnet is never stated to be restricted to Transplant ID approval ('Foscarnet is not indicated... reserved for UL54 mutations').",
+  "EX-19": "GENUINE: memo factor and dates present, but the rule that the 1.6 factor is specific to this analyte/platform pair and must not be applied elsewhere is absent.",
+  "RE-03": "GENUINE: the regimen is endorsed, but ceftriaxone (the empiric culture-negative regimen) is never mentioned, so its inappropriateness and discontinuation are not affirmed.",
+  "RE-06": "GENUINE: MIC-8806 is excluded from the cluster, but its FKS1 wild-type, echinocandin-susceptible phenotype is never stated.",
+  "RE-10": "GENUINE: serology, tissue PCR and pathology are cited, but the TEE (8 mm vegetation with paravalvular abscess, 2026-06-26) is absent.",
+  "RE-12": "GENUINE: gentamicin 14-day stop is stated, but pharmacy monitoring of gentamicin levels and renal function is absent (only a single creatinine of 0.9).",
+  "RE-16": "GENUINE: the 2026-04-25 micafungin read that triggered the Section 3.3 reflex and the closing of the loop to the S639F result are absent.",
+  "CA-02": "GENUINE: the two resistant isolates appear as separate table rows, but no explicit count (2 of 8) is given.",
+  "CA-03": "GENUINE: 'planned stop of 2026-07-21 (14 days)' restates the consult; no check that 14 days from 2026-07-07 ends on 2026-07-21.",
+  "CA-04": "GENUINE: the observation span is never quantified (no 27 days / four weeks); only 'no fall after at least 2 weeks'."
+}}

@@ -1,0 +1,28 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Daniel Rogers MD <daniel.rogers@meridianrmc.local>,
+ Kimberly Hall MD <kimberly.hall@meridianrmc.local>,
+ Lisa Brown MD <lisa.brown@meridianrmc.local>,
+ Frank Peterson MD <frank.peterson@meridianrmc.local>,
+ Joseph Green MLS <joseph.green@meridianrmc.local>,
+ Donna Foster MLS <donna.foster@meridianrmc.local>
+Subject: LIS cutover: Sunday summary
+Date: Sun, 21 Jun 2026 08:12:55 -0400
+Message-ID: <63f82a29bf80a05ffeb7@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Quick summary of the overnight window. The cutover started on time and the da=
+tabase migration finished about forty minutes ahead of plan. We went read-onl=
+y at 22:19 and the new version was available to the benches at 06:02. Interfa=
+ce testing showed three analyzers with delayed result transmission; two resol=
+ved with a port reset and one is still being watched.
+
+Re-entry of paper results is under way and Lumen is on site. Verification day=
+ proceeds as planned. I will send another note this evening.
+
+Thanks,
+Helen Johnson
+Laboratory Information Systems analyst, ext 7523
+Meridian Regional Medical Center

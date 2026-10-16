@@ -1,0 +1,24 @@
+# Agent/runtime configuration for the meridian gym (referenced by pgym.yaml.template). No credentials live here:
+# the provider key is read from the named environment variable at run time.
+# Keys follow gym_integration/inkling/meridian/config.gemini.yaml; the shared inkling/config.yaml of the full gym
+# checkout was not available when this package was built, so verify them against that checkout before a real run.
+docker:
+  image: wbtk-workspace-gyms:local
+  image_pull_policy: IfNotPresent
+  allow_network: false
+  output_dirs:
+    - /tmp/out
+
+agent:
+  kind: pyd
+  model: claude-opus-5-5
+  provider:
+    kind: anthropic
+    client:
+      api_key_env: ANTHROPIC_API_KEY
+  completion_params:
+    max_tokens: 16384
+
+max_turns: 150
+
+environment_config: {}

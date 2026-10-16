@@ -1,0 +1,66 @@
+From: Daniel Rogers MD <daniel.rogers@meridianrmc.local>
+To: Helen Johnson <helen.johnson@meridianrmc.local>,
+ Boeford Clinical Systems (Project manager)
+ <projects@boefordclinicalsystems.com>
+Cc: Donna Foster MLS <donna.foster@meridianrmc.local>
+Subject: RE: LIS upgrade: kickoff and downtime planning
+Date: Tue, 10 Mar 2026 09:08:51 -0400
+Message-ID: <2225d5cef7111bf92071@meridianrmc.local>
+In-Reply-To: <67c1ee87a24409801f8d@meridianrmc.local>
+References: <6cf4d06a7abfe9528211@meridianrmc.local>
+ <67c1ee87a24409801f8d@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+One more constraint from Chemistry: our analyzer middleware has to be re-vali=
+dated after any change to the result reporting interface. Please budget one f=
+ull day of post-cutover verification before we resume routine reporting of cr=
+itical analytes.
+
+Can the Lumen team share the downtime reporting template that other sites use=
+ for read-only periods? I would like to review it with the supervisors before=
+ agreeing a window.
+
+Regards,
+Daniel Rogers MD
+Laboratory Director, Clinical Chemistry
+Meridian Regional Medical Center
+
+On Thu, 5 Mar 2026 13:49, Helen Johnson <helen.johnson@meridianrmc.local> wro=
+te:
+> Thanks. Initial view from the lab side: avoid weekends that fall on a holid=
+ay or close to quarter end because the billing office needs the interface run=
+ning to close the books. The first and third weekends of June look better tha=
+n anything in May, when we are still tied up with the accreditation window.
+>
+> I will send the interface inventory by the end of next week. It currently s=
+tands at 41 interfaces but I expect that to grow when I include the small poi=
+nt-of-care device gateways.
+>
+> Regards,
+> Helen Johnson
+> Laboratory Information Systems analyst, ext 7523
+> Meridian Regional Medical Center
+>
+> On Wed, 4 Mar 2026 10:14, Boeford Clinical Systems (Project manager) <proje=
+cts@boefordclinicalsystems.com> wrote:
+> > Hello,
+> >
+> > Following the contract signature, here is the proposed outline for the Bo=
+eford LIS upgrade engagement at Meridian:
+> >
+> > - Discovery and interface inventory with your analyst team
+> > - Test environment build and interface verification
+> > - Mock cutover and end-user walkthroughs
+> > - Production cutover with a planned downtime window
+> >
+> > Our standard cutover window is a weekend overnight and lasts around 8 to =
+10 hours of read-only access. We would like to agree on the preferred weekend=
+ with the laboratory directors early so the downtime procedures can be review=
+ed with the clinical units. Could you propose two candidate weekends between =
+mid-May and mid-June?
+> >
+> > Best regards,
+> > Boeford Clinical Systems | Implementation Services

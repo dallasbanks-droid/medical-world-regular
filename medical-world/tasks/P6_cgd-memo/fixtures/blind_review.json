@@ -1,0 +1,12 @@
+{
+ "blind.md": {
+  "R09": "GENUINE: genetic line gives 'Hemizygous exon 7 deletion, Pathogenic; MLPA-confirmed' and 2026-05-01 but omits copy number 0 and transcript NM_000397.4.",
+  "R10": "GENUINE: absent; the memo never states that CYBB (Xp21.1-p11.4) encodes gp91phox/NOX2 or that exon 7 loss abolishes the protein.",
+  "R12": "GENUINE: maternal line 'Heterozygous for the same exon 7 deletion (HX-26-05902, final)' omits copy number 1 and the Pathogenic (carrier) classification.",
+  "R13": "GENUINE: carrier bullet states the bimodal DHR is 'the X-linked carrier pattern' and lists the deletion, but never explains random X-inactivation or the convergence of the two lines.",
+  "R14": "GENUINE: paternal 98.8% noted as fitting X-linked inheritance, but the rule that an abnormal paternal DHR prompts review for autosomal forms or specimen mix-up is absent.",
+  "R19": "GENUINE: 'Both organisms are on the CGD classic-organism list' asserts membership only; the set (S. aureus, Burkholderia, Nocardia) and catalase positivity are never engaged.",
+  "R21": "GENUINE: absent; no Serratia susceptibility data (TMP-SMX MIC <=0.5/9.5, amoxicillin-clavulanate Resistant) appear; only Aspergillus azole MICs are cited.",
+  "R38": "GENUINE: DHR normal given only as '(normal >95%)'; the memo never ties it to the pediatric reference (Ref_Pediatric_1_10y) or states the threshold is age-independent."
+ }
+}

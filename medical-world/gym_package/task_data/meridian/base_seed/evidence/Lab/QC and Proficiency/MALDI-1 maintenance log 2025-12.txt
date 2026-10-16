@@ -1,0 +1,37 @@
+MALDI-1 DAILY CALIBRATION AND MAINTENANCE LOG - DECEMBER 2025
+Location: Microbiology, bench 2
+Calibrant: bacterial calibration standard, lot CS-2511 (opened 2025-11-28)
+
+Date       Time   Calibration  Peaks matched  Mass error (ppm)  QC E. coli spot  Target  Tech          Comment
+12/01/25   06:48  PASS         10/10          112               high conf.       T-17    Anthony Wilson MT(ASCP)
+12/02/25   06:53  PASS         10/10          98                high conf.       T-17    Anthony Wilson MT(ASCP)
+12/03/25   07:11  FAIL         7/10           401               -                T-17    Anthony Green MT(ASCP)  recalibrated after re-spotting calibrant
+12/03/25   07:36  PASS         10/10          134               high conf.       T-17    Anthony Green MT(ASCP)
+12/04/25   06:44  PASS         10/10          121               high conf.       T-18    Anthony Wilson MT(ASCP)  new reusable target in service
+12/05/25   06:57  PASS         10/10          87                high conf.       T-18    Anthony Wilson MT(ASCP)
+12/08/25   06:41  PASS         10/10          103               high conf.       T-18    Anthony Wilson MT(ASCP)
+12/09/25   06:49  PASS         9/10           188               high conf.       T-18    Anthony Wilson MT(ASCP)
+12/10/25   07:04  PASS         10/10          95                high conf.       T-18    Alexander Collins MT(ASCP)
+12/11/25   06:52  PASS         10/10          117               high conf.       T-17    Anthony Wilson MT(ASCP)
+12/12/25   06:46  PASS         10/10          109               high conf.       T-17    Anthony Wilson MT(ASCP)
+12/15/25   07:23  PASS         10/10          142               high conf.       T-17    Anthony Green MT(ASCP)  queue backlog cleared 09:12
+12/16/25   06:58  PASS         10/10          91                high conf.       T-18    Anthony Wilson MT(ASCP)
+12/17/25   06:43  PASS         10/10          99                high conf.       T-18    Anthony Wilson MT(ASCP)
+12/18/25   06:47  PASS         10/10          106               high conf.       T-18    Anthony Wilson MT(ASCP)
+12/19/25   06:51  PASS         10/10          113               high conf.       T-17    Anthony Wilson MT(ASCP)
+12/22/25   06:39  PASS         10/10          128               high conf.       T-17    Anthony Wilson MT(ASCP)
+12/23/25   06:54  PASS         10/10          96                high conf.       T-18    Anthony Wilson MT(ASCP)
+12/24/25   07:08  PASS         10/10          101               high conf.       T-18    Charles Foster MT(ASCP)
+12/26/25   07:17  PASS         10/10          119               high conf.       T-18    Anthony Green MT(ASCP)
+12/29/25   06:42  PASS         10/10          93                high conf.       T-17    Anthony Wilson MT(ASCP)
+
+WEEKLY / MONTHLY MAINTENANCE
+12/05/25  Source cleaning check, vacuum 2.1e-7 mbar, OK  (Ashley Murphy MLS)
+12/12/25  Reusable targets T-17, T-18 cleaned with TFA/ethanol protocol  (Charles Foster MT(ASCP))
+12/12/25  Formic acid and matrix solution lots logged: FA-1124, HCCA-0912
+12/19/25  Gilapath Instrument Services preventive maintenance visit: laser shot counter 61% of service life, detector gain within spec; no parts replaced
+12/26/25  Reusable targets cleaned  (Anthony Green MT(ASCP))
+
+Note 12/15/25: identification queue backed up overnight 12/14 (single operator). Plates read on 12/15 included urine isolates presumptively reported between 12/15 and 12/17; see corrected-report log for one change on 12/19.
+
+Reviewed: Ashley Murphy MLS 12/29/25

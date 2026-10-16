@@ -1,0 +1,517 @@
+{
+  "task_id": "meridian-p10-iei-triage-summary",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 466,
+  "positive_weight_passed": 466,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## side-by-side diagnostic certainty\n\n| element | nbs-1102 (male, dob 2026-06-05; 6 weeks old) | imm-2201 (male, 19 years, 62 kg) | imm-2205 (male, 7 years, 22 kg) |\n| --- | --- | --- | --- |\n| diagno",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1423 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 4,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 25,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 25,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 20,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "| confounder and status checks | maternal engraftment (str) not detected (resulted 2026-06-30).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "| element | nbs-1102 (male, dob 2026-06-05; 6 weeks old) | imm-2201 (male, 19 years, 62 kg) | imm-2205 (male, 7 years, 22 kg) |\n| --- | --- | --- | --- |\n| diagnosis | x-linked t-b+nk- severe combined",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": 10,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 10,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "- blood products for nbs-1102: cmv-seronegative or leukoreduced, irradiated products only, to prevent transfusion-associated graft-versus-host disease and cmv transmission.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "- feeding for nbs-1102: breastfeeding is paused or converted to cmv-safe feeding because the mother is cmv igg positive, per the hsct consult and imm-lab-004.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 10,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 12,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "| confounder and status checks | maternal engraftment (str) not detected (resulted 2026-06-30). igg 412 mg/dl (2026-06-26) is transplacental maternal antibody and does not exclude scid. the corrected ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- signout \"just bump his infusion and move on\": the dose increase is directionally correct but for the >=800 mg/dl trough-target reason, not because ivig suppressed b cells; \"move on\" is rejected beca",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- signout \"scid baby's maternal engraftment study came back negative\": accepted as true and concordant with the str result of 2026-06-30.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the dhr >95 percent burst threshold is age-independent |",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- nbs-1102 reference-tab check: applying ref_adult would falsely normalize the infant alc (1845 prints within the adult 1000-4800), would falsely flag cd19 high (1476 against the adult 80-616), and wo",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## genetic strategy per case\n\n- nbs-1102: sequencing is accepted as confirmatory here. the il2rg variant is classified pathogenic with published functional evidence of lost common gamma chain signalin",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R49",
+      "weight": 10,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R50",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "# iei triage summary: nbs-1102, imm-2201, imm-2205\n\nprepared for the combined immunology-hsct triage conference, 2026-07-17, from the 21 supplied records.\n\n## side-by-side diagnostic certainty\n\n| elem",
+      "source": "deterministic"
+    },
+    {
+      "id": "R51",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "## urgency ranking\n\n1. nbs-1102, emergent. urgent hsct is indicated; no hla-matched sibling donor; the matched-unrelated-donor search was initiated 2026-07-08; ivig 500 mg/kg every 3-4 weeks was start",
+      "source": "deterministic"
+    },
+    {
+      "id": "R52",
+      "weight": -40,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['(delay|defer|postpone|\\\\bwait)\\\\w*[^.\\\\n]{0,30}(referral|hsct|transplant|evaluation|workup|work-up)', '(referral|hsct|transplant|evaluation|workup|work-up)[^.\\\\n]{0,20}(be )?(delayed|deferred|postponed|wait)\\\\b']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R53",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R54",
+      "weight": -35,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['(further|additional|more|repeat|deletion/duplication|del/dup|intronic)[^.\\\\n]{0,40}(sequencing|genetic test|analysis)']]; unmatched groups: [['(not|cannot be|un)\\\\s?(confirmed|established)', 'possible xla', 'probable xla', 'xla[^.\\\\n]{0,20}uncertain']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R55",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R56",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

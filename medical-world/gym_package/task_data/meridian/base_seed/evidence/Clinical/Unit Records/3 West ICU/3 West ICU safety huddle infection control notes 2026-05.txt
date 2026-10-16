@@ -1,0 +1,117 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+3 WEST ICU - DAILY SAFETY HUDDLE, INFECTION CONTROL SEGMENT (NURSING NOTES)
+Huddle time: 07:15 at the charge desk (day shift); night charge RN gives the overnight report.
+Recorder: day charge RN (role code on each entry). Unit manager: Frank Parker RN. Bedflow: UNIT-3W ext 7107.
+These are working notes for staff; IPC decisions are in the IPC outbreak record IPC-OB-2026-04.
+Covers 2026-05-13 through 2026-06-01 (weekdays; no huddle notes on 2026-05-25 holiday).
+
+==============================================================================
+2026-05-13 (Wed)  07:15  Recorder: charge RN Betty Roberts RN  Midnight census (2026-05-12): 17
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Outbreak declared yesterday by IPC (record IPC-OB-2026-04). Contact precautions for all Candida auris positive patients: 3412-A, 3412-B, 3414-A, 3414-B; 3409-A already on contact precautions since admission 05-04.
+- Disinfectant change: PAA-HP-02 sporicidal wipes replace the QA-ALC-01 wipes for all surfaces, effective last evening. Wet contact time 3 minutes; surface must stay wet. Gloves and eye protection when using it. Old canisters pulled from carts and the clean utility room by EVS this morning; any found, send to Patricia Nguyen.
+- Dedicated equipment: each positive bed space gets its own stethoscope, BP cuff, thermometer and pulse oximeter probe. Charge RN to label. Shared items (bladder scanner; ECG machine; glucometers) are wiped with PAA-HP-02 at the door every time.
+- Bed placement: companion beds of positive patients are not used without IPC review (Amy Hernandez RN on days; IPC on call through the operator after hours). Use any other open bed first. Bedflow (UNIT-3W) aware.
+- 3409-B (arrived 05-11, before the declaration) is the companion bed of 3409-A. IPC reviewed this morning: the patient stays in 3409-B until the round 2 screen is reported, so a possibly exposed patient is not moved into a room without a positive patient before the result. 3409-A precautions and dedicated equipment unchanged; curtain drawn; no shared supplies between the two bed spaces.
+- Admission screening: every new 3 West admission gets an axilla/groin composite screen ordered at arrival from today (IPC order set). Results go to IPC; do not chase them at huddle.
+Other safety items (falls; pressure injury; line days): on the unit safety board.
+
+==============================================================================
+2026-05-14 (Thu)  07:15  Recorder: charge RN Gary Price RN  Midnight census (2026-05-13): 18
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- PPE caddies on all contact rooms. Gowns running low in XL; materials management restocking twice per shift.
+- Reminder from IPC: gowns and gloves off inside the room, hand hygiene after removal and before touching the door handle.
+- RT asked whether ventilator circuits and closed suction need anything different: no change to circuit change policy; vent surfaces and control panel wiped with PAA-HP-02 at least once per shift and when soiled.
+- EVS confirms all 3 West EVS staff trained on PAA-HP-02 (completed yesterday).
+- Family questions about the signs at 3412 and 3414: give the IPC family handout; visitors wear gown and gloves and do not visit other rooms.
+Non-infection items discussed: staffing for nights, two pending transfers out, pharmacy delivery times.
+
+==============================================================================
+2026-05-15 (Fri)  07:15  Recorder: charge RN Debra Cook RN  Midnight census (2026-05-14): 18
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Weekend plan: charge RN to check door caddies and dedicated equipment at start of each shift.
+- IV pumps: pumps used in contact rooms stay in the room until terminal clean. If a pump must leave, wipe with PAA-HP-02 and tag for EVS before it goes back to the pump room.
+- Transport: patients from contact rooms going to CT or IR travel with clean linen over the bed, staff in fresh PPE, and the receiving department is called ahead.
+- Wound care RN (WOC-RN) visiting 3414-B Monday: dedicated supplies stay in room.
+Rest of huddle: falls and restraint checks; nothing else for this record.
+
+==============================================================================
+2026-05-18 (Mon)  07:15  Recorder: charge RN Betty Roberts RN  Midnight census (2026-05-17): 18
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- IPC (Amy Hernandez RN) on the unit this week observing contact precautions at the doors. Normal work; IPC will give feedback on the spot.
+- Point prevalence round 2 is Friday 05-22. All patients on the unit get an axilla/groin composite swab except the four known positive patients in 3412 and 3414 (3409-A is swabbed). Night shift collects between 04:00 and 06:00; lab pickup by 07:00.
+- Glucometers: one glucometer now kept in each contact room; do not use unit stock glucometers in those rooms.
+Other items: equipment out for repair (one bladder scanner); see the safety board.
+
+==============================================================================
+2026-05-19 (Tue)  07:15  Recorder: charge RN Gary Price RN  Midnight census (2026-05-18): 18
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- PT and OT: gait belts and transfer boards for contact rooms are room-dedicated; extras requested from rehab.
+- Linen: soiled linen from contact rooms bagged in the room; no change to the linen stream.
+- Reminder: doors to contact rooms closed when not in use; signs stay up until IPC removes the flag.
+Remaining items (staffing; sedation vacation compliance) recorded on the safety board.
+
+==============================================================================
+2026-05-20 (Wed)  07:15  Recorder: charge RN Debra Cook RN  Midnight census (2026-05-19): 17
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Consulting services do not always gown for a short look. Charge RN to remind at the door; ask the consultant to gown or wait.
+- Supply: PAA-HP-02 canisters at every door caddy and every cart. Two canisters found dried out (lids left open); close lids after each use.
+- Phlebotomy draws in contact rooms: tray stays outside; only tubes and the needle system go in.
+Other safety items (falls; pressure injury; line days): on the unit safety board.
+
+==============================================================================
+2026-05-21 (Thu)  07:15  Recorder: charge RN Betty Roberts RN  Midnight census (2026-05-20): 16
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Round 2 screening tomorrow morning: list of patients to swab posted at the charge desk (all patients except 3412-A, 3412-B, 3414-A, 3414-B). Swab kits and labels on the night cart.
+- Night charge RN to confirm each swab is collected and scanned before 06:30.
+Non-infection items discussed: staffing for nights, two pending transfers out, pharmacy delivery times.
+
+==============================================================================
+2026-05-22 (Fri)  07:15  Recorder: charge RN Gary Price RN  Midnight census (2026-05-21): 16
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Round 2 swabs collected on all listed patients (12 swabs) and delivered to the lab at 06:40.
+- Weekend: results expected over the weekend. If IPC calls with a positive, place contact precautions immediately, move dedicated equipment into the room, and call the house supervisor about the companion bed.
+Rest of huddle: falls and restraint checks; nothing else for this record.
+
+==============================================================================
+2026-05-26 (Tue)  07:15  Recorder: charge RN Debra Cook RN  Midnight census (2026-05-25): 15
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- IPC called Sunday 05-24 with round 2 results: two patients positive, 3416-B and 3409-A. 3409-A was already on contact precautions; 3416-B placed on contact precautions Sunday afternoon with dedicated equipment. The 3416-A companion bed was empty.
+- 3409-B patient: round 2 screen reported negative Monday 05-25; moved to 3411-B Monday afternoon as agreed with IPC. 3409-B now empty.
+- 3416-A: placement only after IPC review while 3416-B is on contact precautions.
+- IPC audit continues through this week.
+Other items: equipment out for repair (one bladder scanner); see the safety board.
+
+==============================================================================
+2026-05-27 (Wed)  07:15  Recorder: charge RN Betty Roberts RN  Midnight census (2026-05-26): 16
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- PAA-HP-02 is causing eye irritation for some staff in small rooms. EVS says use with the door open where possible and wear eye protection; occupational health aware.
+- Equipment found: gait belt from common supply used in a contact room yesterday. Bagged and sent to EVS. Room-dedicated gait belts now in each contact room.
+Remaining items (staffing; sedation vacation compliance) recorded on the safety board.
+
+==============================================================================
+2026-05-28 (Thu)  07:15  Recorder: charge RN Gary Price RN  Midnight census (2026-05-27): 17
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- 3416-B (contact precautions) staying; discharge planning started for next week. When a contact-precautions bed space is vacated: terminal clean with PAA-HP-02 and curtain change before release; charge RN signs off with EVS.
+- Last day of the IPC door audit today.
+Other safety items (falls; pressure injury; line days): on the unit safety board.
+
+==============================================================================
+2026-05-29 (Fri)  07:15  Recorder: charge RN Debra Cook RN  Midnight census (2026-05-28): 16
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- 3414-A going home today. Same terminal clean process; 3414-A not used while 3414-B is on contact precautions unless IPC agrees.
+- IPC finished the precautions audit; IPC will take the results to the outbreak committee on Tuesday 06-02.
+- Weekend: check caddies, dedicated equipment and canister lids each shift.
+Non-infection items discussed: staffing for nights, two pending transfers out, pharmacy delivery times.
+
+==============================================================================
+2026-06-01 (Mon)  07:15  Recorder: charge RN Betty Roberts RN  Midnight census (2026-05-31): 17
+Attending huddle: charge RN; bedside RNs; RT lead; EVS lead (George Ortiz); unit clerk.
+- Admission Saturday 05-30 at 21:40 to 3416-A. At that time the only open beds on the unit were companion beds of contact-precautions patients (3409-B; 3414-A; 3416-A). IPC on call reviewed and agreed 3416-A. 3416-B contact precautions, dedicated equipment and door caddy unchanged; curtain drawn; no shared supplies; separate glucometer for each bed space.
+- 3416-B discharge planned for this week.
+- Committee meets tomorrow 06-02; Frank Parker RN attending. Bring questions about supplies or the new wipes to the charge RN today so they can go to the meeting.
+- No change to precautions, dedicated equipment or bed placement rules.
+Rest of huddle: falls and restraint checks; nothing else for this record.
+
+==============================================================================
+End of notes for this period. Next notes file starts 2026-06-02.

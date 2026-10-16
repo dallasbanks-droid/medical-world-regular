@@ -1,0 +1,61 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+Electronic Consultation (E-Consult) Message Thread
+Service: Allergy e-consults (ALL-CON; e-consults reviewed Mon-Fri)
+Print of in-basket thread for the record, printed 2026-07-16 12:24
+
+E-consult number: EC-ALL-2026-0143
+Patient: MRN 7805888 | 41F
+Requesting service: Primary Care Clinic
+Specialty requested: Allergy
+Request type: Question for specialist review (no visit requested)
+Request submitted: 2026-07-15 15:44
+Reply sent: 2026-07-16 11:52
+Thread status: Reply sent; e-consult closed by reviewer 2026-07-16 11:52
+
+------------------------------------------------------------
+MESSAGE 1  |  2026-07-15 15:44  |  From: Primary Care  |  To: Allergy e-consult pool
+------------------------------------------------------------
+Clinical question:
+She is scheduled for a hysteroscopic procedure under general anesthesia in 3 weeks and the pre-anesthesia nurse flagged a penicillin allergy label. Can she receive cefazolin for prophylaxis, and can the label be removed before then without a clinic visit?
+
+Pertinent history entered by requester:
+41F with a childhood "rash" on amoxicillin at age 4, details unknown. Has since tolerated cephalexin (age 29) and azithromycin, doxycycline, and nitrofurantoin. Seen at an outside community clinic on 2026-05-20 for sinusitis and treated with doxycycline; that clinic referred her to allergy for delabeling but she has not yet had an appointment because the next opening is in the fall. Mild intermittent asthma. No history of anaphylaxis, angioedema, blistering rash, organ involvement, or hospitalization related to the reaction.
+
+Results entered by requester:
+None; no previous allergy testing.
+
+Data packet auto-attached by the e-consult template:
+- Problem list: allergic rhinitis; mild intermittent asthma; abnormal uterine bleeding
+- Active prescription medications: fluticasone nasal spray, albuterol as needed, oral contraceptive
+- Allergies: penicillin (reaction: rash, childhood)
+- Most recent vitals: 2026-07-15 08:57, BP 118/74, HR 72, weight 70.9 kg
+- Template note: reaction details beyond the free-text allergy field are not attached.
+
+Urgency selected: routine (reply within 3 business days)
+
+------------------------------------------------------------
+MESSAGE 2  |  2026-07-15 16:03  |  System
+------------------------------------------------------------
+E-consult EC-ALL-2026-0143 queued to the Allergy e-consult pool. Next review session: 2026-07-16 late morning.
+
+------------------------------------------------------------
+MESSAGE 3  |  2026-07-16 11:52  |  From: Allergy e-consult reviewer  |  To: Primary Care
+------------------------------------------------------------
+Reply:
+Cefazolin can be given without any special precautions. Cefazolin has a unique side chain that is not shared with penicillins or other cephalosporins, so the cross-reactivity with a penicillin allergy is negligible, and current perioperative guidance supports using it routinely even in patients with a documented penicillin allergy, other than a severe delayed reaction such as Stevens-Johnson syndrome. Her history is not that: a remote, benign, nonurticarial rash that she has no recollection of, with later uneventful cephalosporin use. The anesthesia team can order the standard weight-based dose (2 g for a patient under 120 kg) within 60 minutes before incision. No test dose or graded challenge is needed.
+
+About removing the penicillin label. A formal evaluation is still worth doing, but it does not need to be done before this procedure. Based on the history, she is in the lowest risk category by validated tools (the reaction was more than 5 years ago, a nonurticarial rash, no treatment needed, and no systemic features), so direct oral amoxicillin challenge is appropriate and generally does not need skin testing first. Without a clinic slot, there are two options:
+
+1. Primary care can perform the challenge if your clinic is equipped for it: hold antihistamines for 3 days beforehand, give amoxicillin 500 mg as a single dose, observe for at least 60 minutes with vital signs available and an epinephrine auto-injector and a protocol for anaphylaxis in the room, and look for hives, flushing, wheeze, or hypotension. If there is no reaction, the label can be removed from the chart, and the patient told that she is not allergic. The label should be replaced with the entry "tolerated amoxicillin challenge on [date]" so it is not reinstated by an automated reconciliation. Delayed rashes can appear after several days; she should be told to report any.
+2. Otherwise she can keep the allergy clinic referral for the fall, with the status "low-risk history, challenge appropriate" so that the visit is shortened. If the challenge is done before her procedure, the penicillin label is no longer an issue for future prophylaxis, but cefazolin is acceptable in either case.
+
+Her asthma is not a contraindication to a challenge, but it should be well controlled on the day (no recent exacerbation, peak flow normal), and she should hold her antihistamine only. A beta-blocker is not part of her regimen, which is reassuring.
+
+Please do not use clindamycin or vancomycin as a substitute for cefazolin on the basis of the label; those alternatives are associated with higher rates of surgical site infection.
+
+Allergy e-consult reviewer. Time spent on review: 15 minutes.
+
+------------------------------------------------------------
+MESSAGE 4  |  2026-07-16 11:52  |  System
+------------------------------------------------------------
+Reply sent to requester. E-consult closed by reviewer. Requesting clinician notified in the in-basket at 11:55.

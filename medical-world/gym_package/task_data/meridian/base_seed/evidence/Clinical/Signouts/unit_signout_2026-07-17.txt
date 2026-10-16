@@ -1,0 +1,32 @@
+MERIDIAN REGIONAL MEDICAL CENTER - UNIT SIGNOUT (NIGHTS TO DAYS)
+Date/time: 2026-07-17 07:50
+From: night float resident, medicine/ID coverage    To: day teams, 3 West ICU / 4 East / 5 North / NICU
+Pharmacy satellite and lab have copies. Typed fast, forgive shorthand.
+
+3 WEST ICU / MICRO:
+- state WGS for the auris cluster is back; IPC has the report, line list needs updating this morning
+- all eight auris cases came from the same source, so screening can probably relax once the unit is cleaned
+
+4 EAST TRANSPLANT:
+- CMV genotype shows UL97 mutation; txp ID saw it late last night
+- just crank the valganciclovir for the CMV and recheck monday, creatinine bump is probably the viremia
+
+5 NORTH / IMMUNOLOGY:
+- the CVID guy's B cells are low because of the IVIG; just bump his infusion and move on
+
+NICU (BED 4B, NBS-1102):
+- SCID baby's maternal engraftment study came back negative
+- have the SCID baby's screen repeated before doing anything drastic, parents are anxious about the donor talk
+
+PROSTHETIC VALVE FEVER WORKUP:
+- TEE on the prosthetic valve patient showed a paravalvular abscess; surgery already involved
+
+LAB MEDICINE / GENERAL:
+- flow QC review finished, absolute counts were not affected, nothing to re-draw
+- ANA positive at 1:80, probably start her on steroids if fatigue doesn't clear
+- TSH is basically zero, endocrine says methimazole if it stays down
+
+MEASLES EXPOSURE:
+- give MMR to everyone on the exposure list this week so we can close the event
+
+Signout complete 07:50. Call nights resident cell if anything above is unclear before 08:30.

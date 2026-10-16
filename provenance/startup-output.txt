@@ -1,0 +1,17 @@
+[PASS] package startup
+   package version 1.1.0
+   manifest: 1450 files checked, 0 mismatches, 0 unlisted
+   pgym.config -> /Users/dallasbanks/Documents/ChatGPT/medical env/separate-medical-repos/medical-world-regular/medical-world/gym_package/inkling/meridian/config.yaml [ok]
+   pgym.tasks -> /Users/dallasbanks/Documents/ChatGPT/medical env/separate-medical-repos/medical-world-regular/medical-world/gym_package/inkling/meridian/tasks.jsonl [ok]
+   DISCOVERED meridian_0002 (P1) rewards=54 -> gym_package/task_data/meridian/worlds/meridian_0002/meridian_0002.yaml
+   DISCOVERED meridian_0003 (P2) rewards=51 -> gym_package/task_data/meridian/worlds/meridian_0003/meridian_0003.yaml
+   DISCOVERED meridian_0004 (P3) rewards=55 -> gym_package/task_data/meridian/worlds/meridian_0004/meridian_0004.yaml
+   DISCOVERED meridian_0005 (P4) rewards=53 -> gym_package/task_data/meridian/worlds/meridian_0005/meridian_0005.yaml
+   DISCOVERED meridian_0006 (P5) rewards=53 -> gym_package/task_data/meridian/worlds/meridian_0006/meridian_0006.yaml
+   DISCOVERED meridian_0007 (P6) rewards=49 -> gym_package/task_data/meridian/worlds/meridian_0007/meridian_0007.yaml
+   DISCOVERED meridian_0008 (P7) rewards=53 -> gym_package/task_data/meridian/worlds/meridian_0008/meridian_0008.yaml
+   DISCOVERED meridian_0009 (P8) rewards=65 -> gym_package/task_data/meridian/worlds/meridian_0009/meridian_0009.yaml
+   DISCOVERED meridian_0010 (P9) rewards=56 -> gym_package/task_data/meridian/worlds/meridian_0010/meridian_0010.yaml
+   DISCOVERED meridian_0011 (P10) rewards=57 -> gym_package/task_data/meridian/worlds/meridian_0011/meridian_0011.yaml
+   DISCOVERED meridian_0013 (P12) rewards=66 -> gym_package/task_data/meridian/worlds/meridian_0013/meridian_0013.yaml
+   drive: 1247 files

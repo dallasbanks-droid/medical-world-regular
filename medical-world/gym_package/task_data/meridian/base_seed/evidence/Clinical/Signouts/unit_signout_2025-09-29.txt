@@ -1,0 +1,36 @@
+UNIT SIGNOUT - NIGHT FLOAT TO DAY SERVICES (medicine / consult coverage)
+2025-09-29, 07:53
+Resident: night float.  Recipients: 5 North, MICU, 3 East, Labor and Delivery liaison
+
+5 NORTH PEDIATRICS
+ * MRN 7460707 - 27 day old boy, admitted for fever workup, full sepsis evaluation done on arrival. Blood and urine cultures no growth at 14 hours, CSF cell count normal. On ampicillin + gentamicin pending 48 h cultures.
+   - if cultures stay negative at 48 h, peds attending will decide on stopping. Don't stop overnight rounds early; mom is anxious.
+   - HSV PCR not sent, reasonable given exam but ask the attending if she wants it
+
+MICU
+ * MRN 4353540, 32F, DKA resolved, anion gap closed at 02:15. Transition to subcutaneous insulin planned after the 08:00 BMP. Endocrine saw her last night.
+   - if gap reopens or K < 3.3, hold the transition and call me, I'm off at 08:30 but will answer
+ * Lines: right IJ placed day 2, check need for it today
+
+3 EAST ONCOLOGY
+ * MRN 3523154, 93F, comfort-focused after goals conversation yesterday, family at bedside. Morphine PRN only. Hospice evaluation requested.
+   - no labs, no vitals q4h per the new order set. Palliative care to see at 10.
+
+L&D LIAISON
+ * MRN 6191581, 22F, postpartum day 1, uncomplicated. Rubella immune. Going home today. Nothing for us.
+
+
+OVERNIGHT EVENTS:
+- 5 North: the 27 day old stayed afebrile overnight. Last temp 36.9 at 06:30. Feeds taken well by bottle, weight up 20 g. Nurse notes mom slept in the recliner and was calmer by 05:00.
+- MICU had one new admission at 01:50, 71 yo, COPD exacerbation on BiPAP, gases improving, off BiPAP by 06:10. Not on our list but heads up for the day team.
+- 3 East: no chemo reactions. One patient with nausea, ondansetron effective.
+
+PENDING AT SIGNOUT:
+- CSF culture on the 5 North infant, no growth at 14 h, final 72 h.
+- 08:00 BMP on the DKA patient as above, plus phosphorus and magnesium.
+- Daily labs on 3 East are on the 05:30 draw, results should be up by 07:40, all pending when I left.
+- Palliative care consult at 10:00, social work asked to come at 10:15 for the 93 year old's family.
+
+LAB NOTE: Blood bank has a type and screen sample on hold for L&D; ask the liaison to relabel if it is not matched by noon.
+
+Signed out 07:53.

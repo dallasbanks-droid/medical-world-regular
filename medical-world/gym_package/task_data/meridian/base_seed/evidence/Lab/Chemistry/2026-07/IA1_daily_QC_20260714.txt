@@ -1,0 +1,56 @@
+IA-1 IMMUNOASSAY ANALYZER    DAILY QC REPORT    2026-07-14
+reagent lots: TSH R-2603-17   FT4 R-2603-22   FERR R-2604-05   HCG R-2602-31
+control lots: IAC1-2604  IAC2-2604  IAC3-2604
+
+test   lvl  time    result    target    sd      z      rule   status
+TSH    1    05:43   0.48      0.47      0.024   +0.4   -      OK
+TSH    2    05:43   5.21      5.30      0.19    -0.5   -      OK
+TSH    3    05:44   27.9      28.6      1.03    -0.7   -      OK
+FT4    1    05:47   0.71      0.70      0.04    +0.3   -      OK
+FT4    2    05:47   1.62      1.58      0.07    +0.6   -      OK
+FT4    3    05:48   4.47      4.55      0.21    -0.4   -      OK
+FERR   1    05:51   21.8      22.4      1.3     -0.5   -      OK
+FERR   2    05:51   214       209       9.6     +0.5   -      OK
+FERR   3    05:52   791       804       38      -0.3   -      OK
+HCG    1    05:56   4.9       5.1       0.31    -0.6   -      OK
+HCG    2    05:56   488       477       24      +0.5   -      OK
+HCG    3    05:57   4,912     5,060     233     -0.6   -      OK
+CORT   1    06:02   3.9       4.1       0.22    -0.9   -      OK
+CORT   2    06:02   19.7      21.0      0.94    -1.4   -      OK
+CORT   3    06:03   36.2      39.4      1.71    -1.9   1-2s?  WARN  (within 2 SD; watch)
+B12    1    06:07   238       229       16      +0.6   -      OK
+B12    2    06:07   604       611       34      -0.2   -      OK
+
+all tests released for patient testing 06:11
+cortisol trend note: L2/L3 negative bias 3 consecutive days; reagent pack change scheduled for next shift
+reviewed by Paul Miller MLS 2026-07-14 08:06
+
+CALIBRATION AND REAGENT STATUS
+  analyte   calibration date    calibration status   pack opened   packs on board
+  TSH       2026-06-30          valid                2026-07-08    1
+  FT4       2026-06-30          valid                2026-07-06    1
+  FERR      2026-06-02          valid                2026-07-01    2
+  HCG       2026-06-02          valid                2026-07-09    1
+  CORT      2026-06-24          valid                2026-07-03    1
+  B12       2026-06-24          valid                2026-07-10    1
+  wash solution and trigger solutions replaced 2026-07-13 21:12
+
+MAINTENANCE CHECKS
+  daily probe wash and cuvette check   done 05:21     reaction waste emptied    05:26
+  weekly: sample probe inspection      2026-07-12     filter clean             2026-07-12
+  monthly: optical check              2026-07-03     PASS
+  last service visit                   2026-05-19 (Gilapath Instrument Services)    ticket closed
+
+CORTISOL FOLLOW-UP
+  L2 and L3 have read below target for 3 consecutive days (z -1.0 to -1.9) but remain inside plus or minus 2 SD.
+  Patient median cortisol for the week is unchanged. Fresh pack from lot R-2606-14 is on the shelf and
+  will be loaded at the next pack change; crossover with 20 retained specimens to be run before release.
+
+PREVIOUS DAYS (summary of rule flags)
+  2026-07-11   no flags
+  2026-07-12   no flags
+  2026-07-13   CORT L3 z -1.7 (no rule), no action
+
+RELEASE LOG
+  QC accepted 06:09   patient testing released 06:11   STAT specimens held none
+  first patient result time 06:14   QC reviewed Paul Miller MLS 08:06

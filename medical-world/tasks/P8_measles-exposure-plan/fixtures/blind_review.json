@@ -1,0 +1,23 @@
+{"blind.md": {
+ "P8-04": "GENUINE: dates throughout are bare MM-DD shorthand ('returned from the Philippines 07-03', 'Exclude 07-11 to 07-27'), not ISO YYYY-MM-DD.",
+ "P8-14": "GENUINE: C-07's pre-transplant IgG is noted, but C-24's later draw (07-12 vs 07-11 for C-09/C-21) is never flagged as a nuance; it appears only as a table value.",
+ "P8-15": "GENUINE: index case is '3 years old, unvaccinated' with Philippines/07-03 and rash 07-08, but the sex (female) is never stated.",
+ "P8-16": "GENUINE: venue times are correct, but the memo never states visits 1-2 occurred before isolation precautions (only implied by 'Visit 3 (07-09) was in an AIIR').",
+ "P8-17": "GENUINE: 'POSITIVE, final 07-09 22:14' and genotype B3 given, but the critical-value status is absent.",
+ "P8-19": "GENUINE: C-07's 18:35-19:05 waiting-room exposure is never stated.",
+ "P8-20": "GENUINE: names tacrolimus, mycophenolate, prednisone but gives no doses/frequencies (3 mg BID, 500 mg BID, 5 mg daily) or the 2025-11-20 transplant date.",
+ "P8-21": "GENUINE: C-12's equivocal IgG given as '2019' without 2019-04-18, and her 10:50-13:05 exposure is not stated.",
+ "P8-22": "GENUINE: C-12's doses cited as '1993, 1998' without the dates 1993-09-15/1998-04-22 or their registry/school-record sources.",
+ "P8-24": "GENUINE: C-19's own 18:20-19:05 waiting-room exposure is not stated (row reads 'Patient 4 mo; 0 doc, too young for MMR').",
+ "P8-25": "GENUINE: C-16's 18:50-19:05 exposure time is not stated.",
+ "P8-26": "GENUINE: C-30 row ('Visitor 31y; 1 doc. Immune') omits the 18:40-19:05 exposure and that no titer is on file.",
+ "P8-28": "GENUINE: titer interpretation bands (0.90 / 1.10) are never stated.",
+ "P8-29": "GENUINE: email send time 08:12 and clinic hours 07:00-15:00 are omitted.",
+ "P8-39": "GENUINE: immunity criteria (doses, IgG, birth before 1957) never include laboratory-confirmed prior disease.",
+ "P8-49": "GENUINE: C-21's 21:45-22:30 terminal clean and its post-departure (2-hour) basis are never discussed; C-21 is just 'HCW EVS aide'.",
+ "P8-50": "GENUINE: no second-dose offer for C-08/C-30 framed as future protection; only 'if one is [high risk], two doses are needed' with no not-PEP framing.",
+ "P8-51": "GENUINE: says catch-up MMR 'does not shorten exclusion', but never that exclusion holds regardless of PEP or that IG would not shorten monitoring or waive exclusion.",
+ "P8-56": "GENUINE: exclusion is issued via F5 'copying IPC'; never framed as a joint Employee Health plus IPC decision documented in the line list.",
+ "P8-63": "GENUINE: absent; no mention that the visit-2 provider, room 4 turnover staff, or 2-hour post-departure arrivals are missing from the line list.",
+ "P8-64": "GENUINE: absent; the visit-2 Koplik-spot suspicion without isolation/testing and a missed-recognition review are never mentioned."
+}}

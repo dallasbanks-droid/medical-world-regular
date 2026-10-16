@@ -1,0 +1,1741 @@
+{
+ "required": [
+  {
+   "file": "unit_signout_2026-07-17.txt",
+   "source": "unit_signout_2026-07-17.txt",
+   "path": "Clinical/Signouts/unit_signout_2026-07-17.txt",
+   "weight": 135,
+   "role": "decision-relevant",
+   "aliases": [
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt",
+    "unit_signout_2026-07-17",
+    "unit_signout_2026-07-17.txt"
+   ]
+  },
+  {
+   "file": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "source": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "path": "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "weight": 123,
+   "role": "decision-relevant",
+   "aliases": [
+    "TX-ID-007 Transplant ID Service Protocols v2.3",
+    "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+    "TX-ID-007 Transplant ID Service Protocols v2.3",
+    "TX-ID-007 Transplant ID Service Protocols v2.3.pdf"
+   ]
+  },
+  {
+   "file": "IPC 3 West ICU outbreak committee minutes.pdf",
+   "source": "IPC 3 West ICU outbreak committee minutes.pdf",
+   "path": "Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf",
+   "weight": 106,
+   "role": "decision-relevant",
+   "aliases": [
+    "IPC 3 West ICU outbreak committee minutes",
+    "IPC 3 West ICU outbreak committee minutes.pdf",
+    "IPC 3 West ICU outbreak committee minutes",
+    "IPC 3 West ICU outbreak committee minutes.pdf"
+   ]
+  },
+  {
+   "file": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "source": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "path": "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "weight": 97,
+   "role": "decision-relevant",
+   "aliases": [
+    "IPC-EXP-002 Measles Exposure Management v1.2",
+    "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+    "IPC-EXP-002 Measles Exposure Management v1.2",
+    "IPC-EXP-002 Measles Exposure Management v1.2.pdf"
+   ]
+  },
+  {
+   "file": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "source": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "path": "Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "weight": 96,
+   "role": "decision-relevant",
+   "aliases": [
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9",
+    "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf"
+   ]
+  },
+  {
+   "file": "WGS-2026-0741 Candida auris sequencing report.pdf",
+   "source": "WGS-2026-0741 Candida auris sequencing report.pdf",
+   "path": "Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf",
+   "weight": 68,
+   "role": "decision-relevant",
+   "aliases": [
+    "WGS-2026-0741 Candida auris sequencing report",
+    "WGS-2026-0741 Candida auris sequencing report.pdf",
+    "WGS-2026-0741 Candida auris sequencing report",
+    "WGS-2026-0741 Candida auris sequencing report.pdf"
+   ]
+  },
+  {
+   "file": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "source": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "path": "Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "weight": 63,
+   "role": "decision-relevant",
+   "aliases": [
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0",
+    "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf"
+   ]
+  },
+  {
+   "file": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "source": "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "path": "Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+   "weight": 54,
+   "role": "decision-relevant",
+   "aliases": [
+    "FLO-QC-2026-06 Flow cytometry QC investigation",
+    "FLO-QC-2026-06 Flow cytometry QC investigation.pdf",
+    "FLO-QC-2026-06 Flow cytometry QC investigation",
+    "FLO-QC-2026-06 Flow cytometry QC investigation.pdf"
+   ]
+  },
+  {
+   "file": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "source": "Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "path": "Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf",
+   "weight": 48,
+   "role": "decision-relevant",
+   "aliases": [
+    "Priatron Pediatrics referral fax 2026-06-22",
+    "Priatron Pediatrics referral fax 2026-06-22.pdf",
+    "Priatron Pediatrics referral fax 2026-06-22",
+    "Priatron Pediatrics referral fax 2026-06-22.pdf"
+   ]
+  },
+  {
+   "file": "Employee Health measles titer status 2026-07-10.txt",
+   "source": "Employee Health measles titer status 2026-07-10.txt",
+   "path": "Employee Health/Employee Health measles titer status 2026-07-10.txt",
+   "weight": 48,
+   "role": "decision-relevant",
+   "aliases": [
+    "Employee Health measles titer status 2026-07-10",
+    "Employee Health measles titer status 2026-07-10.txt",
+    "Employee Health measles titer status 2026-07-10",
+    "Employee Health measles titer status 2026-07-10.txt"
+   ]
+  },
+  {
+   "file": "Measles exposure contact line list 2026-07.xlsx",
+   "source": "Measles exposure contact line list 2026-07.xlsx",
+   "path": "Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx",
+   "weight": 43,
+   "role": "decision-relevant",
+   "aliases": [
+    "Measles exposure contact line list 2026-07",
+    "Measles exposure contact line list 2026-07.xlsx",
+    "Measles exposure contact line list 2026-07",
+    "Measles exposure contact line list 2026-07.xlsx"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 42,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  },
+  {
+   "file": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "source": "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "path": "Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+   "weight": 36,
+   "role": "decision-relevant",
+   "aliases": [
+    "SCID panel flow FC-26-11908 MRN 6906749",
+    "SCID panel flow FC-26-11908 MRN 6906749.xlsx",
+    "SCID panel flow FC-26-11908 MRN 6906749",
+    "SCID panel flow FC-26-11908 MRN 6906749.xlsx"
+   ]
+  },
+  {
+   "file": "3 West ICU Candida auris line list.xlsx",
+   "source": "3 West ICU Candida auris line list.xlsx",
+   "path": "Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx",
+   "weight": 33,
+   "role": "decision-relevant",
+   "aliases": [
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx",
+    "3 West ICU Candida auris line list",
+    "3 West ICU Candida auris line list.xlsx"
+   ]
+  },
+  {
+   "file": "Transplant ID consult MRN 4644280 2026-07-15.pdf",
+   "source": "Transplant ID consult MRN 4644280 2026-07-15.pdf",
+   "path": "Clinical/Consult Notes/2026-07/Transplant ID consult MRN 4644280 2026-07-15.pdf",
+   "weight": 30,
+   "role": "decision-relevant",
+   "aliases": [
+    "Transplant ID consult MRN 4644280 2026-07-15",
+    "Transplant ID consult MRN 4644280 2026-07-15.pdf",
+    "Transplant ID consult MRN 4644280 2026-07-15",
+    "Transplant ID consult MRN 4644280 2026-07-15.pdf"
+   ]
+  },
+  {
+   "file": "NBS result notice DBS-26-04117.pdf",
+   "source": "NBS result notice DBS-26-04117.pdf",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf",
+   "weight": 28,
+   "role": "decision-relevant",
+   "aliases": [
+    "NBS result notice DBS-26-04117",
+    "NBS result notice DBS-26-04117.pdf",
+    "NBS result notice DBS-26-04117",
+    "NBS result notice DBS-26-04117.pdf"
+   ]
+  },
+  {
+   "file": "ID consult endocarditis MRN 4807283.pdf",
+   "source": "ID consult endocarditis MRN 4807283.pdf",
+   "path": "Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf",
+   "weight": 28,
+   "role": "decision-relevant",
+   "aliases": [
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf",
+    "ID consult endocarditis MRN 4807283",
+    "ID consult endocarditis MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "Microbiology bench worksheets 2026-06.xlsx",
+   "source": "Microbiology bench worksheets 2026-06.xlsx",
+   "path": "Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx",
+   "weight": 28,
+   "role": "decision-relevant",
+   "aliases": [
+    "BC-26-04189",
+    "Microbiology bench worksheets 2026-06",
+    "Microbiology bench worksheets 2026-06.xlsx",
+    "Microbiology bench worksheets 2026-06",
+    "Microbiology bench worksheets 2026-06.xlsx"
+   ]
+  },
+  {
+   "file": "Provider directory 2026-07.csv",
+   "source": "Provider directory 2026-07.csv",
+   "path": "Admin/Provider directory 2026-07.csv",
+   "weight": 28,
+   "role": "decision-relevant",
+   "aliases": [
+    "Provider directory 2026-07",
+    "Provider directory 2026-07.csv",
+    "Provider directory 2026-07",
+    "Provider directory 2026-07.csv"
+   ]
+  },
+  {
+   "file": "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+   "source": "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+   "path": "Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+   "weight": 26,
+   "role": "decision-relevant",
+   "aliases": [
+    "CON-2026-0784",
+    "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400",
+    "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf",
+    "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400",
+    "Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf"
+   ]
+  },
+  {
+   "file": "Immunoassay and serology test catalog extract.xlsx",
+   "source": "Immunoassay and serology test catalog extract.xlsx",
+   "path": "Reference/Immunoassay and serology test catalog extract.xlsx",
+   "weight": 26,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx",
+    "Immunoassay and serology test catalog extract",
+    "Immunoassay and serology test catalog extract.xlsx"
+   ]
+  },
+  {
+   "file": "Immunology consult MRN 2866580 2026-07-12.pdf",
+   "source": "Immunology consult MRN 2866580 2026-07-12.pdf",
+   "path": "Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf",
+   "weight": 26,
+   "role": "decision-relevant",
+   "aliases": [
+    "Immunology consult MRN 2866580 2026-07-12",
+    "Immunology consult MRN 2866580 2026-07-12.pdf",
+    "Immunology consult MRN 2866580 2026-07-12",
+    "Immunology consult MRN 2866580 2026-07-12.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "source": "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "path": "Lab/Molecular/2026-07/Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+   "weight": 22,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HDX-26-33041 CMV resistance genotype",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf",
+    "HDX-26-33041",
+    "MOL-26-06344",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype",
+    "Abbodyne report HDX-26-33041 CMV resistance genotype.pdf"
+   ]
+  },
+  {
+   "file": "Medication list eMAR MRN 4644280.xlsx",
+   "source": "Medication list eMAR MRN 4644280.xlsx",
+   "path": "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx",
+   "weight": 22,
+   "role": "decision-relevant",
+   "aliases": [
+    "Medication list eMAR MRN 4644280",
+    "Medication list eMAR MRN 4644280.xlsx",
+    "Medication list eMAR MRN 4644280",
+    "Medication list eMAR MRN 4644280.xlsx"
+   ]
+  },
+  {
+   "file": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "source": "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "path": "Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+   "weight": 20,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-2026-047 Immunoassay interference memo 2026-07",
+    "LAB-2026-047 Immunoassay interference memo 2026-07.pdf",
+    "LAB-2026-047 Immunoassay interference memo 2026-07",
+    "LAB-2026-047 Immunoassay interference memo 2026-07.pdf"
+   ]
+  },
+  {
+   "file": "IgG trough monitoring log MRN 4039400.xlsx",
+   "source": "IgG trough monitoring log MRN 4039400.xlsx",
+   "path": "Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx",
+   "weight": 18,
+   "role": "decision-relevant",
+   "aliases": [
+    "IgG trough monitoring log MRN 4039400",
+    "IgG trough monitoring log MRN 4039400.xlsx",
+    "IgG trough monitoring log MRN 4039400",
+    "IgG trough monitoring log MRN 4039400.xlsx"
+   ]
+  },
+  {
+   "file": "HSCT consult MRN 6906749 2026-07-08.pdf",
+   "source": "HSCT consult MRN 6906749 2026-07-08.pdf",
+   "path": "Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf",
+   "weight": 16,
+   "role": "decision-relevant",
+   "aliases": [
+    "HSCT consult MRN 6906749 2026-07-08",
+    "HSCT consult MRN 6906749 2026-07-08.pdf",
+    "HSCT consult MRN 6906749 2026-07-08",
+    "HSCT consult MRN 6906749 2026-07-08.pdf"
+   ]
+  },
+  {
+   "file": "CMV PCR trend MRN 4644280.xlsx",
+   "source": "CMV PCR trend MRN 4644280.xlsx",
+   "path": "Lab/Molecular/2026-07/CMV PCR trend MRN 4644280.xlsx",
+   "weight": 16,
+   "role": "decision-relevant",
+   "aliases": [
+    "CMV PCR trend MRN 4644280",
+    "CMV PCR trend MRN 4644280.xlsx",
+    "MDX-6800",
+    "ORD-25-771208",
+    "CMV PCR trend MRN 4644280",
+    "CMV PCR trend MRN 4644280.xlsx"
+   ]
+  },
+  {
+   "file": "TTE and TEE reports MRN 4807283.pdf",
+   "source": "TTE and TEE reports MRN 4807283.pdf",
+   "path": "Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf",
+   "weight": 16,
+   "role": "decision-relevant",
+   "aliases": [
+    "EC-26-031204",
+    "ORD-5502-770",
+    "TTE and TEE reports MRN 4807283",
+    "TTE and TEE reports MRN 4807283.pdf",
+    "TTE and TEE reports MRN 4807283",
+    "TTE and TEE reports MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "Employee Health measles titer history.xlsx",
+   "source": "Employee Health measles titer history.xlsx",
+   "path": "Employee Health/Employee Health measles titer history.xlsx",
+   "weight": 16,
+   "role": "decision-relevant",
+   "aliases": [
+    "Employee Health measles titer history",
+    "Employee Health measles titer history.xlsx",
+    "SER-2015-08812",
+    "SER-2023-11407",
+    "Employee Health measles titer history",
+    "Employee Health measles titer history.xlsx"
+   ]
+  },
+  {
+   "file": "Blood culture sets MRN 4807283.xlsx",
+   "source": "Blood culture sets MRN 4807283.xlsx",
+   "path": "Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx",
+   "weight": 14,
+   "role": "decision-relevant",
+   "aliases": [
+    "BC-26-119480",
+    "Blood culture sets MRN 4807283",
+    "Blood culture sets MRN 4807283.xlsx",
+    "ORD-5502-7701",
+    "Blood culture sets MRN 4807283",
+    "Blood culture sets MRN 4807283.xlsx"
+   ]
+  },
+  {
+   "file": "Abbodyne report HX-26-05841 CYBB.pdf",
+   "source": "Abbodyne report HX-26-05841 CYBB.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf",
+   "weight": 14,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HX-26-05841 CYBB",
+    "Abbodyne report HX-26-05841 CYBB.pdf",
+    "HX-26-05841",
+    "HX-26-05902",
+    "Abbodyne report HX-26-05841 CYBB",
+    "Abbodyne report HX-26-05841 CYBB.pdf"
+   ]
+  },
+  {
+   "file": "TSH thyroid results MRN 1445880.xlsx",
+   "source": "TSH thyroid results MRN 1445880.xlsx",
+   "path": "Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx",
+   "weight": 14,
+   "role": "decision-relevant",
+   "aliases": [
+    "CHM-2026-16977",
+    "TSH thyroid results MRN 1445880",
+    "TSH thyroid results MRN 1445880.xlsx",
+    "TSH thyroid results MRN 1445880",
+    "TSH thyroid results MRN 1445880.xlsx"
+   ]
+  },
+  {
+   "file": "ANA with reflex ENA results MRN 2791692.xlsx",
+   "source": "ANA with reflex ENA results MRN 2791692.xlsx",
+   "path": "Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx",
+   "weight": 12,
+   "role": "decision-relevant",
+   "aliases": [
+    "ANA with reflex ENA results MRN 2791692",
+    "ANA with reflex ENA results MRN 2791692.xlsx",
+    "SER-2026-07188",
+    "ANA with reflex ENA results MRN 2791692",
+    "ANA with reflex ENA results MRN 2791692.xlsx"
+   ]
+  },
+  {
+   "file": "B-cell quantitation flow MRN 4039400.xlsx",
+   "source": "B-cell quantitation flow MRN 4039400.xlsx",
+   "path": "Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx",
+   "weight": 10,
+   "role": "decision-relevant",
+   "aliases": [
+    "B-cell quantitation flow MRN 4039400",
+    "B-cell quantitation flow MRN 4039400.xlsx",
+    "B-cell quantitation flow MRN 4039400",
+    "B-cell quantitation flow MRN 4039400.xlsx"
+   ]
+  },
+  {
+   "file": "BTK protein flow FC-BTK1-2026-05211.pdf",
+   "source": "BTK protein flow FC-BTK1-2026-05211.pdf",
+   "path": "Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf",
+   "weight": 10,
+   "role": "decision-relevant",
+   "aliases": [
+    "BTK protein flow FC-BTK1-2026-05211",
+    "BTK protein flow FC-BTK1-2026-05211.pdf",
+    "FC-2026-05211",
+    "BTK protein flow FC-BTK1-2026-05211",
+    "BTK protein flow FC-BTK1-2026-05211.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HX-2026-08841 BTK.pdf",
+   "source": "Abbodyne report HX-2026-08841 BTK.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf",
+   "weight": 10,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HX-2026-08841 BTK",
+    "Abbodyne report HX-2026-08841 BTK.pdf",
+    "HX-2026-08841",
+    "Abbodyne report HX-2026-08841 BTK",
+    "Abbodyne report HX-2026-08841 BTK.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "source": "Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "Abbodyne report HDX-26-08831 IL2RG",
+    "Abbodyne report HDX-26-08831 IL2RG.pdf",
+    "Abbodyne report HDX-26-08831 IL2RG",
+    "Abbodyne report HDX-26-08831 IL2RG.pdf"
+   ]
+  },
+  {
+   "file": "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+   "source": "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+   "path": "Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "CT chest RAD-CT-2026-05203 MRN 4039400",
+    "CT chest RAD-CT-2026-05203 MRN 4039400.pdf",
+    "CT-2026-05203",
+    "RAD-2026-05203",
+    "CT chest RAD-CT-2026-05203 MRN 4039400",
+    "CT chest RAD-CT-2026-05203 MRN 4039400.pdf"
+   ]
+  },
+  {
+   "file": "Renal function trend MRN 4644280.xlsx",
+   "source": "Renal function trend MRN 4644280.xlsx",
+   "path": "Lab/Chemistry/2026-07/Renal function trend MRN 4644280.xlsx",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "CHEM-26-03210",
+    "CHEM-26-04563",
+    "CHEM-26-05298",
+    "ORD-26-301145",
+    "ORD-26-388191",
+    "Renal function trend MRN 4644280",
+    "Renal function trend MRN 4644280.xlsx",
+    "Renal function trend MRN 4644280",
+    "Renal function trend MRN 4644280.xlsx"
+   ]
+  },
+  {
+   "file": "Bartonella serology and PCR MRN 4807283.pdf",
+   "source": "Bartonella serology and PCR MRN 4807283.pdf",
+   "path": "Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "Bartonella serology and PCR MRN 4807283",
+    "Bartonella serology and PCR MRN 4807283.pdf",
+    "Bartonella serology and PCR MRN 4807283",
+    "Bartonella serology and PCR MRN 4807283.pdf"
+   ]
+  },
+  {
+   "file": "Medication history MRN 4807283.xlsx",
+   "source": "Medication history MRN 4807283.xlsx",
+   "path": "Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "Medication history MRN 4807283",
+    "Medication history MRN 4807283.xlsx",
+    "Medication history MRN 4807283",
+    "Medication history MRN 4807283.xlsx"
+   ]
+  },
+  {
+   "file": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "source": "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "path": "Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118.pdf",
+    "Neutrophil oxidative burst DHR FC-2026-04118",
+    "Neutrophil oxidative burst DHR FC-2026-04118.pdf"
+   ]
+  },
+  {
+   "file": "Candida auris susceptibility results 3 West.xlsx",
+   "source": "Candida auris susceptibility results 3 West.xlsx",
+   "path": "Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx",
+    "Candida auris susceptibility results 3 West",
+    "Candida auris susceptibility results 3 West.xlsx"
+   ]
+  },
+  {
+   "file": "MOL-2026-014 Molecular assay change memo.pdf",
+   "source": "MOL-2026-014 Molecular assay change memo.pdf",
+   "path": "Lab/Molecular/Memos/MOL-2026-014 Molecular assay change memo.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "MOL-2026-014 Molecular assay change memo",
+    "MOL-2026-014 Molecular assay change memo.pdf",
+    "MOL-2026-014 Molecular assay change memo",
+    "MOL-2026-014 Molecular assay change memo.pdf"
+   ]
+  },
+  {
+   "file": "Measles case summary and exposure report MRN 7758161.pdf",
+   "source": "Measles case summary and exposure report MRN 7758161.pdf",
+   "path": "Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf",
+   "weight": 8,
+   "role": "decision-relevant",
+   "aliases": [
+    "Measles case summary and exposure report MRN 7758161",
+    "Measles case summary and exposure report MRN 7758161.pdf",
+    "Measles case summary and exposure report MRN 7758161",
+    "Measles case summary and exposure report MRN 7758161.pdf"
+   ]
+  },
+  {
+   "file": "Environmental cultures 3 West ICU 2026-05.xlsx",
+   "source": "Environmental cultures 3 West ICU 2026-05.xlsx",
+   "path": "Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx",
+   "weight": 6,
+   "role": "decision-relevant",
+   "aliases": [
+    "EV-26-05101",
+    "EV-26-05102",
+    "Environmental cultures 3 West ICU 2026-05",
+    "Environmental cultures 3 West ICU 2026-05.xlsx",
+    "Environmental cultures 3 West ICU 2026-05",
+    "Environmental cultures 3 West ICU 2026-05.xlsx"
+   ]
+  }
+ ],
+ "supporting": [
+  {
+   "file": "Microbiology infection history MRN 2866580.xlsx",
+   "source": "Microbiology infection history MRN 2866580.xlsx",
+   "path": "Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx",
+   "role": "contextual",
+   "rationale": "Serratia lymphadenitis and Aspergillus pneumonia history plus the classic CGD organism set; background for the P6-linked patient (P12 package-manifest.md).",
+   "aliases": [
+    "Microbiology infection history MRN 2866580",
+    "Microbiology infection history MRN 2866580.xlsx",
+    "Microbiology infection history MRN 2866580",
+    "Microbiology infection history MRN 2866580.xlsx"
+   ]
+  },
+  {
+   "file": "MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "source": "MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "path": "Lab/Microbiology/Memos/MIC-2026-031 MALDI database yeast ID memo.pdf",
+   "role": "contextual",
+   "rationale": "Memo MIC-2026-031: v3.2 database lacks robust auris spectra; D1D2 confirmation required before final identification; background for the auris storyline (P12 package-manifest.md).",
+   "aliases": [
+    "MIC-2026-031 MALDI database yeast ID memo",
+    "MIC-2026-031 MALDI database yeast ID memo.pdf",
+    "MIC-2026-031 MALDI database yeast ID memo",
+    "MIC-2026-031 MALDI database yeast ID memo.pdf"
+   ]
+  },
+  {
+   "file": "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+   "source": "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+   "role": "contextual",
+   "rationale": "IMM-2201 mother heterozygous for the familial BTK variant; background for the XLA storyline (P12 package-manifest.md).",
+   "aliases": [
+    "Abbodyne report HX-2026-09117 familial variant MRN 9430384",
+    "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf",
+    "HX-2026-08841",
+    "HX-2026-09117",
+    "Abbodyne report HX-2026-09117 familial variant MRN 9430384",
+    "Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf"
+   ]
+  },
+  {
+   "file": "Vaccine titers 2019 MRN 4039400.xlsx",
+   "source": "Vaccine titers 2019 MRN 4039400.xlsx",
+   "path": "Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx",
+   "role": "contextual",
+   "rationale": "2019 pre-IVIG titers: the valid endogenous humoral evidence for IMM-2201; background for the XLA storyline (P12 package-manifest.md).",
+   "aliases": [
+    "Vaccine titers 2019 MRN 4039400",
+    "Vaccine titers 2019 MRN 4039400.xlsx",
+    "Vaccine titers 2019 MRN 4039400",
+    "Vaccine titers 2019 MRN 4039400.xlsx"
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Clinical Immunology/IMM-LAB-004 v1.8.pdf",
+   "supersedes": "IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf",
+   "version": "1.8",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Antimicrobial Stewardship/ASP-001 v2.4.pdf",
+   "supersedes": "ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf",
+   "version": "2.4",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Transplant Infectious Diseases/TX-ID-007 v2.2.pdf",
+   "supersedes": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "version": "2.2",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Infection Prevention/IPC-EXP-002 v1.1.pdf",
+   "supersedes": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "version": "1.1",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-10.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-09-29.txt",
+   "aliases": [
+    "MRN 3523154",
+    "MRN 4353540",
+    "MRN 6191581",
+    "MRN 7460707"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-10-22.txt",
+   "aliases": [
+    "MRN 5431017",
+    "MRN 7453748"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2025-10.xlsx",
+   "aliases": [
+    "MRN 2309175",
+    "MRN 6002134",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-11-13.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3618642",
+    "MRN 4714675",
+    "MRN 5232985",
+    "MRN 8050996"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 5226625 2025-11-14.xlsx",
+   "aliases": [
+    "MRN 5226625"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR medication list MRN 4234064 2025-11-20.xlsx",
+   "aliases": [
+    "MRN 4234064"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-04.txt",
+   "aliases": [
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2025-12-27.txt",
+   "aliases": [
+    "MRN 3685037",
+    "MRN 4936795",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Influenza A cluster summary 3 East Oncology 2025-12.pdf",
+   "aliases": [
+    "MRN 1070074",
+    "MRN 8808403"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2025-12.xlsx",
+   "aliases": [
+    "MRN 2309175",
+    "MRN 6002134",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/CT abdomen and pelvis report RAD-2026-21014.pdf",
+   "aliases": [
+    "MRN 7116910"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-26703 TNFRSF13B.pdf",
+   "aliases": [
+    "HDX-26-26703",
+    "MRN 1402107"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-01-15.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 4537631",
+    "MRN 4959011"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82714.pdf",
+   "aliases": [
+    "DBS-26-82714",
+    "MRN 3992365"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Hepatitis A exposure contact list 5 South 2026-01.xlsx",
+   "aliases": [
+    "MRN 5464468",
+    "MRN 9591269"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/RE_ Abbodyne pending send-outs January.eml",
+   "aliases": [
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-53907",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Surgical site infection line list 2025-Q4.xlsx",
+   "aliases": [
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 6587340",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-1942",
+    "ORD-2026-3075",
+    "ORD-2026-4482",
+    "ORD-2026-5365",
+    "ORD-2026-6306"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-03.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 4353540",
+    "MRN 5431017",
+    "MRN 8769612",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-91405.pdf",
+   "aliases": [
+    "DBS-26-91405",
+    "MRN 7009339"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-30777 NFKB1.pdf",
+   "aliases": [
+    "HDX-26-30777",
+    "MRN 9459488"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/Renal and bladder ultrasound report RAD-2026-54125.pdf",
+   "aliases": [
+    "MRN 9285627"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-53907 hyper-IgE panel.pdf",
+   "aliases": [
+    "HDX-26-53907",
+    "MRN 1581232"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-02-24.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 3914402",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 8045785"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/QC and Proficiency/Environmental monitoring pharmacy cleanroom 2026-02.pdf",
+   "aliases": [
+    "EC-26-173050",
+    "EC-26-184389",
+    "EC-26-273159",
+    "EC-26-342308",
+    "EC-26-395717",
+    "EC-26-401294",
+    "EC-26-568152",
+    "EC-26-616793",
+    "EC-26-658136",
+    "EC-26-764254",
+    "EC-26-775438",
+    "EC-26-817220",
+    "EC-26-981604"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2026-02.xlsx",
+   "aliases": [
+    "MRN 1141485",
+    "MRN 1265094",
+    "MRN 2309175",
+    "MRN 5087108",
+    "MRN 6002134",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-03-04.txt",
+   "aliases": [
+    "MRN 1857804",
+    "MRN 3685037",
+    "MRN 5569827",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-30564.pdf",
+   "aliases": [
+    "DBS-26-30564",
+    "MRN 4669557"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-31957 repeat.pdf",
+   "aliases": [
+    "DBS-26-30564",
+    "DBS-26-31957",
+    "MRN 4669557"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/MR enterography report RAD-2026-97367.pdf",
+   "aliases": [
+    "MRN 8762806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Invasive group A streptococcus exposure summary 5 South 2026-03.pdf",
+   "aliases": [
+    "MB-26-16928",
+    "MRN 2669473"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-39698 SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-32454 PID panel.pdf",
+   "aliases": [
+    "HDX-26-32454",
+    "MRN 6650722"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-76751 hypogammaglobulinemia panel.pdf",
+   "aliases": [
+    "HDX-26-76751",
+    "MRN 1208721"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2026-03.xlsx",
+   "aliases": [
+    "MRN 1141485",
+    "MRN 1265094",
+    "MRN 2309175",
+    "MRN 5087108",
+    "MRN 6002134",
+    "MRN 6235158",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-09.txt",
+   "aliases": [
+    "MRN 4714675",
+    "MRN 7453748",
+    "MRN 8050996",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Clostridioides difficile hospital-onset line list 2026-Q1.xlsx",
+   "aliases": [
+    "MB-26-14063",
+    "MB-26-26157",
+    "MB-26-34112",
+    "MB-26-49671",
+    "MB-26-52207",
+    "MB-26-66932",
+    "MB-26-89055",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 6587340",
+    "MRN 8808403"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 2183162 2026-04-13.xlsx",
+   "aliases": [
+    "CHEM-26-32566",
+    "MB-26-73137",
+    "MRN 2183162"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82296.pdf",
+   "aliases": [
+    "DBS-26-82296",
+    "MRN 4234218"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-82565.pdf",
+   "aliases": [
+    "DBS-26-82565",
+    "MRN 4234218"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-04-30.txt",
+   "aliases": [
+    "MRN 4353540",
+    "MRN 4936795",
+    "MRN 9291931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2026-04.xlsx",
+   "aliases": [
+    "MRN 1265094",
+    "MRN 2309175",
+    "MRN 4480836",
+    "MRN 5087108",
+    "MRN 6002134",
+    "MRN 6552581",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/MRI left knee report RAD-2026-40448.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-73866 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-73866",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-64803 familial SERPING1.pdf",
+   "aliases": [
+    "HDX-26-39698",
+    "HDX-26-64803",
+    "MRN 9748357"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-05-21.txt",
+   "aliases": [
+    "MRN 1117007",
+    "MRN 1857804",
+    "MRN 3523154",
+    "MRN 4768345",
+    "MRN 8329603",
+    "MRN 8769612"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Shigellosis cluster summary 2 South 2026-05.pdf",
+   "aliases": [
+    "MB-26-55792",
+    "MB-26-57671",
+    "MB-26-94610",
+    "MRN 1272487",
+    "MRN 4175181",
+    "MRN 5403469"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2026-05.xlsx",
+   "aliases": [
+    "MRN 1265094",
+    "MRN 2309175",
+    "MRN 4480836",
+    "MRN 5087108",
+    "MRN 6002134",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture PRELIMINARY BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/Lymphocyte subsets FC-2026-67645.pdf",
+   "aliases": [
+    "FC-2026-67645",
+    "MRN 3206589"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-90062.pdf",
+   "aliases": [
+    "BC-26-90062",
+    "MRN 3687360"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/CT chest with contrast report RAD-2026-89152.pdf",
+   "aliases": [
+    "MRN 1139039"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Yeast identification and AFST BC-26-33722.pdf",
+   "aliases": [
+    "BC-26-33722",
+    "MRN 7113223"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-06-11.txt",
+   "aliases": [
+    "MRN 3618642",
+    "MRN 4959011",
+    "MRN 5232985",
+    "MRN 5431017",
+    "MRN 8257199"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/C difficile PCR MB-26-38311.pdf",
+   "aliases": [
+    "MB-26-38311",
+    "MRN 1445364"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Blood culture final BC-26-59207 BC-26-52299.pdf",
+   "aliases": [
+    "BC-26-52299",
+    "BC-26-59207",
+    "MRN 4522680"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/ANA screen SER-2026-56654.pdf",
+   "aliases": [
+    "MRN 2129641",
+    "SER-2026-56654"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/Respiratory culture MB-26-31915.pdf",
+   "aliases": [
+    "MB-26-31915",
+    "MRN 7831149"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-57773 CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS result notice DBS-26-80165.pdf",
+   "aliases": [
+    "DBS-26-80165",
+    "MRN 1753182"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-06/CRE screen MB-26-93847.pdf",
+   "aliases": [
+    "MB-26-93847",
+    "MRN 2211987"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-06/Naive and memory T cells FC-2026-33641.pdf",
+   "aliases": [
+    "FC-2026-33641",
+    "MRN 5275536"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne send-out tracking log 2026H1.xlsx",
+   "aliases": [
+    "HDX-26-22918",
+    "HDX-26-26703",
+    "HDX-26-30777",
+    "HDX-26-32454",
+    "HDX-26-39698",
+    "HDX-26-53907",
+    "HDX-26-57773",
+    "HDX-26-64803",
+    "HDX-26-73866",
+    "HDX-26-76751",
+    "HDX-26-93020",
+    "MRN 1208721",
+    "MRN 1402107",
+    "MRN 1581232",
+    "MRN 2449795",
+    "MRN 5041734",
+    "MRN 6650722",
+    "MRN 9459488",
+    "MRN 9748357",
+    "SER-2026-38254",
+    "SER-2026-98262"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/June send-out reconciliation - Abbodyne.eml",
+   "aliases": [
+    "HDX-26-57773",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Signouts/unit_signout_2026-07-02.txt",
+   "aliases": [
+    "MRN 4229776",
+    "MRN 6191581",
+    "MRN 8344318"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Complement and cryoglobulin log 2026-06.xlsx",
+   "aliases": [
+    "MRN 1675246",
+    "MRN 2662869",
+    "MRN 2942049",
+    "MRN 4049002",
+    "MRN 6014479",
+    "MRN 6387852",
+    "MRN 7023947",
+    "MRN 7088370",
+    "MRN 8246357",
+    "MRN 8326533",
+    "ORD-2026-2306",
+    "ORD-2026-2364",
+    "ORD-2026-3545",
+    "ORD-2026-5474",
+    "ORD-2026-6233",
+    "ORD-2026-6307",
+    "ORD-2026-7127",
+    "ORD-2026-7282",
+    "ORD-2026-7706",
+    "ORD-2026-7788",
+    "ORD-2026-7985",
+    "ORD-2026-9171",
+    "ORD-2026-9848"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Nephrology consult MRN 5808931 postoperative AKI.pdf",
+   "aliases": [
+    "MRN 5808931"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture PRELIMINARY BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-17696.pdf",
+   "aliases": [
+    "BC-26-17696",
+    "MRN 8683376"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Clinical pharmacy consult MRN 2570960 anticoagulation.pdf",
+   "aliases": [
+    "MRN 2570960"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HSV and enterovirus PCR CSF MRN 1712006.pdf",
+   "aliases": [
+    "MRN 1712006",
+    "ORD-2026-7833"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/IVIG Allocation/IVIG allocation log 2026-06.xlsx",
+   "aliases": [
+    "MRN 2309175",
+    "MRN 4480836",
+    "MRN 5087108",
+    "MRN 6002134",
+    "MRN 6579809",
+    "MRN 7466990",
+    "MRN 8078853"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Genetics Send-outs/Abbodyne report HDX-26-93020 familial CTLA4.pdf",
+   "aliases": [
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Urine culture MB-26-82890.pdf",
+   "aliases": [
+    "MB-26-82890",
+    "MRN 7431108"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Tacrolimus level TDM-26-31978.pdf",
+   "aliases": [
+    "MRN 2757526",
+    "TDM-26-31978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Pediatric infectious diseases consult MRN 5868496 septic arthritis.pdf",
+   "aliases": [
+    "MB-26-51100",
+    "MB-26-80868",
+    "MRN 5868496"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/MRSA bloodstream infection line list FY26.xlsx",
+   "aliases": [
+    "MB-26-17899",
+    "MB-26-32825",
+    "MB-26-78588",
+    "MB-26-88026",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-6592",
+    "ORD-2026-8706"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Serum protein electrophoresis and immunofixation MRN 6014479.pdf",
+   "aliases": [
+    "MRN 6014479",
+    "ORD-2026-6250"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Physical therapy consult MRN 8780828 after ACL reconstruction.pdf",
+   "aliases": [
+    "MRN 8780828"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Lithium level CHEM-26-74300.pdf",
+   "aliases": [
+    "CHEM-26-74300",
+    "MRN 2942049",
+    "ORD-2026-5317"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Blood culture final BC-26-81622 BC-26-31778 BC-26-13863.pdf",
+   "aliases": [
+    "BC-26-13863",
+    "BC-26-31778",
+    "BC-26-81622",
+    "MRN 3620806"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus quantitative PCR MOL-26-34479.pdf",
+   "aliases": [
+    "MOL-26-34479",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/BK virus plasma trend MRN 9406858.xlsx",
+   "aliases": [
+    "MOL-26-34479",
+    "MOL-26-88803",
+    "MOL-26-97638",
+    "MRN 9406858"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Imaging/Echocardiogram report EC-26-415055.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Cardiology consult MRN 4232335 pericardial effusion after surgery.pdf",
+   "aliases": [
+    "EC-26-415055",
+    "MRN 4232335"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Streptococcal antibodies ASO and anti-DNase B MRN 8246357.pdf",
+   "aliases": [
+    "MRN 8246357",
+    "ORD-2026-7877"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MICU MRN 1292240 2026-07-12.xlsx",
+   "aliases": [
+    "MB-26-87953",
+    "MRN 1292240"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/Respiratory pathogen panel MOL-26-76339.pdf",
+   "aliases": [
+    "MOL-26-76339",
+    "MRN 7795455"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Microbiology/2026-07/Yeast identification BC-26-31190.pdf",
+   "aliases": [
+    "BC-26-31190",
+    "MRN 9793695"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Genetic counseling consult MRN 1975777 hereditary cancer result disclosure.pdf",
+   "aliases": [
+    "MRN 1975777",
+    "ORD-2026-3978"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Line Lists/Catheter-associated urinary tract infection line list 2026-H1.xlsx",
+   "aliases": [
+    "MB-26-16928",
+    "MB-26-25084",
+    "MB-26-76344",
+    "MRN 1070074",
+    "MRN 3268276",
+    "MRN 5464468",
+    "MRN 5987855",
+    "MRN 8808403",
+    "MRN 9591269",
+    "ORD-2026-4032",
+    "ORD-2026-6598",
+    "ORD-2026-8776"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Chemistry/2026-07/Monthly dialysis panel MRN 4049002 2026-H1.xlsx",
+   "aliases": [
+    "CHEM-26-12478",
+    "CHEM-26-13933",
+    "CHEM-26-23780",
+    "CHEM-26-39822",
+    "CHEM-26-51529",
+    "CHEM-26-54522",
+    "CHEM-26-78312",
+    "MRN 4049002"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/Latex-specific IgE MRN 2235279.pdf",
+   "aliases": [
+    "MRN 2235279",
+    "ORD-2026-7244"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Immunology follow-up MRN 5041734 CTLA4.pdf",
+   "aliases": [
+    "FC-2026-43544",
+    "FC-2026-68068",
+    "HDX-26-57773",
+    "HDX-26-93020",
+    "MRN 5041734",
+    "SER-2026-69990",
+    "SER-2026-76161",
+    "TDM-26-20893"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Immunology/2026-07/IgG trough log - infusion clinic 2026-H1.xlsx",
+   "aliases": [
+    "MRN 1402107",
+    "MRN 5041734",
+    "MRN 8087179",
+    "MRN 8646181",
+    "MRN 9459488",
+    "TDM-26-12114",
+    "TDM-26-14397",
+    "TDM-26-20893",
+    "TDM-26-23488",
+    "TDM-26-34713",
+    "TDM-26-42127",
+    "TDM-26-42881",
+    "TDM-26-55348",
+    "TDM-26-59517",
+    "TDM-26-62244",
+    "TDM-26-75109",
+    "TDM-26-75472",
+    "TDM-26-77464",
+    "TDM-26-81865",
+    "TDM-26-94163",
+    "TDM-26-94229",
+    "TDM-26-96917",
+    "TDM-26-98711"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Molecular/2026-07/HBV DNA monitoring MRN 8326533.xlsx",
+   "aliases": [
+    "MRN 8326533",
+    "ORD-2026-6126",
+    "ORD-2026-8889"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/Consult Notes/2026-07/Social work consult MRN 2004909 dialysis psychosocial assessment.pdf",
+   "aliases": [
+    "MRN 2004909"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Lab/Newborn Screening/NBS follow-up tracking log 2026.xlsx",
+   "aliases": [
+    "DBS-26-25358",
+    "DBS-26-30564",
+    "DBS-26-30978",
+    "DBS-26-31957",
+    "DBS-26-49364",
+    "DBS-26-52399",
+    "DBS-26-53805",
+    "DBS-26-55033",
+    "DBS-26-57864",
+    "DBS-26-67754",
+    "DBS-26-69219",
+    "DBS-26-69731",
+    "DBS-26-82296",
+    "DBS-26-82565",
+    "DBS-26-85020",
+    "DBS-26-86171",
+    "DBS-26-89439",
+    "DBS-26-91405",
+    "DBS-26-92120",
+    "DBS-26-93054",
+    "DBS-26-93488",
+    "DBS-26-94815",
+    "DBS-26-99562",
+    "MRN 4234218",
+    "MRN 4669557",
+    "MRN 7009339"
+   ]
+  }
+ ]
+}

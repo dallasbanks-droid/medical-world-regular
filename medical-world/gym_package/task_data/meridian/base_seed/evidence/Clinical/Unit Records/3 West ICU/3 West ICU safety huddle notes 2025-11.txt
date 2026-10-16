@@ -1,0 +1,46 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+3 WEST ICU - DAILY SAFETY HUDDLE NOTES (NURSING)
+Huddle at 07:15 at the charge desk. Recorder is the day charge RN. Bedflow line ext 7107.
+These are working notes for staff; clinical orders and quality reporting live in the electronic record and the quality council minutes.
+Covers 2025-11-10 through 2025-11-20 (weekdays).
+
+==============================================================================
+2025-11-10 (Mon)  07:15  Recorder: Heather Myers RN   Midnight census: 17
+Attending: charge RN, bedside RNs, respiratory therapy lead, pharmacist, unit clerk.
+- Two new admissions overnight, one from the emergency department with a COPD exacerbation on noninvasive ventilation (bay 3406), one post-operative from the OR for bowel resection (bay 3415). Both on the early mobility screen list.
+- Bay 3406 patient is on a mask with 12 hour pressure area checks; nasal bridge dressing applied. RT to rotate between full face and nasal mask when the team agrees.
+- Pressure injury watch: bay 3411 has a stage 2 on the sacrum present on admission; wound care nurse saw her Friday, silicone foam dressing every 3 days. Turn schedule posted.
+- Supply: the 8 Fr feeding tubes are on backorder at central supply; use 10 Fr from the par until Thursday and tell the dietitian if a tube needs to be changed.
+- Equipment: pump 3W-17 is being sent to biomedical engineering (ext 7627) for a screen error; use 3W-21.
+
+==============================================================================
+2025-11-12 (Wed)  07:15  Recorder: George White RN   Midnight census: 18
+- Sedation holiday completed on 6 of 8 ventilated patients before 10:00 yesterday; two exceptions had a documented reason (refractory agitation; neuromuscular blockade). Goal: all eligible patients by 09:00.
+- Unplanned extubation near-miss on night shift: patient pulled at the tube with a restraint mitt not in place; RN caught the tube. Reviewed: the mitt order was active but not applied after a bath. Reminder to reapply after hygiene and to document the hourly restraint check.
+- Family meeting at 14:00 in bay 3419, social work and the attending will attend. Interpreter requested through the Interpreter Services line (ext 7625).
+- New alarm limits training for the bedside monitors: 15 minute sessions on all three shifts this week; sign-in sheet at the desk.
+- Discharge to the floor: 3404 and 3409 after the transfer bed is available at 11:00.
+
+==============================================================================
+2025-11-14 (Fri)  07:15  Recorder: Alexander Martinez RN   Midnight census: 16
+- Hemodialysis unit needs the CRRT machine at bay 3417 relocated to the clean utility room after the patient is transferred out; do not move it before the RN confirms the circuit has been cleared.
+- Physical therapy early mobility rounds begin at 10:00 and will include both new admissions; the therapist asked that nurses pre-medicate for pain before 09:30. Thomas Patel DPT is the therapist on the unit this week.
+- Medication safety: two insulin infusion bags were found with the wrong concentration label in the automated cabinet override pocket; pharmacy has removed them and restocked. Reminder that every infusion bag gets independent double check before hanging.
+- Staffing: one RN call-out for nights Friday. Float from 4 East confirmed for 19:00.
+- Skin: stage 2 injury in bay 3411 is improving, edges closed, no drainage.
+
+==============================================================================
+2025-11-18 (Tue)  07:15  Recorder: Heather Myers RN   Midnight census: 17
+- Staffing meeting results: the hospital will add a day shift resource nurse on weekdays beginning December 1; interviews this week.
+- Delirium screening: all patients screened by 08:00 per the unit standard (CAM-ICU), 5 positive, 2 of them new. Pharmacy to review sedatives for these patients. Lights on, hearing aids and glasses in, family at bedside when possible.
+- Ventilator weaning: 3 patients are on spontaneous breathing trials today. RT will notify the physician when a trial passes; the nurses will hold sedation until the trial ends.
+- Falls: bed alarm audit found two alarms set to the wrong sensitivity; fixed during the huddle.
+- Supply: new nasal cannula tubing with soft ear protectors has arrived and replaces the older tubing; use it for all patients on high-flow oxygen to reduce ear and cheek pressure marks.
+
+==============================================================================
+2025-11-20 (Thu)  07:15  Recorder: George White RN   Midnight census: 18
+- Education notice: sedation scale competency sessions Monday and Tuesday at 14:00 in the conference room.
+- Handoff tool update: new SBAR template is in the electronic record. Print copy at the desk.
+- Two patients are planned for transfer to the step-down unit. Bed assignments through Bedflow.
+- Reminder that the thermal blankets are checked each shift and the unit refrigerator log must be signed daily.
+- Huddle ended 07:31.

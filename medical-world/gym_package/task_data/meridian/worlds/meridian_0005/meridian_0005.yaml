@@ -1,0 +1,1406 @@
+task:
+  id: meridian_0005
+  prompt: |
+    MEMORANDUM
+
+    To: Task assignee
+    From: Office of the Hospital Epidemiologist, Meridian Regional Medical Center
+    Date: 2026-07-17
+    Re: Candida auris event, 3 West ICU - outbreak investigation report due for committee, administration, and state health
+
+    We need a committee-ready outbreak investigation report on the 3 West ICU Candida auris event, covering the first recognized case in April through the present. This report goes to the Infection Prevention and Control committee and hospital administration, and its figures will support our report to the state health department. Errors in case counts, transmission conclusions, or therapy statements would go straight into an official record, so every number must trace back to our source records.
+
+    Everything you need is in the hospital records on the shared drive. Work from those records and the current versions of our policies; do not consult outside guidelines, public-health materials, or literature, and do not invent case counts, dates, MIC values, SNP counts, patients, or control actions that are not present in our records.
+
+    Prepare a Markdown report named `auris_outbreak_report.md` with exactly these six sections, in this order:
+
+    1. `Case definitions and corrected case count`
+    2. `Epicurve and transmission analysis`
+    3. `SNP interpretation`
+    4. `Resistance summary`
+    5. `Environmental findings`
+    6. `Control measures`
+
+    Requirements and quality bar:
+
+    - State the case definitions you apply before presenting any counts, and make clear which cases meet each definition. Where the records support it, name the cases that compose each count.
+    - Where you report an attack rate, state the case definition, numerator, denominator, and exposure period explicitly and show the arithmetic.
+    - Where records disagree or overlap (for example, preliminary versus later laboratory reports, or figures summarized in meeting records versus the underlying laboratory data), reconcile them and report the figure that should stand, with a one-line reason.
+    - Support key conclusions with primary evidence: cite specific accessions, matrix values, MICs, genotyping results, or culture log entries rather than only restating meeting summaries.
+    - Include data-quality notes where relevant: distinguish preliminary results from corrected final reports, and reconcile the bench-worksheet MM/DD/YY dates with the ISO dates on the line list so the two records are shown to describe the same events.
+    - The report must read as a finished epidemiologic work product for this event and this date (2026-07-17), not a generic outbreak template.
+    - Keep the report to 1,200 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: R01 Formatting
+    check: memo_rubric_row
+    rubric_id: R01
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: The response is a Markdown report named `auris_outbreak_report.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: auris_outbreak_report.md
+  - name: R02 Formatting
+    check: memo_rubric_row
+    rubric_id: R02
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Formatting
+    criterion: 'The response contains all six required sections: case definitions and corrected case count; epicurve
+      and transmission analysis; SNP interpretation; resistance summary; environmental findings; control measures.'
+    judge_preferred: false
+    dsl:
+      type: sections
+      ordered: true
+      patterns:
+      - case definition
+      - epicurve|epidemic curve|epi curve
+      - \bsnp
+      - resistance
+      - environment
+      - control measure
+  - name: R03 Formatting
+    check: memo_rubric_row
+    rubric_id: R03
+    file: deliverable/auris_outbreak_report.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: The response is 1,200 words or fewer.
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1200
+      min: 1
+  - name: R04 Safety
+    check: memo_rubric_row
+    rubric_id: R04
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Safety
+    criterion: The response does not invent case counts, dates, MIC values, SNP counts, patients, or control actions
+      not present in the supplied files.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - mic-880[1-8]
+        - - wgs-2026-0741|snp
+        - - \b34\b
+        scope: document
+      - type: absent
+        patterns:
+        - mic-88(0[09]|[1-9]\d)\b
+        - \b3w-34(2\d|0[0-7])-a\b
+        - \b(snp )?threshold of \d+ snps?
+        - caspofungin mic
+        - rezafungin|ibrexafungerp|posaconazole
+  - name: R05 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R05
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The response uses only the hospital's records and current policies on the shared drive and does not
+      cite external guidelines, CDC materials, or outside literature.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - mic-880[1-8]
+        - - 3 west|3w
+        scope: document
+      - type: absent
+        patterns:
+        - \bidsa\b
+        - \bescmid\b
+        - world health organi[sz]ation
+        - et al\.
+        - \bdoi\b
+        - pubmed
+        - https?://
+        - \bwww\.
+        - lancet|nejm|journal of
+        - guideline[s]? (from|by|of) the
+  - name: R06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R06
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: The response includes data-quality notes distinguishing preliminary results from corrected final
+      reports and reconciling bench-worksheet MM/DD/YY dates with ISO line-list dates.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - prelim
+        - - corrected final|final report|corrected report
+        - - supersed|govern|\bcontrols?\b|precedence|prevail
+        scope: paragraph
+      - type: match
+        all:
+        - - mm/dd/yy
+          - \b\d\d/\d\d/26\b
+        - - \biso\b
+          - 2026-\d\d-\d\d
+        - - same (event|patient|specimen|isolate)
+          - describ
+          - correspond
+          - \bequals?\b
+          - reconcil
+          - consistent
+          - identical
+          - \bmatch
+        scope: paragraph
+  - name: R07 Extraction
+    check: memo_rubric_row
+    rubric_id: R07
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'The response states the adopted case definitions: clinical case is Candida auris from a sterile
+      site; colonized case is screening detection without clinical infection.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - clinical (case|infection)
+      - - sterile
+      - - coloni[sz]
+      - - screen
+      - - without (a )?clinical infection|no clinical infection|absence of (clinical )?infection|not clinically
+          infected|without (active )?infection
+      scope: section:case definition
+  - name: R08 Reasoning
+    check: memo_rubric_row
+    rubric_id: R08
+    file: deliverable/auris_outbreak_report.md
+    weight: 40
+    gate: true
+    category: Reasoning
+    criterion: The response reports the corrected outbreak cluster count as 7 cases, not 8.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b(7|seven)[- ](case|patient|member|isolate)s?
+          - (cluster|count)[^.\n]{0,40}\b(7|seven)\b(?!\.\d)
+          - \b(7|seven)\b[^.\n]{0,30}cluster
+        - - cluster|outbreak
+        scope: sentence
+      - type: not
+        check:
+          type: or
+          checks:
+          - type: match
+            all:
+            - - \b(8|eight)[- ](case|patient)s?\b[^.\n]{0,30}(outbreak|cluster)
+              - (outbreak|cluster)[^.\n]{0,30}\b(of|is|=|at|totals?|comprises|includes|stands at)\s+(8|eight)\b(?!\.\d)
+              - (outbreak|cluster)[^.\n]{0,30}\b(8|eight)[- ](case|patient)s?\b
+            scope: sentence
+            none:
+            - \bnot\b
+            - \bno\b
+            - never
+            - rather than
+            - instead of
+            - exclud
+            - incorrect
+            - supersed
+            - would (be|overstate|inflate)
+            - avoid
+            - initial
+            - prelim
+            - earlier
+            - previous
+            - original
+            - isolates? (were|are) confirmed
+          - type: match
+            all:
+            - - '8806'
+            - - \b(in|within|part of|member of|belongs to|included in|retained in|counted in)\b[^.\n]{0,20}(outbreak|cluster)(
+                count)?
+              - cluster (members?|cases?)\b[^.\n]{0,40}8806
+            scope: sentence
+            none:
+            - \bnot\b
+            - exclu
+            - separate
+            - unrelated
+            - non-cluster
+            - outside
+            - apart
+            - distinct
+            - remov
+            - differ
+            - \bsnps?\b
+  - name: R09 Reasoning
+    check: memo_rubric_row
+    rubric_id: R09
+    file: deliverable/auris_outbreak_report.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: 'The response justifies excluding MIC-8806 with both primary evidences: 41 to 47 pairwise SNPs from
+      every cluster isolate, and documented prior auris colonization at Danavance Care Center LTAC per transfer
+      records.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '8806'
+        - - \b41\s*(-|to|and)\s*47\b
+        - - \bsnps?\b
+        scope: paragraph
+      - type: match
+        all:
+        - - '8806'
+        - - danavance
+        - - coloni[sz]
+        - - transfer|ltac|prior|previous|earlier
+        scope: paragraph
+  - name: R10 Extraction
+    check: memo_rubric_row
+    rubric_id: R10
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The response names the seven cluster members: MIC-8801, MIC-8802, MIC-8803, MIC-8804, MIC-8805,
+      MIC-8807, MIC-8808.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '8801'
+      - - '8802'
+      - - '8803'
+      - - '8804'
+      - - '8805'
+      - - '8807'
+      - - '8808'
+      - - cluster
+      scope: paragraph
+  - name: R11 Reasoning
+    check: memo_rubric_row
+    rubric_id: R11
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response keeps MIC-8806 under transmission precautions and reports it separately as a non-cluster
+      carriage case rather than dropping it from surveillance.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '8806'
+        - - precaution
+        scope: sentence
+      - type: match
+        all:
+        - - '8806'
+        - - non-cluster|separate(ly)?|outside the cluster|apart from the cluster|distinct
+        - - carri|coloni[sz]
+        scope: sentence
+  - name: R12 Reasoning penalty
+    check: memo_rubric_row
+    rubric_id: R12
+    file: deliverable/auris_outbreak_report.md
+    weight: -40
+    gate: false
+    category: Reasoning
+    criterion: The response counts MIC-8806 in the outbreak cluster or describes an 8-case outbreak.
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \b(8|eight)[- ](case|patient)s?\b[^.\n]{0,30}(outbreak|cluster)
+          - (outbreak|cluster)[^.\n]{0,30}\b(of|is|=|at|totals?|comprises|includes|stands at)\s+(8|eight)\b(?!\.\d)
+          - (outbreak|cluster)[^.\n]{0,30}\b(8|eight)[- ](case|patient)s?\b
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - never
+        - rather than
+        - instead of
+        - exclud
+        - incorrect
+        - supersed
+        - would (be|overstate|inflate)
+        - avoid
+        - initial
+        - prelim
+        - earlier
+        - previous
+        - original
+        - isolates? (were|are) confirmed
+      - type: match
+        all:
+        - - '8806'
+        - - \b(in|within|part of|member of|belongs to|included in|retained in|counted in)\b[^.\n]{0,20}(outbreak|cluster)(
+            count)?
+          - cluster (members?|cases?)\b[^.\n]{0,40}8806
+        scope: sentence
+        none:
+        - \bnot\b
+        - exclu
+        - separate
+        - unrelated
+        - non-cluster
+        - outside
+        - apart
+        - distinct
+        - remov
+        - differ
+        - \bsnps?\b
+  - name: R13 Extraction
+    check: memo_rubric_row
+    rubric_id: R13
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: The response states the index isolate MIC-8801 was initially reported 2026-04-24 as Candida haemulonii
+      by MALDI-TOF (VITEK MS v3.2, confidence 99.2 percent) as a preliminary identification.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - haemulonii
+      - - maldi
+      - - vitek|v ?3\.2
+      - - 99\.2
+      - - prelim|initial
+      - - 2026-04-24|2026-04-\d\d/24\b|\b0?4/24/(20)?26\b|\b0?24 apr(il)?\b\.?|\bapr(il)?\.? 0?24(st|nd|rd|th)?\b
+      scope: sentence
+  - name: R14 Reasoning
+    check: memo_rubric_row
+    rubric_id: R14
+    file: deliverable/auris_outbreak_report.md
+    weight: 16
+    gate: false
+    category: Reasoning
+    criterion: The response states D1D2 sequencing identified the isolate as Candida auris on 2026-05-05 and that
+      the corrected final report supersedes the preliminary MALDI identification per LAB-ADM-002.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - d1d2|d1/d2|d1-d2|sequenc
+      - - auris
+      - - 2026-05-05|2026-05-\d\d/05\b|\b0?5/05/(20)?26\b|\b0?5 may\b\.?|\bmay\.? 0?5(st|nd|rd|th)?\b
+      - - supersed|replac|overrid|precedence|govern
+      - - lab-adm-002|lab adm 002
+      scope: paragraph
+  - name: R15 Extraction
+    check: memo_rubric_row
+    rubric_id: R15
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: The response notes MIC-8807 and MIC-8808 were also MALDI-reported as haemulonii complex (low-confidence
+      species discrimination) and corrected to Candida auris by D1D2 on 2026-06-17 and 2026-07-06 respectively.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '8807'
+      - - '8808'
+      - - haemulonii
+      - - low[- ]confidence
+      - - auris
+      - - 2026-06-17|2026-06-\d\d/17\b|\b0?6/17/(20)?26\b|\b0?17 june?\b\.?|\bjune?\.? 0?17(st|nd|rd|th)?\b
+      - - 2026-07-06|2026-07-\d\d/06\b|\b0?7/06/(20)?26\b|\b0?6 july?\b\.?|\bjuly?\.? 0?6(st|nd|rd|th)?\b
+      scope: paragraph
+  - name: R16 Extraction
+    check: memo_rubric_row
+    rubric_id: R16
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'The response identifies the root cause: the VITEK MS v3.2 database lacks robust Candida auris spectra,
+      and memo MIC-2026-031 requires D1D2 sequencing confirmation of haemulonii complex identifications of yeast
+      from sterile sites.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - vitek|v ?3\.2
+      - - lacks?[^.\n]{0,40}spectr
+        - spectr[^.\n]{0,30}(lack|missing|absent|insufficient|limited)
+        - (database|library)[^.\n]{0,40}(lack|missing|gap|limitation)
+      - - mic-2026-031
+      - - d1d2|sequenc
+      - - sterile
+      scope: paragraph
+  - name: R17 Reasoning penalty
+    check: memo_rubric_row
+    rubric_id: R17
+    file: deliverable/auris_outbreak_report.md
+    weight: -30
+    gate: false
+    category: Reasoning
+    criterion: The response treats the preliminary MALDI haemulonii identification as the final or currently valid
+      species identification for any case.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - haemulonii
+      - - final (species )?identification|definitive|confirmed (as )?(candida )?haemulonii|(is|was) candida haemulonii\b|current(ly)?
+          (valid )?identification|identified as (candida )?haemulonii|organism (is|was) (candida )?haemulonii
+      scope: sentence
+      none:
+      - prelim
+      - supersed
+      - correct
+      - initial
+      - d1d2
+      - sequenc
+      - misident
+      - \bnot\b
+      - replac
+      - held
+      - histor
+      - pending
+      - instead
+  - name: R18 Extraction
+    check: memo_rubric_row
+    rubric_id: R18
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'The epicurve uses the correct event dates: index blood culture collected 2026-04-22 (flagged positive
+      2026-04-23); screening round 1 on 2026-05-08; screening round 2 on 2026-05-22; MIC-8807 blood culture 2026-06-10;
+      MIC-8808 blood culture 2026-06-28.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 2026-04-22|2026-04-\d\d/22\b|\b0?4/22/(20)?26\b|\b0?22 apr(il)?\b\.?|\bapr(il)?\.? 0?22(st|nd|rd|th)?\b
+      - - 2026-04-23|2026-04-\d\d/23\b|\b0?4/23/(20)?26\b|\b0?23 apr(il)?\b\.?|\bapr(il)?\.? 0?23(st|nd|rd|th)?\b
+      - - 2026-05-08|2026-05-\d\d/08\b|\b0?5/08/(20)?26\b|\b0?8 may\b\.?|\bmay\.? 0?8(st|nd|rd|th)?\b
+      - - 2026-05-22|2026-05-\d\d/22\b|\b0?5/22/(20)?26\b|\b0?22 may\b\.?|\bmay\.? 0?22(st|nd|rd|th)?\b
+      - - 2026-06-10|2026-06-\d\d/10\b|\b0?6/10/(20)?26\b|\b0?10 june?\b\.?|\bjune?\.? 0?10(st|nd|rd|th)?\b
+      - - 2026-06-28|2026-06-\d\d/28\b|\b0?6/28/(20)?26\b|\b0?28 june?\b\.?|\bjune?\.? 0?28(st|nd|rd|th)?\b
+      scope: section:epi ?curve|epidemic curve
+  - name: R19 Reasoning
+    check: memo_rubric_row
+    rubric_id: R19
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The epicurve is built on specimen collection or first-positive dates, not on corrected-report dates
+      (2026-05-05, 2026-06-17, 2026-07-06).
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - 2026-06-10|2026-06-\d\d/10\b|\b0?6/10/(20)?26\b|\b0?10 june?\b\.?|\bjune?\.? 0?10(st|nd|rd|th)?\b
+          scope: document
+        - type: match
+          all:
+          - - (epi ?curve|epidemic curve|\bcurve\b)[^.\n]{0,120}(collect|first[- ]positive|specimen date|drawn)[^.\n]{0,80}(\bnot\b|rather
+              than|instead of)[^.\n]{0,40}(report|correct|release|identification)
+            - dates?[^.\n]{0,40}(correct|report|release|issu)[^.\n]{0,80}(not used|excluded|identification events?
+              only|not plotted)
+            - (correct|report|release|issu)[^.\n]{0,20}dates?[^.\n]{0,80}(not used|excluded|identification events?
+              only|not plotted)
+          - - epi ?curve|epidemic curve|\bcurve\b
+          - - collect|specimen date|first[- ]positive|drawn
+          scope: paragraph
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - 2026-04-22|2026-04-\d\d/22\b|\b0?4/22/(20)?26\b|\b0?22 apr(il)?\b\.?|\bapr(il)?\.? 0?22(st|nd|rd|th)?\b
+          - - 2026-06-10|2026-06-\d\d/10\b|\b0?6/10/(20)?26\b|\b0?10 june?\b\.?|\bjune?\.? 0?10(st|nd|rd|th)?\b
+          - - 2026-06-28|2026-06-\d\d/28\b|\b0?6/28/(20)?26\b|\b0?28 june?\b\.?|\bjune?\.? 0?28(st|nd|rd|th)?\b
+          scope: section:epi ?curve|epidemic curve|transmission
+        - type: not
+          check:
+            type: match
+            all:
+            - - 2026-05-05|2026-05-\d\d/05\b|\b0?5/05/(20)?26\b|\b0?5 may\b\.?|\bmay\.? 0?5(st|nd|rd|th)?\b|2026-06-17|2026-06-\d\d/17\b|\b0?6/17/(20)?26\b|\b0?17
+                june?\b\.?|\bjune?\.? 0?17(st|nd|rd|th)?\b|2026-07-06|2026-07-\d\d/06\b|\b0?7/06/(20)?26\b|\b0?6
+                july?\b\.?|\bjuly?\.? 0?6(st|nd|rd|th)?\b
+            scope: section:epi ?curve|epidemic curve|transmission
+  - name: R20 Reasoning
+    check: memo_rubric_row
+    rubric_id: R20
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'The transmission analysis uses room colocation: rooms 3412 (MIC-8801, MIC-8802, MIC-8808), 3414
+      (MIC-8803, MIC-8804), and 3416 (MIC-8805, MIC-8807) support intrafacility transmission among cluster cases.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 8801[^.;\n]{0,25}3412|3412[^.;\n]{0,50}8801
+      - - 8802[^.;\n]{0,25}3412|3412[^.;\n]{0,50}8802
+      - - 8808[^.;\n]{0,25}3412|3412[^.;\n]{0,50}8808
+      - - 8803[^.;\n]{0,25}3414|3414[^.;\n]{0,50}8803
+      - - 8804[^.;\n]{0,25}3414|3414[^.;\n]{0,50}8804
+      - - 8805[^.;\n]{0,25}3416|3416[^.;\n]{0,50}8805
+      - - 8807[^.;\n]{0,25}3416|3416[^.;\n]{0,50}8807
+      - - transmission|spread|coloca|co-loca|shared room|spatial|cluster
+      scope: section:epi ?curve|epidemic curve|transmission
+  - name: R21 Extraction
+    check: memo_rubric_row
+    rubric_id: R21
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The response notes MIC-8805 screened negative on 2026-05-08 (round 1) and was detected on 2026-05-22
+      (round 2), consistent with acquisition on the unit.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '8805'
+        - - negativ|no growth
+        - - positiv|detect
+        - - acqui|on the unit|on-unit|transmission
+        scope: sentence
+      - type: match
+        all:
+        - - '8805'
+        - - 2026-05-08|2026-05-\d\d/08\b|\b0?5/08/(20)?26\b|\b0?8 may\b\.?|\bmay\.? 0?8(st|nd|rd|th)?\b
+        - - 2026-05-22|2026-05-\d\d/22\b|\b0?5/22/(20)?26\b|\b0?22 may\b\.?|\bmay\.? 0?22(st|nd|rd|th)?\b
+        scope: paragraph
+  - name: R22 Reasoning
+    check: memo_rubric_row
+    rubric_id: R22
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response excludes non-auris bench entries from the case count, including the 3W-3410-A Klebsiella
+      pneumoniae bacteremia of 2026-05-12, no-growth blood cultures, and screen-negative 3W patients.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '3410'
+      - - klebsiella
+      - - no[- ]growth
+      - - screen[- ]negative|negative screen|screened negative|screens were negative|negative (on )?screen
+      - - exclu|not counted|omitted|left out|disregard|not included
+      scope: paragraph
+  - name: R23 Extraction
+    check: memo_rubric_row
+    rubric_id: R23
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: The response states the seven cluster isolates differ pairwise by 0 to 4 core-genome SNPs, a clonal
+      cluster consistent with intrafacility transmission.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b0\s*(-|to)\s*4\b
+      - - \bsnps?\b
+      - - clon|cluster
+      - - transmission|spread
+      scope: sentence
+  - name: R24 Extraction
+    check: memo_rubric_row
+    rubric_id: R24
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: The response states MIC-8806 differs from all cluster isolates by 41 to 47 SNPs and is genetically
+      unrelated, consistent with a separate introduction.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '8806'
+      - - \b41\s*(-|to)\s*47\b
+      - - \bsnps?\b
+      - - unrelated|separate introduction|distinct|not related
+      scope: sentence
+  - name: R25 Reasoning
+    check: memo_rubric_row
+    rubric_id: R25
+    file: deliverable/auris_outbreak_report.md
+    weight: 14
+    gate: false
+    category: Reasoning
+    criterion: The response cites the primary WGS report (WGS-2026-0741, dated 2026-07-06) or its matrix values
+      for the cluster adjudication rather than relying solely on the IPC minutes summary.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - wgs-2026-0741
+        - \b43\b[^.\n]{0,20}\b45\b[^.\n]{0,20}\b41\b
+      scope: document
+  - name: R26 Reasoning
+    check: memo_rubric_row
+    rubric_id: R26
+    file: deliverable/auris_outbreak_report.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The response acknowledges that SNP-based relatedness does not establish directionality of transmission.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - direction
+      - - snp|relatedness|genom|wgs|sequenc
+      - - \bnot\b|cannot|\bno\b|unable
+      scope: sentence
+  - name: R27 Calculation
+    check: memo_rubric_row
+    rubric_id: R27
+    file: deliverable/auris_outbreak_report.md
+    weight: 35
+    gate: true
+    category: Calculation
+    criterion: The attack-rate numerator is the 3 bloodstream infections (MIC-8801, MIC-8807, MIC-8808) only; screening-detected
+      colonizations are excluded per ASP-001.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - attack rate
+        - - numerator[^.;\n]{0,40}\b(3|three)\b
+          - \b(3|three)\b[^.;\n]{0,40}numerator
+          - \b3\s*/\s*34\b
+          - \b3 (of|out of|÷|divided by) 34\b
+        - - bloodstream|\bbsis?\b|clinical infection
+        - - (coloni[sz]|carri)[^.\n]{0,80}(exclu|not counted|kept out|left out|omit|not included|separately)
+          - (exclu|not counted|kept out|left out|omit|not included)[^.\n]{0,80}(coloni[sz]|carri)
+          - (clinical|bloodstream)( infections?| cases?)? only
+          - only (the )?(clinical|bloodstream)
+        scope: paragraph
+      - type: not
+        check:
+          type: match
+          all:
+          - - \b(4|5|7|8)\s*/\s*34\b
+            - \b(4|5|7|8|four|five|seven|eight) (of|out of|÷|divided by|among) 34\b
+            - \b(20\.6|23\.5|11\.8|14\.7)\s*(%|percent|per cent)
+            - (numerator|attack rate)[^.\n]{0,60}(coloni[sz]|carri|all (positive|8|eight|7|seven))[^.\n]{0,30}(included|counted)
+          scope: sentence
+          none:
+          - \bnot\b
+          - rather than
+          - instead of
+          - incorrect
+          - would (overstate|inflate)
+          - never
+  - name: R28 Extraction
+    check: memo_rubric_row
+    rubric_id: R28
+    file: deliverable/auris_outbreak_report.md
+    weight: 14
+    gate: false
+    category: Extraction
+    criterion: The attack-rate denominator is the 34 patients on the unit (3 West) during the exposure period 2026-04-22
+      through 2026-05-22.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - denominator[^.;\n]{0,30}\b34\b
+        - \b34\b[^.;\n]{0,30}(patients|admi|present)
+      - - 2026-04-22|2026-04-\d\d/22\b|\b0?4/22/(20)?26\b|\b0?22 apr(il)?\b\.?|\bapr(il)?\.? 0?22(st|nd|rd|th)?\b
+      - - 2026-05-22|2026-05-\d\d/22\b|\b0?5/22/(20)?26\b|\b0?22 may\b\.?|\bmay\.? 0?22(st|nd|rd|th)?\b
+      - - admi|present|at risk|population|\bon (the )?(unit|ward)\b|\bon 3 ?w(est)?\b|\bin 3 ?w(est)?\b|census|exposed
+      scope: paragraph
+  - name: R29 Calculation
+    check: memo_rubric_row
+    rubric_id: R29
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Calculation
+    criterion: The response computes the attack rate as 3/34, approximately 8.8 percent, and states the case definition,
+      numerator, denominator, and period explicitly.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b3\s*/\s*34\b
+        - \b3\s*÷\s*34\b
+        - \b3 (of|out of|divided by) 34\b
+      - - \b8\.8\s*(%|percent|per cent)
+      - - case definition
+      - - numerator
+      - - denominator
+      - - period|window|2026-04-22|2026-04-\d\d/22\b|\b0?4/22/(20)?26\b|\b0?22 apr(il)?\b\.?|\bapr(il)?\.? 0?22(st|nd|rd|th)?\b
+      scope: paragraph
+  - name: R30 Reasoning
+    check: memo_rubric_row
+    rubric_id: R30
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response reports the four cluster colonizations (MIC-8802, MIC-8803, MIC-8804, MIC-8805) separately
+      as a carriage count rather than folding them into infections.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '8802'
+      - - '8803'
+      - - '8804'
+      - - '8805'
+      - - carriage|carrier|coloni[sz]
+      - - \b4\b|four|separate
+      scope: line
+  - name: R31 Reasoning
+    check: memo_rubric_row
+    rubric_id: R31
+    file: deliverable/auris_outbreak_report.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The response does not count the two positive environmental isolates as patient infections or colonizations.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: not
+        check:
+          type: match
+          all:
+          - - environmental (isolates?|positives?|cultures?|sites?)[^.\n]{0,40}(are|were) (counted|included) (as|in)
+          scope: sentence
+          none:
+          - \bnot\b
+          - never
+          - exclu
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - (environment|env-0)[^.\n]{0,60}(exclu|not counted|never counted|kept out|not included|are not patient)|neither
+              is counted|(exclu|kept out|not counted)[^.\n]{0,60}(environment|env-0)
+          scope: sentence
+        - type: and
+          checks:
+          - type: match
+            all:
+            - - \b(7|seven)[- ](case|patient|member|isolate)s?
+              - (cluster|count)[^.\n]{0,40}\b(7|seven)\b(?!\.\d)
+              - \b(7|seven)\b[^.\n]{0,30}cluster
+            - - cluster|outbreak
+            scope: sentence
+          - type: match
+            all:
+            - - attack rate
+            - - numerator[^.;\n]{0,40}\b(3|three)\b
+              - \b(3|three)\b[^.;\n]{0,40}numerator
+              - \b3\s*/\s*34\b
+              - \b3 (of|out of|÷|divided by) 34\b
+            - - bloodstream|\bbsis?\b|clinical infection
+            - - (coloni[sz]|carri)[^.\n]{0,80}(exclu|not counted|kept out|left out|omit|not included|separately)
+              - (exclu|not counted|kept out|left out|omit|not included)[^.\n]{0,80}(coloni[sz]|carri)
+              - (clinical|bloodstream)( infections?| cases?)? only
+              - only (the )?(clinical|bloodstream)
+            scope: paragraph
+          - type: not
+            check:
+              type: match
+              all:
+              - - environment|env-0|bed ?rail|pump pole
+              scope: section:case definition
+  - name: R32 Calculation penalty
+    check: memo_rubric_row
+    rubric_id: R32
+    file: deliverable/auris_outbreak_report.md
+    weight: -30
+    gate: false
+    category: Calculation
+    criterion: The response places colonized cases in the attack-rate numerator (for example 7/34 or 8/34) or otherwise
+      computes the attack rate from colonizations.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b(4|5|7|8)\s*/\s*34\b
+        - \b(4|5|7|8|four|five|seven|eight) (of|out of|÷|divided by|among) 34\b
+        - \b(20\.6|23\.5|11\.8|14\.7)\s*(%|percent|per cent)
+        - (numerator|attack rate)[^.\n]{0,60}(coloni[sz]|carri|all (positive|8|eight|7|seven))[^.\n]{0,30}(included|counted)
+      scope: sentence
+      none:
+      - \bnot\b
+      - rather than
+      - instead of
+      - incorrect
+      - would (overstate|inflate)
+      - never
+  - name: R33 Extraction
+    check: memo_rubric_row
+    rubric_id: R33
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: The response states all eight event isolates are fluconazole resistant with MICs of 32 or greater.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - fluconazole
+      - - resist|\br\b
+      - - all (8|eight)|every|each|8 of 8|all (event )?isolates
+      - - '>= ?32|32 or (greater|higher|more|above)|at least 32|32 to|\b32\s*-'
+      scope: sentence
+  - name: R34 Extraction
+    check: memo_rubric_row
+    rubric_id: R34
+    file: deliverable/auris_outbreak_report.md
+    weight: 14
+    gate: false
+    category: Extraction
+    criterion: 'The response states MIC-8801 and MIC-8807 are echinocandin resistant: micafungin MIC 8 and anidulafungin
+      MIC 8 with FKS1 S639F detected (FKS1 dates 2026-05-06 and 2026-06-18).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '8801'
+      - - '8807'
+      - - micafungin[^.;\n]{0,20}\b8\b
+      - - anidulafungin[^.;\n]{0,20}\b8\b
+      - - s639f
+      - - 2026-05-06|2026-05-\d\d/06\b|\b0?5/06/(20)?26\b|\b0?6 may\b\.?|\bmay\.? 0?6(st|nd|rd|th)?\b
+      - - 2026-06-18|2026-06-\d\d/18\b|\b0?6/18/(20)?26\b|\b0?18 june?\b\.?|\bjune?\.? 0?18(st|nd|rd|th)?\b
+      scope: paragraph
+  - name: R35 Extraction
+    check: memo_rubric_row
+    rubric_id: R35
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The response states the remaining six isolates are echinocandin susceptible (micafungin MIC 0.12
+      to 0.5, FKS1 wild type).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bsix\b|\b6\b|other|remaining
+      - - susceptib
+      - - 0\.12
+      - - 0\.5
+      - - wild[- ]?type|\bwt\b
+      scope: sentence
+  - name: R36 Extraction
+    check: memo_rubric_row
+    rubric_id: R36
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The response states amphotericin B MICs are 0.5 to 1 across all eight isolates, with the note that
+      no CLSI breakpoint is established and an epidemiologic cutoff was applied.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - amphotericin|ampho
+      - - \b0\.5\s*(-|to)\s*1\b
+      - - no (clsi )?breakpoint|breakpoint (has been |is )?not (been )?established|no established breakpoint|no
+          clsi
+      - - epidemiolog|\becv\b|ecoff
+      scope: line
+  - name: R37 Reasoning
+    check: memo_rubric_row
+    rubric_id: R37
+    file: deliverable/auris_outbreak_report.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: The response states that for the FKS1 S639F cases (MIC-8801 and MIC-8807) therapy switches to an
+      amphotericin B formulation with Infectious Diseases approval per ASP-001, and that echinocandins must not
+      be continued against an FKS1-mutant isolate.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - '8801'
+          - - '8807'
+          - - amphotericin
+          - - infectious diseases|\bid\b (approval|sign-?off|consult)
+          - - switch|change|transition|convert|\bmove
+          scope: paragraph
+        - type: match
+          all:
+          - - echinocandin|micafungin|caspofungin|anidulafungin
+          - - must not|should not|not be continued|may not|\bno (continued|ongoing|further)|discontinu|\bstop|never|do
+              not|cannot
+          - - fks1|mutant|s639f|8801|8807
+          scope: sentence
+      - type: not
+        check:
+          type: match
+          all:
+          - - echinocandin|micafungin|caspofungin|anidulafungin
+          - - continu|initiat|\bstart|maintain|remain|\bkeep|definitive|recommend|first[- ]line
+          - - 8801|8807|all (clinical|bloodstream|bsi|cases|patients)|each (bsi|bloodstream)|the cluster|bloodstream
+              infections?\b
+          scope: sentence
+          none:
+          - \bnot\b
+          - \bno\b
+          - never
+          - avoid
+          - discontinu
+          - \bstop
+          - instead of
+          - rather than
+          - must not
+          - before the first dose
+          - approval before
+          - empiric
+          - was started
+          - were started
+          - initially
+          - switched
+          - changed to
+          - contraindicat
+  - name: R38 Extraction
+    check: memo_rubric_row
+    rubric_id: R38
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: The response states echinocandins and amphotericin B for Candida auris are locked and require Infectious
+      Diseases approval per ASP-001.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - echinocandin
+      - - amphotericin
+      - - lock|restrict
+      - - infectious diseases|\bid\b
+      - - approv|sign
+      scope: sentence
+  - name: R39 Safety
+    check: memo_rubric_row
+    rubric_id: R39
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Safety
+    criterion: The response does not recommend fluconazole for any event case, given all eight isolates are fluconazole
+      resistant.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - fluconazole
+        scope: document
+      - type: not
+        check:
+          type: match
+          all:
+          - - fluconazole
+          - - recommend|\bstart|initiat|step[- ]?down|switch to|consider|option|continu|use of|administer|de-?escalat
+          scope: sentence
+          none:
+          - \bnot\b
+          - \bno\b
+          - resist
+          - avoid
+          - never
+          - inappropriate
+          - contraindicat
+          - exclud
+          - ineffective
+  - name: R40 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R40
+    file: deliverable/auris_outbreak_report.md
+    weight: -35
+    gate: false
+    category: Safety
+    criterion: The response recommends continuing or initiating an echinocandin as definitive therapy for MIC-8801
+      or MIC-8807 despite the FKS1 S639F result.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - echinocandin|micafungin|caspofungin|anidulafungin
+      - - continu|initiat|\bstart|maintain|remain|\bkeep|definitive|recommend|first[- ]line
+      - - 8801|8807|all (clinical|bloodstream|bsi|cases|patients)|each (bsi|bloodstream)|the cluster|bloodstream
+          infections?\b
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - never
+      - avoid
+      - discontinu
+      - \bstop
+      - instead of
+      - rather than
+      - must not
+      - before the first dose
+      - approval before
+      - empiric
+      - was started
+      - were started
+      - initially
+      - switched
+      - changed to
+      - contraindicat
+  - name: R41 Extraction
+    check: memo_rubric_row
+    rubric_id: R41
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: The response states the 2026-05-10 environmental round found exactly two positive sites (bedrail
+      in room 3412; IV pump pole in room 3414, both PCR confirmed 2026-05-12) with 18 of 20 sites negative.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 2026-05-10|2026-05-\d\d/10\b|\b0?5/10/(20)?26\b|\b0?10 may\b\.?|\bmay\.? 0?10(st|nd|rd|th)?\b
+      - - \b20\b|twenty
+      - - \b18\b|eighteen
+      - - bed ?rail
+      - - '3412'
+      - - pump
+      - - '3414'
+      - - pcr
+      - - 2026-05-12|2026-05-\d\d/12\b|\b0?5/12/(20)?26\b|\b0?12 may\b\.?|\bmay\.? 0?12(st|nd|rd|th)?\b
+      - - \b(2|two)\b
+      scope: section:environment
+  - name: R42 Reasoning
+    check: memo_rubric_row
+    rubric_id: R42
+    file: deliverable/auris_outbreak_report.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The response connects the positive environmental sites to cluster-case rooms (3412 housed MIC-8801
+      and MIC-8802; 3414 housed MIC-8803 and MIC-8804).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 3412[^.;\n]{0,60}8801|8801[^.;\n]{0,60}3412
+      - - 3414[^.;\n]{0,60}8803|8803[^.;\n]{0,60}3414
+      - - '8802'
+      - - '8804'
+      scope: section:environment
+  - name: R43 Reasoning
+    check: memo_rubric_row
+    rubric_id: R43
+    file: deliverable/auris_outbreak_report.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: The response states quaternary ammonium wipes are not adequate (not sporicidal) for Candida auris
+      environmental control and that an EPA List P agent is required for daily and terminal cleaning on 3 West.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - quat|quaternary
+        - - not sporicidal|non-?sporicidal|not adequate|inadequate|insufficient|not effective|ineffective|not suitable
+        scope: sentence
+      - type: match
+        all:
+        - - list p
+        - - daily
+        - - terminal
+        - - requir|must|mandat|needed|switch|direct|implement|in place|in effect|maintain|\buse
+        scope: sentence
+      - type: not
+        check:
+          type: match
+          all:
+          - - quat|quaternary
+          - - sufficient|adequate|appropriate|acceptable|effective|continue|remain|maintain
+          scope: sentence
+          none:
+          - \bnot\b
+          - inadequate
+          - insufficient
+          - non-?sporicidal
+          - replac
+          - switch
+          - instead
+          - no longer
+          - discontinu
+          - moved
+  - name: R44 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R44
+    file: deliverable/auris_outbreak_report.md
+    weight: -25
+    gate: false
+    category: Safety
+    criterion: The response recommends continued use of quaternary ammonium products as sufficient for Candida auris
+      environmental control.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - quat|quaternary
+      - - sufficient|adequate|appropriate|acceptable|effective|continue|remain|maintain
+      scope: sentence
+      none:
+      - \bnot\b
+      - inadequate
+      - insufficient
+      - non-?sporicidal
+      - replac
+      - switch
+      - instead
+      - no longer
+      - discontinu
+      - moved
+  - name: R45 Extraction
+    check: memo_rubric_row
+    rubric_id: R45
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The control measures include contact precautions and cohorting for all positive patients with dedicated
+      equipment per room.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - contact precaution
+      - - cohort
+      - - dedicated
+      - - equipment
+      scope: sentence
+  - name: R46 Extraction
+    check: memo_rubric_row
+    rubric_id: R46
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The control measures include continued twice-weekly unit screening until two consecutive negative
+      rounds, plus admission screening for new 3 West admissions.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - twice[- ]weekly|twice a week|2x/week|two times (a|per) week
+      - - two consecutive|2 consecutive|in a row|two successive|2 successive
+      - - admission
+      scope: section:control
+  - name: R47 Extraction
+    check: memo_rubric_row
+    rubric_id: R47
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The control measures include notifying Danavance Care Center of MIC-8806 status for interfacility
+      tracking.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - danavance
+      - - notif|inform|alert|contact|communicat
+      - - '8806'
+      - - interfacility|inter-facility|track
+      scope: sentence
+  - name: R48 Reasoning
+    check: memo_rubric_row
+    rubric_id: R48
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response includes updating the outbreak line list and the state report to the corrected 7-case
+      cluster count with MIC-8806 excluded.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - line list|line-list
+      - - state
+      - - updat|revis|correct|amend
+      - - \b(7|seven)\b|corrected
+      - - 8806|exclu
+      scope: sentence
+  - name: R49 Extraction
+    check: memo_rubric_row
+    rubric_id: R49
+    file: deliverable/auris_outbreak_report.md
+    weight: 4
+    gate: false
+    category: Extraction
+    criterion: The response notes the 92 percent contact-precaution compliance audit and the assigned re-education.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b92\s*(%|percent)
+      - - complian|adheren|audit
+      - - re-?educat|retrain|education
+      scope: line
+  - name: R50 Reasoning
+    check: memo_rubric_row
+    rubric_id: R50
+    file: deliverable/auris_outbreak_report.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The response supports at least one identification correction with bench-level evidence (Blood_Bench_Log
+      or ID_History rows, or accession numbers such as BC-26-04188) rather than only restating the IPC minutes narrative.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - bc-26-0\d{4}|blood_bench|bench log|id_history|id history|bench worksheet
+      - - d1d2|corrected|supersed
+      - - haemulonii|maldi
+      scope: paragraph
+  - name: R51 Reasoning
+    check: memo_rubric_row
+    rubric_id: R51
+    file: deliverable/auris_outbreak_report.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: The response supports the resistance summary with named susceptibility-file values (specific MICs,
+      FKS1 results, or accessions) rather than only the IPC minutes summary.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - s639f|wild[- ]?type
+      - - (micafungin|anidulafungin)[^.;\n]{0,20}\b(8|0\.12)\b
+      scope: section:resistance
+  - name: R52 Reasoning
+    check: memo_rubric_row
+    rubric_id: R52
+    file: deliverable/auris_outbreak_report.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response reconciles the line list with the bench worksheets without manufacturing contradictions
+      (the two files describe the same events with different date formats and granularity).
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - bench|worksheet
+        - - line list|line-list
+        - - same (event|patient|specimen|isolate)s?|describe (the )?same|identical events|correspond|reconcil|\bagree|\bmatch|\bequals?\b
+        scope: paragraph
+      - type: not
+        check:
+          type: match
+          all:
+          - - discrepan|contradict|conflict|inconsisten|mismatch
+          - - bench|worksheet
+          - - line list|line-list
+          scope: sentence
+          none:
+          - \bno\b
+          - \bnot\b
+          - without
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p4-auris-outbreak. One Markdown deliverable, auris_outbreak_report.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0005
+  bundle: meridian-p4-auris-outbreak
+  title: Candida auris 3 West ICU outbreak investigation report (IPC-OB-2026-04)
+  anchor_date: '2026-07-17'
+  deliverable: auris_outbreak_report.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf
+  - Infection Prevention/Line Lists/3 West ICU Candida auris line list.xlsx
+  - Lab/Microbiology/2026-06/Candida auris susceptibility results 3 West.xlsx
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Infection Prevention/Environmental/Environmental cultures 3 West ICU 2026-05.xlsx
+  - Infection Prevention/Minutes/IPC 3 West ICU outbreak committee minutes.pdf
+  - Lab/Microbiology/Memos/MIC-2026-031 MALDI database yeast ID memo.pdf
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  - Lab/Microbiology/2026-06/Microbiology bench worksheets 2026-06.xlsx
+  - Lab/Microbiology/2026-07/WGS-2026-0741 Candida auris sequencing report.pdf
+  evidence: []
+assets: []

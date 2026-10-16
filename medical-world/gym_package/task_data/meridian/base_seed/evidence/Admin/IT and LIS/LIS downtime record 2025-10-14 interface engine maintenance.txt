@@ -1,0 +1,38 @@
+LIS / INTERFACE DOWNTIME RECORD
+Event no.: DT-2025-09
+Type: PLANNED - interface engine maintenance
+Scheduled window: 2025-10-14 02:00 - 04:00 (announced to units 2025-10-07)
+Actual: engine stopped 02:04, restored 03:37 (93 minutes)
+
+Systems affected: orders in from hospital record system, results out to hospital record system.
+Not affected: instrument-to-LIS connections, Blood Bank module, specimen labeling.
+
+Downtime procedure invoked: yes, paper requisitions for stat orders between 02:04 and 03:37 (4 stat orders, all from ED, hand-carried).
+Results held in LIS queue and released in order: 118 results transmitted 03:41 to 03:52. No result lost. No duplicate results found on the 06:30 reconciliation.
+
+Reconciliation done by: Helen Johnson (night on-call), second check Janet Lee at 06:58.
+Calls received during the window: 3 (ED nursing x2, 4 West x1). All about stat results; answered by phone from the bench.
+
+Follow-up: none required. Thank you to the night shift for the paper log.
+
+Entered 2025-10-14 07:26 by Helen Johnson
+
+Notification record
+- Announcement to all units posted 2025-10-07 by LAB-CSV through the intranet banner and charge nurse email. Reminder by overhead page at 01:45 on the night of the work.
+- Blood Bank, Microbiology and Molecular benches told by Helen Johnson in person at shift handover on 10-13.
+
+Instrument and module status during the window
+- Chemistry, hematology and coagulation analyzers kept running and held results at the instrument; automatic upload resumed at 03:37.
+- Blood Bank module kept ordering from its own terminal; no crossmatch was delayed.
+- Specimen Processing continued labeling from the local printer queue. Barcode labels printed correctly throughout.
+
+Reconciliation checks
+- Order count in the LIS vs. orders received from the hospital record system for 02:00 to 04:00: 31 and 31.
+- Result count in the LIS vs. results delivered: 118 and 118.
+- Spot check of 10 results on three units on the morning of the 14th showed correct time stamps and values.
+
+Lessons noted
+- The paper requisition pad on the ED side was found in the usual place; no search needed. LAB-CSV will restock the pads in the ED and 2 North before the next planned window.
+- Night shift asked for a one-page checklist of the order of steps. Helen Johnson will draft it for the next event and give a copy to the night supervisor.
+
+Reviewed by Donna Foster MLS, 2025-10-14 09:12.

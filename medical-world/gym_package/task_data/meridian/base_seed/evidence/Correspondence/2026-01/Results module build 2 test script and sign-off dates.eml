@@ -1,0 +1,36 @@
+From: Customer Support,
+ Boeford Clinical Systems <support@boefordclinicalsystems.com>
+To: Helen Johnson <helen.johnson@meridianrmc.local>,
+ Donna Foster MLS <donna.foster@meridianrmc.local>
+Subject: Results module build 2: test script and sign-off dates
+Date: Wed, 21 Jan 2026 11:16:39 -0500
+Message-ID: <4ea77775d368609b074b@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+X-Attachment-Names: Results module test script.xlsx
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+The build for the results module is ready for your testing. The test script h=
+as 64 steps. Please complete
+section A (verification) by 1/30 and section B (reporting) by 2/6. We will ho=
+ld the go-live decision call
+on 2/10.
+
+Section A covers result entry, verification rules, critical value flagging an=
+d amended report handling.
+Section B covers report layouts, cumulative views, and interface checks with =
+the clinical record. Each step
+lists the expected result and has a field for the tester's initials and date.
+
+Please record any variance on the issues log we shared with you, with the ste=
+p number and a screenshot. We
+will triage the log twice weekly and send a status summary on Fridays. If you=
+ cannot complete a section by
+the date above, tell us as soon as possible so that we can adjust the go-live=
+ call. The test script and the
+issues log are attached.
+
+--
+Customer Support
+Boeford Clinical Systems

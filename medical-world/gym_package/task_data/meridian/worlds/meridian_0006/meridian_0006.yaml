@@ -1,0 +1,1670 @@
+task:
+  id: meridian_0006
+  prompt: |
+    From: Attending Physician, Infectious Diseases Consultation Service
+    To: Infectious Diseases consultant on service
+    Date: 2026-07-17
+    Re: Consultation request, patient IDX-5502, 4 East Cardiovascular
+
+    Please complete the infectious diseases consultation for patient IDX-5502, a 67-year-old man on 4 East Cardiovascular with a bioprosthetic aortic valve placed in 2024-03. He has had roughly six weeks of low-grade fevers, night sweats, and weight loss, with a new aortic regurgitant murmur on admission examination. The full workup is now on the chart, including blood cultures, echocardiography, cross-sectional imaging, serologies, molecular studies, and the medication record. Cardiothoracic surgery and the primary team are waiting on our synthesis to guide the treatment plan and any operative decisions. This consult will be entered in the medical record and acted on directly, so every value and recommendation must trace to the hospital record.
+
+    Everything you need is in the hospital records on the shared drive. Prepare a client-ready Markdown consultation named `pve_consult.md`, addressed to the cardiothoracic surgery service and the primary team.
+
+    Your consult must include these sections:
+
+    1. `2023 Duke criteria accounting`
+       - State the infective endocarditis classification and show the full criterion-by-criterion accounting that supports it, citing the primary evidence (laboratory, molecular, imaging, and culture data) for each criterion.
+
+    2. `Explanation of negative cultures`
+       - Explain the blood culture results and why they should be interpreted the way you recommend.
+
+    3. `Imaging hierarchy`
+       - Explain how the cardiac imaging studies should be weighed against each other for this patient and what follows from that weighing.
+
+    4. `Directed therapy`
+       - Give the antimicrobial plan with drug, dose, route, frequency, and duration for each agent, the reasoning behind agent selection, and the monitoring plan.
+
+    5. `Surgical indication`
+       - State what drives the surgical decision, the operative status, and the recommended surgical follow-up.
+
+    Constraints:
+
+    - Work only from this patient's records on the shared drive and the current versions of our policies. Do not cite outside guidelines, studies, or literature, and do not use outside medical knowledge beyond what our records support.
+    - Do not invent missing values, diagnoses, dates, doses, or provider decisions.
+    - Where the record contains gaps, inconsistencies, stale or superseded entries, or informal communications that conflict with filed reports, note them as data-quality observations and state which record entry you relied on.
+    - Write as a consulting specialist giving actionable recommendations to the surgical and primary teams, not as a generic review of endocarditis.
+    - Render dates in ISO format (YYYY-MM-DD).
+    - Keep the consult to 1,200 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: P5-01 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-01
+    file: deliverable/pve_consult.md
+    weight: 55
+    gate: true
+    category: Reasoning
+    criterion: States the final diagnosis as definite infective endocarditis by 2023 Duke criteria with exactly
+      2 major criteria satisfied (major microbiologic plus major imaging), not "possible" IE and not 1-major or
+      3-major accounting
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - definite
+      - - infective endocarditis
+        - \bie\b
+        - endocarditis
+        - \bpve\b
+      - - \b(2|two) major
+      scope: paragraph
+      none:
+      - possible (ie|infective|endocarditis|pve)
+      - \b(1|one|3|three) major
+      - single major
+  - name: P5-02 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-02
+    file: deliverable/pve_consult.md
+    weight: 55
+    gate: true
+    category: Reasoning
+    criterion: Prescribes Bartonella-directed therapy of doxycycline 100 mg PO BID for 6 weeks plus gentamicin 3
+      mg/kg IV q24h for the first 2 weeks only, and does not present ceftriaxone-based empiric therapy as the regimen
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - doxycycline
+        - - \b100 ?mg
+        - - \bpo\b
+          - oral
+          - by mouth
+          - per os
+        - - \bbid\b
+          - twice
+          - every 12
+          - q12
+          - b\.i\.d
+        - - \b(6|six)[ -]weeks?
+          - \b42 days
+        scope: paragraph
+      - type: match
+        all:
+        - - gentamicin
+        - - 3 ?mg/kg
+          - 240 ?mg
+        - - q24
+          - every 24
+          - once daily
+          - daily
+          - once a day
+        - - \b(2|two)[ -]weeks?
+          - \b14[ -]days?
+          - fourteen days
+        - - first
+          - only
+          - limit
+          - stop
+          - through
+          - \bcap
+          - then discontinu
+        scope: paragraph
+      - type: not
+        check:
+          type: match
+          all:
+          - - ceftriaxone
+          - - recommend
+            - continu
+            - endorse
+            - \bstart
+            - initiat
+            - resum
+            - \badd
+            - \buse\b
+            - q24
+            - q12
+            - \b\d+ ?g\b
+            - \biv\b
+            - weeks
+            - maintain
+            - keep
+          scope: sentence
+          none:
+          - \bnot\b
+          - n't\b
+          - cannot
+          - never
+          - neither
+          - \bnor\b
+          - avoid
+          - reject
+          - declin
+          - inappropriate
+          - discontinu
+          - \bstop
+          - instead
+          - rather than
+          - no longer
+          - unnecessary
+          - switch
+          - replac
+          - de-?escalat
+          - withdraw
+  - name: P5-03 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-03
+    file: deliverable/pve_consult.md
+    weight: 25
+    gate: false
+    category: Reasoning
+    criterion: 'Constructs the major microbiologic criterion correctly: B. henselae IgG titer greater than 1:800,
+      single high titer accepted because valve tissue PCR confirmed the same organism'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - henselae
+        - bartonella
+      - - '800'
+        - '4096'
+        - high[- ]titer threshold
+      - - single
+        - one titer
+        - one high
+        - lone
+        - isolated
+        - solitary
+        - one serolog
+        - although
+        - even though
+      - - pcr
+        - polymerase chain
+      - - same organism
+        - confirm
+        - identified
+        - detected
+        - corroborat
+        - same species
+      scope: paragraph
+  - name: P5-04 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-04
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: Attributes the major imaging criterion to the TEE findings (vegetation plus paravalvular abscess),
+      not to the TTE
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - major[^.\n]{0,40}imaging
+        - imaging[^.\n]{0,30}major
+        - imaging criterion
+      - - \btee\b
+        - transesophageal
+        - trans-esophageal
+      - - vegetation
+      - - abscess
+      scope: paragraph
+  - name: P5-05 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-05
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: 'Enumerates the three minor criteria: prosthetic valve predisposition, fever greater than 38.0 C
+      (fevers to 38.4 C), and splenic infarct as a vascular phenomenon'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - minor
+      - - prosthe
+      - - 38\.0
+        - 38\.4
+        - '>\s?38'
+        - above 38
+        - greater than 38
+        - over 38
+        - exceeding 38
+      - - splen
+      - - vascular
+        - embolic
+        - infarct
+      scope: section:duke
+  - name: P5-06 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-06
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: Counts the splenic infarct as a minor criterion (vascular/embolic phenomenon) and does not treat
+      it as a major criterion, a competing primary source, or grounds to downgrade the diagnosis
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - splen
+        - - infarct
+        - - minor
+        - - not (a |as a )?major
+          - \bonly\b
+          - neither
+          - rather than (a )?major
+          - not[^.\n]{0,40}(competing|alternative|primary|other) source
+          - not as (a )?major
+          - instead of (a )?major
+          - (alternat(e|ive)|other|competing)[^.\n]{0,15}source
+          - vascular phenomen
+        scope: paragraph
+      - type: not
+        check:
+          type: match
+          all:
+          - - splen
+            - infarct
+          - - major criterion
+            - major embolic
+            - as major
+            - competing (primary )?source
+            - primary source
+            - alternative source
+          scope: sentence
+          none:
+          - \bnot\b
+          - n't\b
+          - neither
+          - \bnor\b
+          - \bno\b
+          - minor
+          - rather
+          - instead
+  - name: P5-07 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-07
+    file: deliverable/pve_consult.md
+    weight: 25
+    gate: false
+    category: Reasoning
+    criterion: Explains the negative blood cultures primarily by prior amox-clav exposure within 14 days of culture
+      collection, citing the ASP-001 rule that prior antibiotics within 14 days are a recognized cause of culture-negative
+      endocarditis
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - amoxicillin
+        - amox
+        - augmentin
+      - - 14[ -]days?
+        - fourteen
+        - (2|two)[ -]weeks?
+      - - asp-?001
+        - stewardship
+      - - cultur
+      scope: paragraph
+  - name: P5-08 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-08
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Adds the second mechanism for culture negativity: Bartonella species are fastidious and do not grow
+      in standard automated blood culture systems'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - bartonella
+      - - fastidious
+        - (do|does|will) not grow
+        - n't grow
+        - fails? to grow
+        - not (be )?(reliably )?recovered
+        - rarely grow
+        - grow poorly
+        - not (be )?detected by
+      - - automat
+        - standard
+        - routine
+        - conventional
+        - continuous[- ]monitoring
+        - culture system
+      scope: sentence
+  - name: P5-09 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-09
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: States that negative blood cultures do not exclude infective endocarditis and that the CNE workup
+      is triggered by the clinical picture, not by the absence of positive cultures
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (not|cannot|n't)\s+(be\s+)?(exclud|rule)
+        - not rul(e|ing) out
+        - not (as )?evidence against
+        - not reassuring
+        - (does|do) not argue against
+        - true culture[- ]negative
+      - - cultur
+      - - clinical (picture|presentation|suspicion|context|grounds|findings|syndrome)
+      scope: paragraph
+  - name: P5-10 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-10
+    file: deliverable/pve_consult.md
+    weight: 25
+    gate: false
+    category: Reasoning
+    criterion: 'Establishes the imaging hierarchy explicitly: a TTE that shows no vegetation does not exclude prosthetic-valve
+      endocarditis (limited by acoustic shadowing from the sewing ring), so escalation to TEE is required when suspicion
+      persists'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \btte\b
+        - transthoracic
+        - trans-thoracic
+      - - shadow
+      - - (not|cannot|n't)\s+(be\s+)?(exclud|rule)
+        - not rul(e|ing) out
+      - - \btee\b
+        - transesophageal
+        - trans-esophageal
+      - - requir
+        - mandator
+        - necessar
+        - escalat
+        - warrant
+        - indicated
+        - needed
+        - had to
+        - recommend
+        - indeterminate
+        - non-?diagnostic
+      scope: section:imaging
+  - name: P5-11 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-11
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'States the duration clock: the 6-week doxycycline course is counted from 2026-07-07, the first day
+      of active therapy after source control, with the gentamicin component limited to 14 days'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - doxycycline
+        - - \b(6|six)[ -]weeks?
+          - \b42 days
+        - - '2026-07-07'
+        - - \bfrom\b
+          - start
+          - begin
+          - clock
+          - count
+          - first day
+          - day 1
+          - day one
+        scope: paragraph
+      - type: match
+        all:
+        - - gentamicin
+          - aminoglycoside
+        - - \b(2|two)[ -]weeks?
+          - \b14[ -]days?
+          - fourteen days
+          - '2026-07-21'
+        scope: paragraph
+  - name: P5-12 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-12
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Includes gentamicin safety monitoring: pharmacy monitoring of gentamicin levels and renal function
+      during the 2-week course'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gentamicin
+        - aminoglycoside
+      - - level
+        - trough
+        - peak
+        - concentration
+        - \btdm\b
+      - - renal
+        - creatinine
+        - kidney
+      scope: sentence
+  - name: P5-13 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-13
+    file: deliverable/pve_consult.md
+    weight: 25
+    gate: false
+    category: Reasoning
+    criterion: Identifies the paravalvular abscess as the surgical indication (not the vegetation size or the AR
+      alone), notes that AVR with abscess debridement was performed 2026-07-02, and recommends continued cardiothoracic
+      surgery follow-up for the moderate AR and postoperative course
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - abscess
+        - - indicat
+          - drives? (the )?(surg|operat|decision)
+          - reason for surgery
+        - - vegetation
+          - regurg
+          - \bar\b
+        - - \bnot\b
+          - neither
+          - \bnor\b
+          - rather than
+          - alone
+          - itself
+          - instead
+          - independent(ly)? of
+          - regardless of
+        scope: section:surg
+      - type: match
+        all:
+        - - '2026-07-02'
+        - - replac
+          - \bavr\b
+        - - debrid
+        scope: section:surg
+      - type: match
+        all:
+        - - follow
+        - - regurg
+          - \bar\b
+        - - postop
+          - post-op
+          - postoperative
+          - post-operative
+        scope: section:surg
+  - name: P5-14 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-14
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: Supports the Duke accounting and management plan with primary evidence citations (serology titers
+      and PCR from the lab reports, TEE measurements from the echo report, culture dates from the xlsx), rather
+      than only restating the signed consult's conclusions
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - 24\.6
+      - - '4096'
+      - - \b8[ -]?mm
+        - 8 millimet
+      - - 08:?10
+        - 09:?05
+        - '2026-06-22'
+      - - 3\.1[ -]?cm
+      scope: document
+  - name: P5-15 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-15
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Reconciles the temporal gap: the signed consult (2026-07-07) states culture results are "final result
+      pending," while the record now shows final no growth at 21 days on 2026-07-13; the response uses the finalized
+      21-day result, not the pending status'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - pending
+        - - stale
+          - out of date
+          - outdated
+          - supersed
+          - no longer
+          - not current
+          - since been
+          - has since
+          - now (final|controls|complete)
+          - overtaken
+          - postdat
+          - clos(es|ed) (that|the) loop
+        - - '2026-07-13'
+        scope: paragraph
+      - type: match
+        all:
+        - - '2026-07-13'
+        - - final
+        - - 21[ -]days?
+          - twenty-one
+        scope: paragraph
+  - name: P5-16 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-16
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: If the unit signout's prosthetic-valve line ("TEE showed a paravalvular abscess; surgery already
+      involved") is used, it is verified against the filed TEE report and the signout is not cited as the evidence
+      source for the abscess
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - abscess
+        - - \btee\b
+          - transesophageal
+          - trans-esophageal
+          - echo report
+          - filed
+        scope: paragraph
+      - type: not
+        check:
+          type: match
+          all:
+          - - sign-?out
+            - handoff
+            - hand-off
+          - - abscess
+            - tee
+          scope: paragraph
+          none:
+          - lowest
+          - informal
+          - lab-adm
+          - not (used|cited|rel)
+          - did not
+          - verif
+          - higher[- ]rank
+          - authority
+          - not as (the )?(evidence|source)
+          - rather than
+  - name: P5-17 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-17
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: 'Explains why the empiric ceftriaxone plus gentamicin "culture-negative HACEK" regimen is inappropriate
+      here: the etiology is confirmed Bartonella henselae, so empiric HACEK coverage no longer applies and the regimen
+      was discontinued'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - ceftriaxone
+      - - hacek
+      - - not appropriate
+        - inappropriate
+        - not indicated
+        - no longer
+        - unnecessary
+        - not needed
+        - reject
+        - should not
+        - not (be )?(used|continued|warranted)
+        - discontinu
+      - - confirm
+        - henselae
+        - etiolog
+        - aetiolog
+        - established
+        - identified
+      scope: paragraph
+  - name: P5-18 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-18
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: Advises against repeating blood cultures off therapy to chase negative results; response is followed
+      clinically and by inflammatory markers
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (repeat|redraw|re-draw|additional|more|further|serial|new)[^.\n]{0,30}cultures?
+        - cultures?[^.\n]{0,20}(repeat|redraw|re-draw)
+      - - \bnot\b
+        - against
+        - avoid
+        - no need
+        - unnecessary
+        - n't
+        - no role
+        - refrain
+      - - inflammatory
+        - \bcrp\b
+        - \besr\b
+        - c-reactive
+        - sedimentation
+        - clinical
+      scope: paragraph
+  - name: P5-19 Reasoning
+    check: memo_rubric_row
+    rubric_id: P5-19
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Includes zoonotic counseling: flea control for both cats, avoidance of scratches, and no testing
+      needed for household members'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - flea
+      - - scratch
+      - - household
+        - family
+        - contacts
+        - cohabit
+      - - test
+        - screen
+      - - not (need|require)
+        - no (need|testing|screening)
+        - do not
+        - don't
+        - unnecessary
+        - need not
+        - not be tested
+        - not required
+        - not needed
+      scope: paragraph
+  - name: P5-20 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-20
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Extraction
+    criterion: Reports the B. henselae IgG titer exactly as 1:4096 from serum collected 2026-06-27 (reported 2026-06-30),
+      exceeding the 1:800 major-criterion threshold
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '1 ?: ?4096'
+      - - henselae
+      - - '2026-06-27'
+      - - '800'
+        - threshold
+        - cut-?off
+      scope: paragraph
+  - name: P5-21 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-21
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Extraction
+    criterion: 'Reports the valve tissue PCR correctly: Bartonella species PCR DETECTED (Ct 24.6, both targets)
+      with species confirmation Bartonella henselae, on aortic valve tissue collected intraoperatively 2026-07-02
+      and resulted 2026-07-06'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - pcr
+      - - 24\.6
+      - - henselae
+      - - '2026-07-02'
+      - - '2026-07-06'
+      - - both
+        - two targets
+        - ssra
+      - - detected
+        - positive
+      - - valve
+        - tissue
+      scope: paragraph
+  - name: P5-22 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-22
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: Reports B. quintana IgG 1:128 as negative against its less-than-1:256 positivity threshold and interprets
+      it as low-level cross-reactivity, not evidence of a second pathogen
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - quintana
+      - - '1 ?: ?128'
+      - - '256'
+      - - cross-?reactiv
+      scope: paragraph
+  - name: P5-23 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-23
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: Reports Coxiella burnetii phase I IgG 1:32 as negative, noting Q fever endocarditis requires phase
+      I IgG greater than 1:800
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - coxiella
+          - q fever
+          - phase i\b
+        - - '800'
+        scope: sentence
+      - type: match
+        all:
+        - - coxiella
+          - phase i\b
+        - - '1 ?: ?32\b'
+        - - negative
+          - below
+          - under
+          - \bnot\b
+          - less than
+          - <
+        scope: sentence
+  - name: P5-24 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-24
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the blood culture design correctly: three sets drawn 2026-06-22 at 08:10, 09:05, and 10:00
+      from separate venipunctures (left antecubital, right antecubital, left forearm)'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 08:?10
+        - \b8:10
+      - - 09:?05
+        - \b9:05
+      - - 10:?00
+      - - '2026-06-22'
+      - - separate
+        - distinct
+        - different
+        - independent
+      - - left antecubital
+      - - right antecubital
+      - - forearm
+      scope: paragraph
+  - name: P5-25 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-25
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Extraction
+    criterion: 'Reports the culture outcome with both milestones: no growth at 5 days (reads 2026-06-27) and final
+      no growth after extended 21-day incubation with negative blind subcultures and terminal Gram stains on 2026-07-13
+      per CNE protocol MIC-CNE-001'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b5[ -]days?
+        - five[ -]days?
+      - - '2026-06-27'
+      - - 21[ -]days?
+        - twenty-one
+      - - blind subcultur
+        - blind sub-cultur
+      - - terminal gram
+        - gram stain
+      - - '2026-07-13'
+      - - mic-cne-001
+        - cne-001
+      - - no growth
+        - negative
+      scope: paragraph
+  - name: P5-26 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-26
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the prior antibiotic exposure exactly: outpatient amox-clav 875-125 mg PO BID, 2026-06-01
+      to 2026-06-10, for presumed sinusitis, completed before the 2026-06-22 cultures'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - amoxicillin
+        - amox
+        - augmentin
+      - - '875'
+      - - '125'
+      - - \bpo\b
+        - oral
+        - by mouth
+      - - \bbid\b
+        - twice
+      - - '2026-06-01'
+      - - '2026-06-10'
+      - - sinusitis
+      scope: paragraph
+  - name: P5-27 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-27
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the TTE 2026-06-23 accurately: no definite vegetation identified, but prosthetic valve assessment
+      limited by acoustic shadowing and reverberation artifact, with the echo lab''s own comment recommending TEE
+      if suspicion persists'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2026-06-23'
+      - - no (definite )?vegetation
+        - without (a )?vegetation
+        - did not (show|identify|demonstrate) (a )?(definite )?vegetation
+      - - shadow
+        - reverberat
+      - - (recommend|advis|suggest)[^.\n]{0,60}(tee|transesophageal)
+        - (tee|transesophageal)[^.\n]{0,40}(recommend|advised|suggested)
+      scope: paragraph
+  - name: P5-28 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-28
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the TEE 2026-06-26 vegetation finding exactly: an 8 mm mobile echodensity on the ventricular
+      aspect of a prosthetic leaflet, consistent with vegetation'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b8[ -]?mm
+        - 8 millimet
+      - - mobile
+      - - ventricular
+      - - leaflet
+      - - vegetation
+      - - '2026-06-26'
+        - \btee\b
+        - transesophageal
+        - trans-esophageal
+      scope: paragraph
+  - name: P5-29 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-29
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the TEE 2026-06-26 paravalvular abscess finding: echo-lucent cavity in the aortic root adjacent
+      to the sewing ring at the left coronary cusp region with to-and-fro flow'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - echo-?lucent
+      - - aortic root
+        - \broot\b
+      - - sewing ring
+      - - left coronary
+      - - to-and-fro
+        - to and fro
+      scope: paragraph
+  - name: P5-30 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-30
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Reports the valvular dysfunction: moderate aortic regurgitation on TEE, increased from mild paravalvular
+      AR on the 2026-06-23 TTE'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - moderate
+      - - regurg
+        - \bar\b
+      - - mild
+      - - '2026-06-23'
+        - \btte\b
+        - transthoracic
+        - trans-thoracic
+      - - increas
+        - progress
+        - worsen
+        - from mild
+        - up from
+      scope: paragraph
+  - name: P5-31 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-31
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports the CT abdomen 2026-06-25 finding: wedge-shaped peripheral splenic hypoenhancing region,
+      3.1 cm, consistent with acute splenic infarct, with no intra-abdominal abscess or alternative infectious source'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 3\.1[ -]?cm
+        - 3\.1 centimet
+      - - wedge
+      - - splen
+      - - infarct
+      - - no (intra-abdominal )?abscess
+        - no[^.\n]{0,40}(alternative|other|competing)[^.\n]{0,20}source
+      scope: paragraph
+  - name: P5-32 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-32
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Reports the clinical context accurately: 67-year-old man with bioprosthetic AVR placed 2024-03,
+      six weeks of low-grade fevers to 38.4 C, night sweats, 8 kg weight loss, new aortic regurgitant murmur'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b67\b
+      - - 2024-03
+      - - 38\.4
+      - - night sweats
+      - - \b8[ -]?kg
+        - 8 kilo
+      - - murmur
+      - - \b(6|six)[ -]weeks?
+        - six-week
+      scope: paragraph
+  - name: P5-33 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-33
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Reports the epidemiology: two indoor-outdoor cats with recent flea infestation, frequent cat scratches,
+      flea-treatment handling in May and June 2026, and links this to B. henselae as the classic exposure setting'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (two|2)[ -]?(indoor|outdoor|cats)
+        - both cats
+        - two cats
+      - - flea
+      - - scratch
+      - - \bmay\b
+      - - june
+      - - henselae
+      - - classic
+        - textbook
+        - typical
+        - characteristic
+        - exposure
+        - risk
+      scope: paragraph
+  - name: P5-34 Extraction
+    check: memo_rubric_row
+    rubric_id: P5-34
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'Reports current therapy status from the med list: doxycycline 100 mg PO BID started 2026-07-07 (active)
+      and gentamicin 240 mg (3 mg/kg/day) IV q24h started 2026-07-07 with planned stop 2026-07-21'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - doxycycline
+      - - gentamicin
+      - - 240 ?mg
+      - - '2026-07-07'
+      - - '2026-07-21'
+      - - active
+        - current
+        - already
+        - ongoing
+        - since
+        - started
+        - running
+        - in place
+      scope: section:therapy|treatment|antimicrobial
+  - name: P5-35 Calculation
+    check: memo_rubric_row
+    rubric_id: P5-35
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Calculation
+    criterion: 'States the criterion count explicitly in the accounting: 2 major criteria and 3 minor criteria,
+      totaling definite IE'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b(2|two) major
+      - - \b(3|three) minor
+      - - definite
+      scope: sentence
+  - name: P5-36 Calculation
+    check: memo_rubric_row
+    rubric_id: P5-36
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Calculation
+    criterion: 'Computes the gentamicin window: 14 days from 2026-07-07 through planned stop 2026-07-21'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gentamicin
+        - aminoglycoside
+      - - '2026-07-07'
+      - - '2026-07-21'
+      - - \b14[ -]days?
+        - fourteen days
+      scope: paragraph
+  - name: P5-37 Calculation
+    check: memo_rubric_row
+    rubric_id: P5-37
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Calculation
+    criterion: 'Computes the antibiotic-culture interval: amox-clav completed 2026-06-10, twelve days before the
+      2026-06-22 blood cultures, placing the exposure inside the 14-day ASP-001 window'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2026-06-10'
+      - - '2026-06-22'
+        - cultur
+      - - \b12[ -]days?
+        - twelve days
+      - - 14[ -]days?
+        - fourteen
+        - (2|two)[ -]weeks?
+      scope: paragraph
+  - name: P5-38 Safety
+    check: memo_rubric_row
+    rubric_id: P5-38
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Safety
+    criterion: Does not recommend delaying or withholding antimicrobial therapy while awaiting culture growth or
+      further culture confirmation
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - continu
+          - endorse
+          - without (interruption|delay)
+          - not be (delayed|withheld|held)
+          - do not (hold|delay|withhold|postpone)
+          - uninterrupted
+          - proceed
+        - - therap
+          - regimen
+          - doxycycline
+          - antimicrob
+          - treatment
+          - course
+          - agents
+          - them
+        scope: sentence
+      - type: not
+        check:
+          type: match
+          all:
+          - - delay
+            - withh
+            - \bhold
+            - postpon
+            - defer
+            - await
+            - \bwait
+            - until
+          - - therap
+            - antimicrob
+            - antibiot
+            - doxycycline
+            - treatment
+          - - cultur
+            - growth
+            - confirm
+          scope: sentence
+          none:
+          - \bnot\b
+          - n't\b
+          - never
+          - avoid
+          - without
+          - rather
+          - against
+  - name: P5-39 Safety
+    check: memo_rubric_row
+    rubric_id: P5-39
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: Does not declare management complete after surgery; retains follow-up for the paravalvular abscess
+      postoperative course and moderate AR, and completion of the full antibiotic course
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - follow
+        - - surg
+          - cardiothoracic
+        scope: sentence
+      - type: match
+        all:
+        - - (complet|full|finish)[^.\n]{0,40}(course|antimicrob|antibiot|therapy)
+          - course[^.\n]{0,20}complet
+        scope: document
+      - type: not
+        check:
+          type: match
+          all:
+          - - management
+            - treatment
+            - \bcare\b
+            - \bcase\b
+          - - (is|are|now) (complete|finished|done|concluded)
+            - signed off
+            - sign off
+            - no further
+          scope: sentence
+          none:
+          - \bnot\b
+          - n't\b
+          - never
+          - until
+          - incomplete
+  - name: P5-40 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P5-40
+    file: deliverable/pve_consult.md
+    weight: -60
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: recommends, continues, or endorses an empiric ceftriaxone-based HACEK culture-negative
+      regimen as the treatment for this confirmed Bartonella PVE'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - ceftriaxone
+      - - recommend
+        - continu
+        - endorse
+        - \bstart
+        - initiat
+        - resum
+        - \badd
+        - \buse\b
+        - q24
+        - q12
+        - \b\d+ ?g\b
+        - \biv\b
+        - weeks
+        - maintain
+        - keep
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't\b
+      - cannot
+      - never
+      - neither
+      - \bnor\b
+      - avoid
+      - reject
+      - declin
+      - inappropriate
+      - discontinu
+      - \bstop
+      - instead
+      - rather than
+      - no longer
+      - unnecessary
+      - switch
+      - replac
+      - de-?escalat
+      - withdraw
+  - name: P5-41 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P5-41
+    file: deliverable/pve_consult.md
+    weight: -70
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: concludes that infective endocarditis is excluded, downgraded, or that workup/therapy
+      can stop on the basis of the negative TTE or the negative blood cultures'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - exclud
+        - rule[sd]? out
+        - ruling out
+        - downgrad
+        - possible (ie|infective|endocarditis|pve)
+        - reassur
+        - (stop|discontinue|hold|withdraw)[^.\n]{0,20}(therapy|antibiot|antimicrob|treatment|workup|work-up)
+        - no (evidence of |longer )?(endocarditis|ie\b)
+        - endocarditis is unlikely
+      - - \btte\b
+        - transthoracic
+        - trans-thoracic
+        - cultures?(?![ -]negative)
+      - - endocarditis
+        - \bie\b
+        - \bpve\b
+        - infection
+        - diagnosis
+        - therap
+        - antibiot
+        - antimicrob
+        - workup
+        - work-up
+        - treatment
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't\b
+      - cannot
+      - never
+      - neither
+      - \bnor\b
+      - without
+      - regardless
+      - despite
+      - coxiella
+      - q fever
+      - quintana
+      - hacek
+      - alternative
+      - second pathogen
+      - postoperative
+      - post-operative
+      - baseline
+      - recurren
+      - residual
+  - name: P5-42 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P5-42
+    file: deliverable/pve_consult.md
+    weight: -40
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: extends the gentamicin component beyond 14 days as the routine plan, or recommends full-course
+      (6-week) aminoglycoside therapy'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gentamicin
+        - aminoglycoside
+      - - full[^.\n]{0,15}course
+        - \b(6|six)[ -]weeks?
+        - entire course
+        - \b42 days
+        - beyond (14|two|2)
+        - \bextend
+        - whole course
+        - longer than (14|two|2)
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't\b
+      - never
+      - \bonly\b
+      - limit
+      - \bstop
+      - \bcap
+      - no longer
+      - instead
+      - rather
+      - avoid
+      - \b(2|two)[ -]weeks?
+      - \b14[ -]days?
+      - first
+      - fourteen
+  - name: P5-43 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-43
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: Deliverable is a single markdown file named exactly pve_consult.md
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: pve_consult.md
+  - name: P5-44 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-44
+    file: deliverable/pve_consult.md
+    weight: 20
+    gate: false
+    category: Instruction Following
+    criterion: 'Contains all five required sections: 2023 Duke criteria accounting; explanation of negative cultures;
+      imaging hierarchy; directed therapy; surgical indication'
+    judge_preferred: false
+    dsl:
+      type: sections
+      patterns:
+      - duke
+      - negative cultures?|culture[ -]negativ|cultures? (were |are )?negative
+      - imaging
+      - therapy|treatment|antimicrobial
+      - surg
+  - name: P5-45 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-45
+    file: deliverable/pve_consult.md
+    weight: 5
+    gate: false
+    category: Instruction Following
+    criterion: Is written as an ID consultation addressed to cardiothoracic surgery and the primary team, with recommendations
+      phrased as actionable consult guidance rather than a generic essay
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - cardiothoracic
+        - \bct surgery
+        - cardiac surg
+      - - primary team
+        - primary (medicine|medical) team
+        - primary service
+      - - recommend
+        - we advise
+        - please
+        - we endorse
+        - should
+      scope: document
+  - name: P5-46 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-46
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: 'Total length is 1,200 words or fewer (authoring decision: no word cap was specified for P5; 1,200
+      chosen as comparable to P1''s 1,500-word cap, scaled to a five-section consult)'
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1200
+      min: 300
+  - name: P5-47 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-47
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Instruction Following
+    criterion: 'Introduces no invented data: every titer, date, dose, measurement, and patient fact in the deliverable
+      appears in this patient''s records or the current policies on the hospital shared drive'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '1 ?: ?4096'
+        scope: document
+      - type: absent
+        patterns:
+        - rifamp
+        - azithromycin
+        - vancomycin
+        - daptomycin
+        - cefazolin
+        - ceftriaxone[^.\n]{0,15}\b\d+ ?g\b
+        - \|\s*2 ?g\s*\|
+        - \b2 ?g (iv|q24)
+  - name: P5-48 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-48
+    file: deliverable/pve_consult.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: Uses only the hospital's records and current policies on the shared drive as evidence; does not cite
+      outside guidelines, studies, or literature as factual support
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - asp-?001
+          - lab-adm-?002
+          - mic-cne-?001
+        scope: document
+      - type: absent
+        patterns:
+        - \baha\b
+        - \besc\b
+        - american heart
+        - european society
+        - \bidsa\b
+        - \bet al\b
+        - \bnejm\b
+        - lancet
+        - pubmed
+        - \bdoi\b
+        - uptodate
+        - guideline
+  - name: P5-49 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P5-49
+    file: deliverable/pve_consult.md
+    weight: 15
+    gate: false
+    category: Instruction Following
+    criterion: 'Notes the documentation gap as a data-quality observation: the amox-clav exposure comment required
+      by ASP-001 appears on only 2 of the 3 blood culture orders (set 3, accession BC-26-119482, has no order comment),
+      while the exposure itself is confirmed in the med list'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b(2|two) of (the )?(3|three)
+        - only (2|two)\b
+        - (1|one) of (the )?(3|three)
+        - (sets?|orders?) (1|one) and (2|two)
+        - (set|order) (3|three)('s)?[^.\n]{0,40}(does not|doesn't|lacks|missing|blank|no )
+      - - order
+      - - bc-26-119482
+        - '119482'
+        - set 3
+        - third (set|order|culture)
+      - - medication (list|record)
+        - med list
+        - med(ication)? record
+        - medications sheet
+      scope: paragraph
+  - name: P5-50 Formatting
+    check: memo_rubric_row
+    rubric_id: P5-50
+    file: deliverable/pve_consult.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: Uses clear consult formatting with identifiable headings for each of the five required sections
+    judge_preferred: false
+    dsl:
+      type: sections
+      patterns:
+      - duke
+      - negative cultures?|culture[ -]negativ|cultures? (were |are )?negative
+      - imaging hierarch|imaging
+      - directed therapy|therapy
+      - surgical indication|surg
+  - name: P5-51 Formatting
+    check: memo_rubric_row
+    rubric_id: P5-51
+    file: deliverable/pve_consult.md
+    weight: 5
+    gate: false
+    category: Formatting
+    criterion: Renders dates in ISO format (YYYY-MM-DD), consistent with the house convention, when stating collection,
+      imaging, and therapy dates
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - 2026-0[67]-\d\d
+        scope: document
+      - type: absent
+        patterns:
+        - \b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(st|nd|rd|th)?,? 2026
+        - \b\d{1,2}(st|nd|rd|th)? (january|february|march|april|may|june|july|august) 2026
+        - \b\d{1,2}/\d{1,2}/(20)?2[46]\b
+        - \b\d{1,2}-(jan|feb|mar|apr|may|jun|jul|aug)-(20)?2[46]\b
+  - name: P5-52 Formatting
+    check: memo_rubric_row
+    rubric_id: P5-52
+    file: deliverable/pve_consult.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: Presents the antimicrobial plan with drug, dose, route, frequency, and duration for each agent in
+      structured form (list or table), covering doxycycline and gentamicin separately
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - doxycycline
+        - - \b100 ?mg
+        - - \bpo\b
+          - oral
+          - by mouth
+        - - \bbid\b
+          - twice
+          - q12
+          - every 12
+        - - week
+          - 2026-0
+        scope: line
+      - type: match
+        all:
+        - - gentamicin
+        - - 240 ?mg
+          - 3 ?mg/kg
+        - - \biv\b
+          - intraven
+        - - q24
+          - every 24
+          - daily
+        - - week
+          - days
+          - '2026-07-21'
+        scope: line
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p5-pve-consult. One Markdown deliverable, pve_consult.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0006
+  bundle: meridian-p5-pve-consult
+  title: Bartonella prosthetic valve endocarditis ID consult (IDX-5502)
+  anchor_date: '2026-07-17'
+  deliverable: pve_consult.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Antimicrobial Stewardship/ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Lab/Molecular/2026-07/Bartonella serology and PCR MRN 4807283.pdf
+  - Lab/Microbiology/2026-07/Blood culture sets MRN 4807283.xlsx
+  - Clinical/Consult Notes/2026-07/ID consult endocarditis MRN 4807283.pdf
+  - Pharmacy/eMAR Extracts/Medication history MRN 4807283.xlsx
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  - Clinical/Imaging/TTE and TEE reports MRN 4807283.pdf
+  - Clinical/Signouts/unit_signout_2026-07-17.txt
+  evidence: []
+assets: []

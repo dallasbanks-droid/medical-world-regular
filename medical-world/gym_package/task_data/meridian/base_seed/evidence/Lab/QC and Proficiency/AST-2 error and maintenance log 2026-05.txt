@@ -1,0 +1,49 @@
+AST-2 AUTOMATED SUSCEPTIBILITY ANALYZER - EVENT AND MAINTENANCE LOG
+Month: May 2026     Printed: 2026-05-29 18:22 by Nancy Reed MLS
+
+---- EVENTS ----
+05/02/26 08:13  Card GN-0418 read error position 22, card re-read OK
+05/04/26 09:22  Panel lot change GN: lot GN-3106 in use, new-lot verification with QC strains in range (Ashley Murphy MLS)
+05/05/26 16:31  GP card loaded with wrong inoculum tube label; card discarded, set up again (Edward Hill MT(ASCP))
+05/06/26 14:47  Filler-sealer vacuum low warning; seal re-seated by Charles Foster MT(ASCP); OK at 14:58
+05/07/26 11:18  Reader calibration check PASS, absorbance standards within limit
+05/09/26 03:26  Incubator temp 35.8 C (limit 36.0), resolved 03:41
+05/12/26 20:34  Card GN-0471 growth control weak, card repeated with fresh inoculum, repeat OK
+05/13/26 11:52  QC E. faecalis QC strain gentamicin HL screen in range; vancomycin in range
+05/19/26 06:51  CAROUSEL POSITION ERROR - self-test failed; instrument offline
+05/19/26 07:04  14 cards in process transferred: re-set on AST-1 (see bench list)
+05/19/26 13:37  Gilapath engineer on site, carousel drive belt worn
+05/19/26 16:12  Belt replaced; optics calibration PASS
+05/19/26 17:43  QC panel GN and GP run, all QC strains in range
+05/20/26 07:19  Released to patient testing by Ashley Murphy MLS
+05/21/26 14:09  Post-repair optics verification repeated at 48 h, PASS
+05/22/26 10:28  Software alert: expert rule update available (not applied; awaiting LIS validation)
+05/27/26 15:16  Card GP-0611 cefoxitin screen well invalid read; result held for disk confirmation
+05/27/26 15:49  Auto-release rule for invalid screen wells disabled by Helen Johnson (see corrected report log)
+
+---- COUNTS ----
+Cards processed: GN 412  GP 268  (680 total; 14 re-set on AST-1 after 05/19 failure)
+Cards repeated for instrument or read errors: 6 (0.9 percent)
+Expert-rule overrides reviewed by Ashley Murphy MLS: 9
+Reports held for confirmatory disk or gradient strip: 11
+
+---- QC SUMMARY ----
+GN panel QC (E. coli QC strain, P. aeruginosa QC strain, K. pneumoniae QC strain): 5 runs, all in range
+GP panel QC (S. aureus QC strain, E. faecalis QC strain): 5 runs, all in range
+Out-of-range results: 0
+
+---- MAINTENANCE ----
+05/04/26  Weekly: reader head cleaned, waste emptied             Alexander Collins MT(ASCP)
+05/11/26  Weekly: reader head cleaned, waste emptied             Anthony Green MT(ASCP)
+05/18/26  Weekly: reader head cleaned, waste emptied             Charles Foster MT(ASCP)
+05/19/26  Unscheduled: carousel belt replaced (Gilapath WO 26-3318)
+05/25/26  Weekly: reader head cleaned, waste emptied             Alexander Collins MT(ASCP)
+05/28/26  Monthly: vacuum chamber and filler cleaned; balance check PASS   Nancy Reed MLS
+
+Downtime this month: 24 h 29 min (05/19 06:51 to 05/20 07:19)
+
+---- FOLLOW-UP ----
+Gilapath work order 26-3318 closed 05/21/26; service report filed in the instrument binder.
+Preventive maintenance interval for the carousel belt reduced from 24 to 12 months at the vendor's recommendation.
+Downtime procedure (LAB-ADM-002 section on equipment failure) followed: panels moved to AST-1, disk diffusion used for 3 urgent isolates, no reporting delays over 12 hours.
+Reviewed: Ashley Murphy MLS 05/29/26   Quality: Donna Foster MLS

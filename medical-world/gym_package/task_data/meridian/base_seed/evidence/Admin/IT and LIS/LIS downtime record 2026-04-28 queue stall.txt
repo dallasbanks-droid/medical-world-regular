@@ -1,0 +1,38 @@
+DT-2026-07   INTERFACE QUEUE STALL (UNPLANNED)
+
+Observed 2026-04-28 around 11:36 by LAB-CSV when two units phoned asking for results that were final in the LIS. Helen Johnson found the outbound channel to the hospital record system "connected" but not draining.
+
+Counts: 212 messages held, oldest from 10:49. Of those, 19 were flagged critical or panic-value results; all 19 had already been phoned by the bench, per the call log (checked line by line by Donna Foster MLS).
+
+11:52 outbound channel restarted - no change
+12:20 vendor support ticket raised, severity 2
+13:41 vendor engineer found a malformed message from a single result (an unusually long free-text comment) blocking the queue
+14:36 offending message set aside, queue drained
+15:19 all held messages delivered; spot check of 20 results on 4 units confirmed they now display
+
+Delay to results reaching the clinician view: up to 4 h 30 min for the oldest. Nothing was lost; no result was changed.
+
+Corrective action: Helen Johnson to cap free-text comment fields at 200 characters on the micro preliminary screen and to review the other result comment fields for the same gap. Interface engine now alerts Helen Johnson when the queue depth exceeds 25 for 5 minutes.
+
+Entered 17:22 by Helen Johnson. Reviewed Donna Foster MLS.
+
+Timeline of calls
+- 11:36 LAB-CSV logs first call from a unit asking for a final result not visible in the record system.
+- 11:44 second call from a different unit; LAB-CSV alerts Helen Johnson by pager.
+- 11:49 Helen Johnson checks the interface monitor: channel status connected, queue depth rising, no errors on the console.
+- 12:05 charge nurses on four units are told by phone that results can be obtained from the lab by call, and critical results continue to be phoned from the bench.
+
+Communication
+- The administrator on call was informed at 12:30 and the hospital IT help desk was updated at 12:45.
+- At 13:55 Helen Johnson posted an update to the unit managers. At 15:25 an all-clear message was sent to the same list.
+- LAB-CSV logged 27 calls during the event; none reported a patient harm or a missed critical result.
+
+Findings
+- The held message contained a free-text comment well beyond the 200 character limit that the receiving system accepts; the receiving system returned no error to the engine, so the queue appeared healthy.
+- The comment field was entered on the micro preliminary screen. The new field added in May is limited to 200 characters in the LIS, which closes this gap for that screen only.
+- Donna Foster MLS confirmed during review that all 19 critical results in the queue were phoned and documented before the stall began or during it.
+
+Follow-up actions
+1. Helen Johnson: review the other result comment fields for length limits; report back to the Laboratory Quality Committee. Due 2026-05-15.
+2. Helen Johnson: confirm the new queue depth alert fires in a test. Test scheduled for 2026-04-30.
+3. Lisa Brown MD: remind the micro bench to keep comments brief. To be raised at the next weekly staff meeting.

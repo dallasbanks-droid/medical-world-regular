@@ -1,0 +1,27 @@
+Short event record for the downtime binder.
+
+Event DT-2026-09, Friday 2026-06-12
+Hospital IT replaced a core network switch on the lab floor. Work was supposed to touch only the second-floor closet and not interrupt the lab, but the uplink to the immunology and molecular benches dropped for 17 minutes (10:19 to 10:36).
+
+Effect: those benches could not reach the LIS to log in; instrument runs continued and results queued at the instruments. Nothing needed paper. 38 results were uploaded between 10:37 and 10:44.
+
+Who was told: Sarah Allen MLS and Frank Peterson MD called by Helen Johnson at 10:24; hospital IT apologized at 10:41.
+
+Request to hospital IT through Helen Johnson: warn the lab 24 hours ahead for any switch work on floors 1 and 2, even when it is believed to be non-disruptive. Acknowledged.
+
+No clinical impact identified. Filed 13:03.
+
+Detail for the binder
+- Switch work was scheduled by hospital IT on their own calendar for 10:00 to 11:00 and described as non-disruptive. The laboratory was not on the notification list for that work order.
+- The affected benches were Clinical Immunology and Molecular Diagnostics. Flow cytometry acquisition continued locally; flow worklists were not printed during the gap.
+- Chemistry, hematology, Microbiology and Blood Bank were on a different uplink and kept normal LIS access throughout.
+
+Reconciliation
+- Immunology: 21 results queued at the instruments and uploaded between 10:37 and 10:41; counts matched the instrument run logs.
+- Molecular: 17 results queued and uploaded between 10:39 and 10:44; two runs were mid-analysis and were not affected.
+- No duplicate results found on the 11:30 reconciliation by Helen Johnson.
+
+Calls and follow-up
+- 3 calls to LAB-CSV during the window, all about log-in problems on the benches. No one called about patient results.
+- Hospital IT will add the laboratory distribution list to its network change notices. Confirmation requested in writing; owner Helen Johnson, due Friday 2026-06-26.
+- Donna Foster MLS will record the event as informational at the next Laboratory Quality Committee. No corrective action form needed.

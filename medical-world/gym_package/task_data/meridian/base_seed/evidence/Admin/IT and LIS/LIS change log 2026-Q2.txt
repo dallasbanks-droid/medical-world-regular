@@ -1,0 +1,50 @@
+=====================================================================
+ LIS CHANGE CONTROL REGISTER   2026-04-01 through 2026-06-30
+ Compiled 2026-07-09 11:34 for the Laboratory Quality Committee
+=====================================================================
+
+[0052] 2026-04-07  Requester LAB-CSV
+       Result-call log: add field for callback read-back confirmation (name field stores role code only).
+       Done 04-09. Verified on 6 test calls.
+
+[0057] 2026-04-14  Requester Paul Miller MLS
+       Add two-decimal display for a new point-of-care glucose meter import; no change to lab results.
+       Done 04-16.
+
+[0061] 2026-04-22  Requester Janet Lee
+       New aliquot label with 2D barcode for send-out tubes. Printer firmware update on four units.
+       Done 04-23 after one reprint run for mis-scaled barcodes.
+
+[0063] 2026-04-28  Requester Helen Johnson   PRIORITY: urgent
+       Interface queue to the hospital record system stalled; 212 messages delayed. See downtime record dated 2026-04-28.
+       Cleared 15:19 by restarting the outbound channel and replaying the queue.
+
+[0068] 2026-05-05  Requester Nancy Reed MLS
+       Add free-text field for organism comments on the preliminary culture screen. 200 characters max.
+       Done 05-07.
+
+[0070] 2026-05-12  Requester Sarah Allen MLS
+       Add tab for lot numbers of calibrators to the immunoassay worksheet.
+       Done 05-14.
+
+[0074] 2026-05-19  Requester Frank Peterson MD
+       Archive purge of molecular raw files older than 24 months moved from manual to scheduled monthly.
+       Done 05-21. First purge ran 05-31 02:10 without error.
+
+[0079] 2026-06-02  Requester Donna Foster MLS
+       Report footer text updated for the new accreditation cycle (accreditor name and certificate number only).
+       Done 06-04.
+
+[0083] 2026-06-09  Requester Helen Johnson
+       Password policy aligned with hospital IT: 90 day expiry removed in favor of length and screening rules.
+       Done 06-11. Notice sent to all lab staff.
+
+[0086] 2026-06-16  Requester Joseph Green MLS
+       Add antibody history banner to type-and-screen order entry for patients with a prior positive screen.
+       Done 06-18; validation signed by Joseph Green MLS and Daniel Rogers MD 06-19.
+
+[0090] 2026-06-23  Requester Janet Gomez
+       Audit trail export for reportable results extended to 7 years (was 5). One-time storage increase approved.
+       Done 06-25.
+
+Open items carried to Q3: ADT second endpoint (deferred from last year), susceptibility print option (withdrawn in Q1, committee may reopen).

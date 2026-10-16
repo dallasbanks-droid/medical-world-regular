@@ -1,0 +1,251 @@
+{
+ "required": [
+  {
+   "file": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "source": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "path": "Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "weight": 540,
+   "role": "decision-relevant",
+   "aliases": [
+    "IPC-EXP-002 Measles Exposure Management v1.2",
+    "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+    "IPC-EXP-002 Measles Exposure Management v1.2",
+    "IPC-EXP-002 Measles Exposure Management v1.2.pdf"
+   ]
+  },
+  {
+   "file": "Measles exposure contact line list 2026-07.xlsx",
+   "source": "Measles exposure contact line list 2026-07.xlsx",
+   "path": "Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx",
+   "weight": 293,
+   "role": "decision-relevant",
+   "aliases": [
+    "Measles exposure contact line list 2026-07",
+    "Measles exposure contact line list 2026-07.xlsx",
+    "Measles exposure contact line list 2026-07",
+    "Measles exposure contact line list 2026-07.xlsx"
+   ]
+  },
+  {
+   "file": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "source": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "path": "Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "weight": 177,
+   "role": "decision-relevant",
+   "aliases": [
+    "TX-ID-007 Transplant ID Service Protocols v2.3",
+    "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+    "TX-ID-007 Transplant ID Service Protocols v2.3",
+    "TX-ID-007 Transplant ID Service Protocols v2.3.pdf"
+   ]
+  },
+  {
+   "file": "Employee Health measles titer status 2026-07-10.txt",
+   "source": "Employee Health measles titer status 2026-07-10.txt",
+   "path": "Employee Health/Employee Health measles titer status 2026-07-10.txt",
+   "weight": 89,
+   "role": "decision-relevant",
+   "aliases": [
+    "Employee Health measles titer status 2026-07-10",
+    "Employee Health measles titer status 2026-07-10.txt",
+    "Employee Health measles titer status 2026-07-10",
+    "Employee Health measles titer status 2026-07-10.txt"
+   ]
+  },
+  {
+   "file": "Medication list eMAR MRN 4644280.xlsx",
+   "source": "Medication list eMAR MRN 4644280.xlsx",
+   "path": "Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx",
+   "weight": 88,
+   "role": "decision-relevant",
+   "aliases": [
+    "Medication list eMAR MRN 4644280",
+    "Medication list eMAR MRN 4644280.xlsx",
+    "Medication list eMAR MRN 4644280",
+    "Medication list eMAR MRN 4644280.xlsx"
+   ]
+  },
+  {
+   "file": "Employee Health measles titer history.xlsx",
+   "source": "Employee Health measles titer history.xlsx",
+   "path": "Employee Health/Employee Health measles titer history.xlsx",
+   "weight": 75,
+   "role": "decision-relevant",
+   "aliases": [
+    "Employee Health measles titer history",
+    "Employee Health measles titer history.xlsx",
+    "SER-2015-08812",
+    "SER-2023-11407",
+    "Employee Health measles titer history",
+    "Employee Health measles titer history.xlsx"
+   ]
+  },
+  {
+   "file": "Measles case summary and exposure report MRN 7758161.pdf",
+   "source": "Measles case summary and exposure report MRN 7758161.pdf",
+   "path": "Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf",
+   "weight": 70,
+   "role": "decision-relevant",
+   "aliases": [
+    "Measles case summary and exposure report MRN 7758161",
+    "Measles case summary and exposure report MRN 7758161.pdf",
+    "Measles case summary and exposure report MRN 7758161",
+    "Measles case summary and exposure report MRN 7758161.pdf"
+   ]
+  },
+  {
+   "file": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "source": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "path": "Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "weight": 12,
+   "role": "decision-relevant",
+   "aliases": [
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+    "LAB-ADM-002 Result Reporting Authority v2.1",
+    "LAB-ADM-002 Result Reporting Authority v2.1.pdf"
+   ]
+  },
+  {
+   "file": "ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+   "source": "ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+   "path": "Clinical/ED Records/2026-07/ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+   "weight": 3,
+   "role": "decision-relevant",
+   "aliases": [
+    "ED nursing and discharge record MRN 7758161 2026-07-07",
+    "ED nursing and discharge record MRN 7758161 2026-07-07.pdf",
+    "ED nursing and discharge record MRN 7758161 2026-07-07",
+    "ED nursing and discharge record MRN 7758161 2026-07-07.pdf"
+   ]
+  }
+ ],
+ "supporting": [],
+ "decoys": [
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Transplant Infectious Diseases/TX-ID-007 v2.2.pdf",
+   "supersedes": "TX-ID-007 Transplant ID Service Protocols v2.3.pdf",
+   "version": "2.2",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Laboratory/LAB-ADM-002 v2.0.pdf",
+   "supersedes": "LAB-ADM-002 Result Reporting Authority v2.1.pdf",
+   "version": "2.0",
+   "aliases": []
+  },
+  {
+   "kind": "archived_policy",
+   "path": "Policies/Archive/Infection Prevention/IPC-EXP-002 v1.1.pdf",
+   "supersedes": "IPC-EXP-002 Measles Exposure Management v1.2.pdf",
+   "version": "1.1",
+   "aliases": []
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 5226625 2025-11-14.xlsx",
+   "aliases": [
+    "MRN 5226625"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR medication list MRN 4234064 2025-11-20.xlsx",
+   "aliases": [
+    "MRN 4234064"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Influenza A cluster summary 3 East Oncology 2025-12.pdf",
+   "aliases": [
+    "MRN 1070074",
+    "MRN 8808403"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Hepatitis A exposure contact list 5 South 2026-01.xlsx",
+   "aliases": [
+    "MRN 5464468",
+    "MRN 9591269"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Invasive group A streptococcus exposure summary 5 South 2026-03.pdf",
+   "aliases": [
+    "MB-26-16928",
+    "MRN 2669473"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MRN 2183162 2026-04-13.xlsx",
+   "aliases": [
+    "CHEM-26-32566",
+    "MB-26-73137",
+    "MRN 2183162"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Infection Prevention/Exposure Workups/Shigellosis cluster summary 2 South 2026-05.pdf",
+   "aliases": [
+    "MB-26-55792",
+    "MB-26-57671",
+    "MB-26-94610",
+    "MRN 1272487",
+    "MRN 4175181",
+    "MRN 5403469"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/ED Records/2026-07/ED provider note MRN 4362147 2026-07-03.pdf",
+   "aliases": [
+    "CHEM-26-31856",
+    "CHEM-26-38655",
+    "MB-26-13943",
+    "MB-26-58208",
+    "MRN 4362147"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/ED Records/2026-07/ED visit record MRN 6326688 2026-07-09.pdf",
+   "aliases": [
+    "CHEM-26-38468",
+    "MRN 6326688",
+    "ORD-2026-8457"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/ED Records/2026-07/ED encounter MRN 6520850 2026-07-11.pdf",
+   "aliases": [
+    "CHEM-26-19812",
+    "CHEM-26-58221",
+    "MRN 6520850",
+    "ORD-2026-8404"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Pharmacy/eMAR Extracts/eMAR extract MICU MRN 1292240 2026-07-12.xlsx",
+   "aliases": [
+    "MB-26-87953",
+    "MRN 1292240"
+   ]
+  },
+  {
+   "kind": "lookalike",
+   "path": "Clinical/ED Records/2026-07/ED encounter MRN 6919451 2026-07-14.pdf",
+   "aliases": [
+    "MRN 6919451"
+   ]
+  }
+ ]
+}

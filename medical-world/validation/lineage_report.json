@@ -1,0 +1,60 @@
+{
+ "definition": "inspection_log = every assigned file; decision-relevant (required) + contextual (supporting, with rationale)",
+ "tasks": {
+  "P1": {
+   "inspection_log": 9,
+   "decision_relevant": 9,
+   "contextual": 0
+  },
+  "P2": {
+   "inspection_log": 13,
+   "decision_relevant": 13,
+   "contextual": 0
+  },
+  "P3": {
+   "inspection_log": 10,
+   "decision_relevant": 10,
+   "contextual": 0
+  },
+  "P4": {
+   "inspection_log": 10,
+   "decision_relevant": 10,
+   "contextual": 0
+  },
+  "P5": {
+   "inspection_log": 9,
+   "decision_relevant": 8,
+   "contextual": 1
+  },
+  "P6": {
+   "inspection_log": 7,
+   "decision_relevant": 7,
+   "contextual": 0
+  },
+  "P7": {
+   "inspection_log": 6,
+   "decision_relevant": 6,
+   "contextual": 0
+  },
+  "P8": {
+   "inspection_log": 9,
+   "decision_relevant": 9,
+   "contextual": 0
+  },
+  "P9": {
+   "inspection_log": 7,
+   "decision_relevant": 7,
+   "contextual": 0
+  },
+  "P10": {
+   "inspection_log": 21,
+   "decision_relevant": 21,
+   "contextual": 0
+  },
+  "P12": {
+   "inspection_log": 51,
+   "decision_relevant": 47,
+   "contextual": 4
+  }
+ }
+}

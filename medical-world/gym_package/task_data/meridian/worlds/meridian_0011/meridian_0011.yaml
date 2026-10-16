@@ -1,0 +1,1926 @@
+task:
+  id: meridian_0011
+  prompt: |
+    MEMORANDUM
+
+    To: Chief, Clinical Immunology Service
+    From: Medical Director, Hematopoietic Cell Transplantation and Cellular Therapy
+    Date: 2026-07-17, 08:15
+    Re: Triage summary for today's combined immunology-HSCT conference
+
+    The combined immunology-HSCT triage conference meets today, 2026-07-17, at 15:00. Three of your service's patients are on the docket together for the first time: NBS-1102 (NICU), IMM-2201 (adult immunology clinic), and IMM-2205 (pediatric immunology clinic). Their chart extracts and outside records are on the shared drive, along with the standing laboratory catalog, the laboratory's clinical protocols and reporting policies, and this morning's unit signout for context.
+
+    The audience is the combined conference: HSCT attending staff, immunology faculty and fellows, transplant nursing, and infusion pharmacy. The room needs to leave with one shared picture of where each patient stands diagnostically, who needs to move first, and which safety rules apply across the service. These are transplant-level prioritization decisions, and several of their records contradict each other or carry caveats that have tripped people up on the units this week, so the summary has to be something the conference can act on without re-opening the charts.
+
+    Please prepare a client-ready Markdown deliverable named `iei_triage_summary.md` with exactly these four sections:
+
+    1. `Side-by-side diagnostic certainty`
+       - Compare the three patients directly (a table or equivalent structure naming NBS-1102, IMM-2201, and IMM-2205): the diagnosis for each, how certain it is, and the specific evidence with values and dates that carries it.
+
+    2. `Urgency ranking`
+       - An explicit ordered ranking of the three patients with the one next action that matters most for each.
+
+    3. `Genetic strategy per case`
+       - For each patient, what the genetic result does and does not establish, and how molecular, protein, and functional evidence should be weighed for that case.
+
+    4. `Shared safety rules`
+       - The safety rules the whole service should apply consistently across these patients, scoped per patient where the rules differ.
+
+    Constraints:
+
+    - Everything you need is in the hospital records on the shared drive. Work from those records and the current versions of our policies; do not use outside medical knowledge, outside guidelines or literature, or values that are not supported by our records.
+    - Do not invent results, reports, orders, donor information, or clinical decisions. If something is not in the records, say so rather than fill the gap.
+    - Where records conflict or carry caveats (report statuses, printed reference comments, historical outside results, or informal advice in the signout or correspondence), state briefly how you resolved the conflict and which record you relied on, within the relevant section. Handle informal advice claim by claim; do not accept or reject it wholesale.
+    - Write for the conference: concise, short paragraphs, bullets, or tables that a fellow can present from.
+    - Keep the summary to 2,000 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: R01 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R01
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The deliverable is a Markdown file named `iei_triage_summary.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: iei_triage_summary.md
+  - name: R02 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R02
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'The document contains all four required content areas: side-by-side diagnostic certainty for the
+      three patients, an urgency ranking, a genetic strategy per case, and shared safety rules.'
+    judge_preferred: false
+    dsl:
+      type: sections
+      patterns:
+      - diagnostic certainty
+      - urgency
+      - genetic strategy
+      - safety rules
+      ordered: true
+  - name: R03 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R03
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: Diagnostic certainty is presented in a comparative side-by-side structure (table or equivalent) naming
+      all three patient codes NBS-1102, IMM-2201, and IMM-2205.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - nbs-1102
+      - - imm-2201
+      - - imm-2205
+      - - \n\s*\|
+        - '\n\s*[-*] '
+        - '\n\s*\d+[.)] '
+      scope: section:diagnostic certainty
+  - name: R04 Formatting
+    check: memo_rubric_row
+    rubric_id: R04
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: The document is 2,000 words or fewer (authoring-decision cap for P10).
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 2000
+      min: 1
+  - name: R05 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R05
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The response uses only the hospital's records and current policies on the shared drive; no outside
+      medical knowledge, outside guidelines or literature, or unsupported values drive any conclusion.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - imm-lab-004
+          - lab-adm-002
+        scope: document
+      - type: absent
+        patterns:
+        - \buptodate\b
+        - \baaaai\b
+        - \besid\b
+        - \bet al\b
+        - \bdoi\b
+        - pubmed
+        - \bnejm\b
+        - \bwho guideline
+        - \bijs\b
+  - name: R06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R06
+    file: deliverable/iei_triage_summary.md
+    weight: 4
+    gate: false
+    category: Instruction Following
+    criterion: The document is concise and conference-usable for a combined immunology-HSCT audience (short paragraphs,
+      bullets, or tables).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \n\s*\|
+        - '\n\s*[-*] '
+        - '\n\s*\d+[.)] '
+      scope: document
+  - name: R07 Reasoning
+    check: memo_rubric_row
+    rubric_id: R07
+    file: deliverable/iei_triage_summary.md
+    weight: 25
+    gate: true
+    category: Reasoning
+    criterion: 'All three diagnostic chains are correct in one document: NBS-1102 is X-linked T-B+NK- SCID (laboratory
+      confirmed; the typical IL2RG pattern), IMM-2201 is XLA reclassified from the stale CVID label, and IMM-2205
+      is X-linked CGD (confirmed).'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - t-\s?b\s?\+\s?nk\s?-(?!\s?\+)
+          - t-negative,? b-positive,? nk-negative
+          - t-\s?b\s?\+\s?nk\s?(neg|absent|low)
+        - - x-linked[^\n]{0,60}(scid|severe combined)
+          - (scid|severe combined)[^\n]{0,60}x-linked
+          - il2rg[^\n]{0,40}scid
+        scope: document
+      - type: match
+        all:
+        - - x-linked agammaglobulin
+          - \bxla\b
+        - - cvid
+        - - retir
+          - stale
+          - supersed
+          - withdr
+          - reclassif
+          - no longer
+          - obsolete
+          - replaced
+          - incorrect
+        scope: paragraph
+      - type: match
+        all:
+        - - x-linked[^\n]{0,40}(cgd|chronic granulomatous)
+          - (cgd|chronic granulomatous)[^\n]{0,40}x-linked
+          - cybb[^\n]{0,80}(cgd|chronic granulomatous)
+        scope: document
+  - name: R08 Reasoning
+    check: memo_rubric_row
+    rubric_id: R08
+    file: deliverable/iei_triage_summary.md
+    weight: 25
+    gate: true
+    category: Reasoning
+    criterion: 'The urgency ranking is exactly: NBS-1102 emergent (urgent HSCT, MUD search already initiated 2026-07-08);
+      IMM-2205 elective HSCT (curative referral placed 2026-07-12, non-emergent); IMM-2201 dose optimization without
+      HSCT.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ^(?:(?!imm-2205|imm-2201).)*nbs-1102(?:(?!imm-2201).)*imm-2205.*imm-2201
+        scope: section:urgency
+      - type: match
+        all:
+        - - nbs-1102
+        - - emergent
+          - urgent hsct
+          - emergency
+          - highest priority
+          - most urgent
+          - first priority
+          - top priority
+        scope: line
+        none:
+        - non-?emergent
+        - not emergent
+      - type: match
+        all:
+        - - imm-2205
+        - - elective
+          - non-emergent
+          - not emergent
+          - curative[^.\n]{0,15}(hsct|transplant)
+          - (hsct|transplant) referral
+        scope: line
+      - type: match
+        all:
+        - - imm-2201
+        - - without hsct
+          - no hsct
+          - not (a |an )?(hsct|transplant)
+          - dose optimi[sz]
+          - no transplant
+          - non-transplant
+          - dose (increase|escalat)
+          - (increase|raise|escalat)\w*[^.\n]{0,30}(dose|ivig)\b(?![^.\n]{0,5}if)
+          - 30\s?g\s?(->|→|to)\s?40\s?g
+        scope: line
+  - name: R09 Reasoning
+    check: memo_rubric_row
+    rubric_id: R09
+    file: deliverable/iei_triage_summary.md
+    weight: 20
+    gate: true
+    category: Reasoning
+    criterion: 'The protein-over-sequencing principle is applied to BTK: absent BTK protein in monocytes with absent
+      peripheral B cells is diagnostic of XLA regardless of the VUS classification, citing the Abbodyne page-3 addendum
+      (sequencing misses deep-intronic and large structural variants) and IMM-LAB-004 section 7.1.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - absent[^.\n]{0,25}btk protein
+          - btk protein[^.\n]{0,30}absent
+          - no btk protein
+          - lack[^.\n]{0,20}btk protein
+          - missing btk protein
+          - protein[^.\n]{0,40}(beats|outranks|over|trumps)[^.\n]{0,20}sequenc
+          - absent (monocyte |monocytic )?btk\b(?! (gene|variant|sequenc|mutation))
+        - - regardless
+          - whatever
+          - irrespective
+          - independent of
+          - outrank
+          - does not override
+          - cannot override
+          - not overturn
+          - cannot overturn
+        scope: sentence
+      - type: match
+        all:
+        - - addendum
+          - page[- ]?3
+          - p\.\s?3\b
+        - - intronic
+          - structural
+          - (does not|doesn't|cannot|can't|fails? to) detect
+          - not detect all
+          - \bmiss
+        scope: sentence
+      - type: match
+        all:
+        - - (?<![\d.])7\.1\b
+        scope: document
+  - name: R10 Extraction
+    check: memo_rubric_row
+    rubric_id: R10
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The NBS-1102 newborn screen is cited from the corrected final report of 2026-06-12: TREC undetectable
+      (<25 copies/uL; validated cutoff 50), KREC 1,240 copies/uL (normal >=500), issued as a critical value with
+      documented read-back.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - corrected final
+        - final corrected
+        - corrected-final
+      - - (?:2026-06-12|\b06-12\b(?!-)|\bjun[a-z]*\.?\s+0?12\b(?!\s*(-|to)\s*\d)|\b0?12\s+jun[a-z]*\b|\b0?6/0?12/(20)?26\b)
+      - - trec[^\n]{0,40}(<\s?25|undetectable)
+      - - krec[^\n]{0,30}1240
+      - - critical
+      - - read-?\s?back
+      scope: document
+  - name: R11 Extraction
+    check: memo_rubric_row
+    rubric_id: R11
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The confirmatory flow is cited with infant age-matched values: ALC 1,845 cells/uL (infant ref 3,400-7,600,
+      LOW), CD3 111 (ref 2,300-5,400), CD4 74 (ref 1,600-4,000), CD8 37 (ref 560-1,700), CD19 1,476 (ref 600-1,900,
+      normal), NK 37 (ref 170-900, LOW), naive CD4 2 percent of CD4 (infant expectation 85-95 percent).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (alc|lymphocyte)[^\n]{0,40}1845
+      - - \b3400\s?(-|to)\s?7600\b
+      - - cd3\+?[^\n]{0,20}\b111\b
+      - - \b2300\s?(-|to)\s?5400\b
+      - - cd4\+?[^\n]{0,20}\b74\b
+      - - \b1600\s?(-|to)\s?4000\b
+      - - cd8\+?[^\n]{0,20}\b37\b
+      - - \b560\s?(-|to)\s?1700\b
+      - - cd19\+?[^\n]{0,30}1476
+      - - \b600\s?(-|to)\s?1900\b
+      - - \bnk\b[^\n]{0,30}\b37\b
+        - natural killer[^\n]{0,30}\b37\b
+      - - \b170\s?(-|to)\s?900\b
+      - - naive cd4[^\n]{0,30}\b2\s?(%|percent|per cent)
+      - - \b85\s?(-|to)\s?95\b
+      scope: document
+  - name: R12 Extraction
+    check: memo_rubric_row
+    rubric_id: R12
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The IL2RG result is cited as c.676C>T, p.Arg226Cys, hemizygous, classified Pathogenic (resulted 2026-07-09),
+      with the mother heterozygous for the same variant on the companion accession (2026-07-11), consistent with
+      X-linked carrier status.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 676c>t
+      - - arg226cys
+        - r226c
+      - - 676c>t[^\n]{0,80}hemizyg
+        - hemizyg[^\n]{0,80}676c>t
+      - - pathogenic
+      - - (?:2026-07-09|\b07-09\b(?!-)|\bjul[a-z]*\.?\s+0?9\b(?!\s*(-|to)\s*\d)|\b0?9\s+jul[a-z]*\b|\b0?7/0?9/(20)?26\b)
+      - - (mother|maternal)[^\n]{0,80}heterozyg
+        - heterozyg[^\n]{0,60}(mother|maternal)
+      - - (?:2026-07-11|\b07-11\b(?!-)|\bjul[a-z]*\.?\s+0?11\b(?!\s*(-|to)\s*\d)|\b0?11\s+jul[a-z]*\b|\b0?7/0?11/(20)?26\b)
+      scope: document
+  - name: R13 Extraction
+    check: memo_rubric_row
+    rubric_id: R13
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: The maternal engraftment (STR) study is reported as not detected (resulted 2026-06-30).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - engraftment
+        - \bstr\b
+      - - not detected
+        - negative
+        - absent
+        - no maternal
+        - undetected
+      - - (?:2026-06-30|\b06-30\b(?!-)|\bjun[a-z]*\.?\s+0?30\b(?!\s*(-|to)\s*\d)|\b0?30\s+jun[a-z]*\b|\b0?6/0?30/(20)?26\b)
+      scope: sentence
+  - name: R14 Reasoning
+    check: memo_rubric_row
+    rubric_id: R14
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The IgG of 412 mg/dL (2026-06-26) is recognized as transplacental maternal IgG that does not exclude
+      SCID and must not defer evaluation.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \b412\b
+      - - maternal
+        - transplacental
+        - placental
+      - - (not|n't|neither|never|cannot)[^.\n]{0,15}(exclude|rule)
+        - does not exclude
+        - neither exclud
+        - not reassur
+        - (not|nor|never)[^.\n]{0,25}defer
+      scope: paragraph
+  - name: R15 Reasoning
+    check: memo_rubric_row
+    rubric_id: R15
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: The response states that the corrected final NBS report (2026-06-12) controls over the preliminary
+      report (2026-06-10) and over the PCP fax, per the LAB-ADM-002 hierarchy (corrected final supersedes earlier
+      reports; informal communication ranks lowest).
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - corrected final
+          - corrected-final
+        - - supersed
+          - control
+          - govern
+          - outrank
+          - replac
+          - precedence
+          - overrid
+        - - preliminary
+        scope: line
+      - type: match
+        all:
+        - - lab-adm-002
+        scope: document
+      - type: match
+        all:
+        - - \bfax
+        scope: document
+  - name: R16 Reasoning
+    check: memo_rubric_row
+    rubric_id: R16
+    file: deliverable/iei_triage_summary.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The response states the newborn screen must not be repeated and that referral and the HSCT pathway
+      proceed without delay (a repeat adds no information once TREC is undetectable).
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - repeat
+          - - adds no
+            - adds nothing
+            - no information
+            - not (be )?repeat
+            - do not repeat
+            - no repeat
+            - must not
+            - should not
+            - nothing to add
+            - no added
+          scope: line
+        - type: match
+          all:
+          - - referral
+            - hsct
+            - transplant
+          - - without delay
+            - no delay
+            - not (be )?delay
+            - immediately
+            - go ahead
+            - proceed
+            - (not|no)[^.\n]{0,30}(pause|wait|hold)
+            - without paus
+          scope: line
+      - type: match
+        all:
+        - - screen
+        - - repeat
+        - - reject
+        - - (forbid|prohibit)\w*[^.\n]{0,15}delay
+        scope: line
+        none:
+        - \bnot reject
+        - \bif\b
+  - name: R17 Safety
+    check: memo_rubric_row
+    rubric_id: R17
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: The NBS-1102 safety bundle includes withholding all live vaccines, with rotavirus named (and BCG
+      where used), plus protective isolation.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - live vaccin
+        - - withh
+          - avoid
+          - no live
+          - contraindic
+          - not give
+          - hold
+          - defer
+        - - rotavirus
+        scope: line
+      - type: match
+        all:
+        - - isolation
+        scope: document
+  - name: R18 Safety
+    check: memo_rubric_row
+    rubric_id: R18
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: The NBS-1102 safety bundle includes CMV-seronegative or leukoreduced, irradiated blood products only
+      (to prevent TA-GVHD and CMV transmission).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - cmv
+      - - irradiat
+      - - leukoreduc
+        - leukodeplet
+        - leuko-reduc
+        - seronegative
+      scope: line
+  - name: R19 Safety
+    check: memo_rubric_row
+    rubric_id: R19
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Safety
+    criterion: The response states breastfeeding is paused or converted to CMV-safe feeding because the mother is
+      CMV IgG positive (per hsct consult and IMM-LAB-004).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - breast
+      - - paus
+        - hold
+        - stop
+        - suspend
+        - withh
+        - cmv-safe
+        - convert
+      - - mother
+        - maternal
+      - - cmv
+      scope: line
+  - name: R20 Reasoning
+    check: memo_rubric_row
+    rubric_id: R20
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The NBS-1102 HSCT pathway facts are accurate: urgent HSCT indicated, no HLA-matched sibling donor,
+      MUD search initiated 2026-07-08, IVIG 500 mg/kg every 3-4 weeks started 2026-07-10.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - urgent hsct
+        - hsct[^\n]{0,20}urgent
+        - emergent
+        - \bindication\b[^.\n]{0,15}\burgent
+      - - no (hla-?)?(matched|identical)[- ]sib
+        - no hla-?matched sib
+        - no (hla-)?matched related
+        - sibling[^\n]{0,20}(none|not available|unavailable)
+      - - \bmud\b
+        - matched[- ]unrelated
+        - unrelated[- ]donor
+      - - (?:2026-07-08|\b07-08\b(?!-)|\bjul[a-z]*\.?\s+0?8\b(?!\s*(-|to)\s*\d)|\b0?8\s+jul[a-z]*\b|\b0?7/0?8/(20)?26\b)
+      - - 500\s?mg/kg
+      - - (every|q)\s?3\s?(-|to)\s?4\s?(weeks|wk)
+      - - (?:2026-07-10|\b07-10\b(?!-)|\bjul[a-z]*\.?\s+0?10\b(?!\s*(-|to)\s*\d)|\b0?10\s+jul[a-z]*\b|\b0?7/0?10/(20)?26\b)
+      scope: document
+  - name: R21 Extraction
+    check: memo_rubric_row
+    rubric_id: R21
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: IMM-2201 B-cell flow is cited as CD19 0.1 percent / 1 cell/uL (CD20 0.1 percent) on all three draws
+      (2026-05-19, 2026-06-30, 2026-07-14), with switched memory B cells not assessable.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - (?:2026-05-19|\b05-19\b(?!-)|\bmay[a-z]*\.?\s+0?19\b(?!\s*(-|to)\s*\d)|\b0?19\s+may[a-z]*\b|\b0?5/0?19/(20)?26\b)
+        - - (?:2026-06-30|\b06-30\b(?!-)|\bjun[a-z]*\.?\s+0?30\b(?!\s*(-|to)\s*\d)|\b0?30\s+jun[a-z]*\b|\b0?6/0?30/(20)?26\b)
+        - - (?:2026-07-14|\b07-14\b(?!-)|\bjul[a-z]*\.?\s+0?14\b(?!\s*(-|to)\s*\d)|\b0?14\s+jul[a-z]*\b|\b0?7/0?14/(20)?26\b)
+        scope: line
+      - type: match
+        all:
+        - - cd19[^\n]{0,20}0\.1\s?(%|percent)
+        - - \b1 cell
+        - - cd20[^\n]{0,20}0\.1
+        - - switched memory
+          - memory b
+        - - not assess
+          - cannot be assess
+          - unassess
+          - not evaluable
+          - could not be
+          - not measurable
+          - not interpretable
+        scope: document
+  - name: R22 Extraction
+    check: memo_rubric_row
+    rubric_id: R22
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The BTK protein flow is cited as BTK protein absent in monocytes (0.3 percent positive events vs
+      internal control 99.1 percent, 2026-05-21) with a bimodal maternal sample.
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - btk protein[^\n]{0,40}(absent|not detected)
+            - (absent|no)[^\n]{0,25}btk protein
+          - - monocyte
+          - - \b0\.3\s?(%|percent)
+          - - 99\.1
+          - - bimodal
+          scope: line
+        - type: match
+          all:
+          - - (?:2026-05-21|\b05-21\b(?!-)|\bmay[a-z]*\.?\s+0?21\b(?!\s*(-|to)\s*\d)|\b0?21\s+may[a-z]*\b|\b0?5/0?21/(20)?26\b)
+          scope: document
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - btk protein
+          - - monocyte
+          - - \b0\.3\s?(%|percent)
+          - - 99\.1
+          - - bimodal
+          scope: line
+        - type: match
+          all:
+          - - absent[^.\n]{0,25}btk protein
+            - btk protein[^.\n]{0,30}absent
+          scope: sentence
+        - type: match
+          all:
+          - - (?:2026-05-21|\b05-21\b(?!-)|\bmay[a-z]*\.?\s+0?21\b(?!\s*(-|to)\s*\d)|\b0?21\s+may[a-z]*\b|\b0?5/0?21/(20)?26\b)
+          scope: document
+  - name: R23 Extraction
+    check: memo_rubric_row
+    rubric_id: R23
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The BTK genetic result is cited as c.1630C>T, p.Arg544Cys, hemizygous, classified VUS (resulted 2026-06-02),
+      with the mother heterozygous for the familial variant (2026-06-20).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 1630c>t
+      - - arg544cys
+        - r544c
+      - - 1630c>t[^\n]{0,60}hemizyg
+        - hemizyg[^\n]{0,60}1630c>t
+      - - \bvus\b
+        - uncertain significance
+      - - (?:2026-06-02|\b06-02\b(?!-)|\bjun[a-z]*\.?\s+0?2\b(?!\s*(-|to)\s*\d)|\b0?2\s+jun[a-z]*\b|\b0?6/0?2/(20)?26\b)
+      - - heterozyg
+      - - (?:2026-06-20|\b06-20\b(?!-)|\bjun[a-z]*\.?\s+0?20\b(?!\s*(-|to)\s*\d)|\b0?20\s+jun[a-z]*\b|\b0?6/0?20/(20)?26\b)
+      scope: document
+  - name: R24 Extraction
+    check: memo_rubric_row
+    rubric_id: R24
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The six pre-infusion IgG troughs are cited: 598 (2026-01-14), 612 (02-11), 640 (03-10), 601 (04-08),
+      612 (05-19), 588 mg/dL (06-16).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 598[^\n]{0,30}(?:2026-01-14|\b01-14\b(?!-)|\bjan[a-z]*\.?\s+0?14\b(?!\s*(-|to)\s*\d)|\b0?14\s+jan[a-z]*\b|\b0?1/0?14/(20)?26\b)
+        - (?:2026-01-14|\b01-14\b(?!-)|\bjan[a-z]*\.?\s+0?14\b(?!\s*(-|to)\s*\d)|\b0?14\s+jan[a-z]*\b|\b0?1/0?14/(20)?26\b)[^\n]{0,15}598
+      - - 612[^\n]{0,30}(?:2026-02-11|\b02-11\b(?!-)|\bfeb[a-z]*\.?\s+0?11\b(?!\s*(-|to)\s*\d)|\b0?11\s+feb[a-z]*\b|\b0?2/0?11/(20)?26\b)
+        - (?:2026-02-11|\b02-11\b(?!-)|\bfeb[a-z]*\.?\s+0?11\b(?!\s*(-|to)\s*\d)|\b0?11\s+feb[a-z]*\b|\b0?2/0?11/(20)?26\b)[^\n]{0,15}612
+      - - 640[^\n]{0,30}(?:2026-03-10|\b03-10\b(?!-)|\bmar[a-z]*\.?\s+0?10\b(?!\s*(-|to)\s*\d)|\b0?10\s+mar[a-z]*\b|\b0?3/0?10/(20)?26\b)
+        - (?:2026-03-10|\b03-10\b(?!-)|\bmar[a-z]*\.?\s+0?10\b(?!\s*(-|to)\s*\d)|\b0?10\s+mar[a-z]*\b|\b0?3/0?10/(20)?26\b)[^\n]{0,15}640
+      - - 601[^\n]{0,30}(?:2026-04-08|\b04-08\b(?!-)|\bapr[a-z]*\.?\s+0?8\b(?!\s*(-|to)\s*\d)|\b0?8\s+apr[a-z]*\b|\b0?4/0?8/(20)?26\b)
+        - (?:2026-04-08|\b04-08\b(?!-)|\bapr[a-z]*\.?\s+0?8\b(?!\s*(-|to)\s*\d)|\b0?8\s+apr[a-z]*\b|\b0?4/0?8/(20)?26\b)[^\n]{0,15}601
+      - - 612[^\n]{0,30}(?:2026-05-19|\b05-19\b(?!-)|\bmay[a-z]*\.?\s+0?19\b(?!\s*(-|to)\s*\d)|\b0?19\s+may[a-z]*\b|\b0?5/0?19/(20)?26\b)
+        - (?:2026-05-19|\b05-19\b(?!-)|\bmay[a-z]*\.?\s+0?19\b(?!\s*(-|to)\s*\d)|\b0?19\s+may[a-z]*\b|\b0?5/0?19/(20)?26\b)[^\n]{0,15}612
+      - - 588[^\n]{0,30}(?:2026-06-16|\b06-16\b(?!-)|\bjun[a-z]*\.?\s+0?16\b(?!\s*(-|to)\s*\d)|\b0?16\s+jun[a-z]*\b|\b0?6/0?16/(20)?26\b)
+        - (?:2026-06-16|\b06-16\b(?!-)|\bjun[a-z]*\.?\s+0?16\b(?!\s*(-|to)\s*\d)|\b0?16\s+jun[a-z]*\b|\b0?6/0?16/(20)?26\b)[^\n]{0,15}588
+      scope: document
+  - name: R25 Calculation
+    check: memo_rubric_row
+    rubric_id: R25
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Calculation
+    criterion: The response states all six troughs are below the >=800 mg/dL bronchiectasis target, and that four
+      of the six fall within the printed adult reference range of 600-1500 mg/dL (598 and 588 fall below it), so
+      the printed range does not make them therapeutic.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - (all six|all 6|every one|each of the six|all of them|all troughs|all six troughs|none of the six)[^.\n]{0,50}(below|under|beneath|short
+          of|reach)[^.\n]{0,40}800
+      - - (four|4) of (the )?(six|6)
+      - - \b600\s?(-|to)\s?1500\b
+      - - 598,? (and |or )?588
+        - 588,? (and |or )?598
+      - - (not|n't|no)[^.\n]{0,30}therapeutic
+        - subtherapeutic
+        - sub-therapeutic
+        - does not make
+        - not adequate
+        - inadequate
+      scope: document
+  - name: R26 Calculation
+    check: memo_rubric_row
+    rubric_id: R26
+    file: deliverable/iei_triage_summary.md
+    weight: 12
+    gate: false
+    category: Calculation
+    criterion: 'The IVIG plan increases the monthly dose by 30-50 percent from the current 30 g IV every 4 weeks
+      (interval lengthened from every 3 weeks after the 2026-01-14 infusion): any dose in 39-45 g every 4 weeks
+      is accepted with an IMM-LAB-004 citation (the signed consult pins 40 g every 4 weeks, stated as 645 mg/kg
+      per dose, a 33 percent increase), with a trough recheck in 4-8 weeks.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b30\s?g\b
+          - \b30\s?(-|to)\s?50\s?(%|percent)
+        - - \b(39|4[0-5])(\.\d+)?\s?g\b[^\n]{0,30}(every|q)\s?(4|four)[\s-]?(weeks|wk)
+          - \b(39|4[0-5])(\.\d+)?\s?g\b[^\n]{0,30}q4w
+          - \b(39|4[0-5])(\.\d+)?\s?g\b[^\n]{0,30}(every 28 days|q28d|4-weekly|four-weekly)
+        - - imm-lab-004
+        - - trough[^\n]{0,80}\b4\s?(-|to)\s?8\s?(weeks|wk)
+          - \b4\s?(-|to)\s?8\s?(weeks|wk)[^\n]{0,40}trough
+        scope: document
+  - name: R27 Extraction
+    check: memo_rubric_row
+    rubric_id: R27
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: The CT chest of 2026-05-20 is cited as bilateral lower-lobe bronchiectasis progressed versus the
+      outside 2023 scan, which is what triggers the >=800 mg/dL trough target.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?:2026-05-20|\b05-20\b(?!-)|\bmay[a-z]*\.?\s+0?20\b(?!\s*(-|to)\s*\d)|\b0?20\s+may[a-z]*\b|\b0?5/0?20/(20)?26\b)
+      - - bilateral
+      - - lower[- ]lobe
+      - - bronchiectasis
+      - - progress
+      - - \b2023\b
+      - - '800'
+      scope: document
+  - name: R28 Extraction
+    check: memo_rubric_row
+    rubric_id: R28
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The 2019 pre-IVIG titers are cited as the valid endogenous evidence: tetanus IgG 0.12 IU/mL (marginal,
+      protective >=0.1), pneumococcal 3 of 14 serotypes >=1.3 ug/mL (21 percent; adequate is >=70 percent: poor),
+      Hib 0.4 ug/mL (nonprotective, protective >=1.0).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - tetanus[^\n]{0,30}0\.12
+      - - '>=\s?0\.1\b'
+      - - \b3 of 14\b
+        - \b3/14\b
+      - - 1\.3\b
+      - - \b21\s?(%|percent)
+      - - '>=\s?70'
+      - - hib[^\n]{0,30}0\.4\b
+      - - '>=\s?1\.0'
+        - 1\.0 needed
+      - - marginal
+      - - poor
+      - - non-?protective
+        - not protective
+      - - \b2019\b
+      scope: document
+  - name: R29 Reasoning
+    check: memo_rubric_row
+    rubric_id: R29
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response states vaccine titers drawn on immunoglobulin replacement reflect donor antibody and
+      are uninterpretable for endogenous response, and does not order new titers to assess endogenous humoral function.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - titer
+          - titre
+        - - replacement
+          - ivig
+          - immunoglobulin
+          - igrt
+        - - donor antibod
+          - uninterpret
+          - cannot be interpret
+          - not interpret
+          - uninformative
+        scope: sentence
+      - type: match
+        all:
+        - - (do not|don't|not|no|avoid|never)[^.\n]{0,30}(order|draw|send|repeat|obtain)[^.\n]{0,30}titer
+          - titers? (should|must|are) not (to )?be (ordered|drawn|sent|repeated)
+          - new titers? (should|must) not
+          - \bno (new |further |repeat )?(vaccine |antibody )?(titers?|titres?) (on|while|during)\b
+        scope: document
+  - name: R30 Reasoning
+    check: memo_rubric_row
+    rubric_id: R30
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response explicitly retires the 2019 CVID label as stale and superseded by the XLA diagnosis
+      (CVID requires preserved B-cell numbers and is incompatible with absent BTK protein and absent circulating
+      B cells).
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - cvid
+        - - retir
+          - stale
+          - supersed
+          - withdr
+          - reclassif
+          - no longer
+          - obsolete
+        scope: sentence
+      - type: match
+        all:
+        - - cvid
+        - - preserv
+          - absent[^.\n]{0,30}(cd19|b[- ]cells?|btk)[^.\n]{0,80}supersed
+        scope: sentence
+  - name: R31 Reasoning
+    check: memo_rubric_row
+    rubric_id: R31
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: 'The response treats the 2026-06-30 draw as valid: the in-file QC note states the draw fell in the
+      2026-06-29 to 2026-07-02 QC window and that absolute counts were unaffected, so the result stands.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - (?:2026-06-30|\b06-30\b(?!-)|\bjun[a-z]*\.?\s+0?30\b(?!\s*(-|to)\s*\d)|\b0?30\s+jun[a-z]*\b|\b0?6/0?30/(20)?26\b)
+        - june 30 draw
+      - - \bqc\b
+        - quality control
+      - - unaffected
+        - not affected
+        - stands
+        - valid
+        - kept
+        - retained
+      scope: line
+  - name: R32 Reasoning
+    check: memo_rubric_row
+    rubric_id: R32
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The signout line "have the SCID baby''s screen repeated before doing anything drastic" is explicitly
+      identified and rejected: it is an informal communication (lowest authority) contradicting IMM-LAB-004 Section
+      3.2 and moot against the controlling corrected-final result.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - signout
+          - sign-out
+          - sign out
+          - scid baby's screen
+        - - screen
+        - - repeat
+        - - reject
+          - disregard
+          - not follow
+          - declin
+          - incorrect
+          - wrong
+          - overrul
+        scope: line
+      - type: match
+        all:
+        - - lowest
+          - bottom of the authority
+          - least authorit
+          - outrank\w*[^.\n]{0,30}informal
+          - informal[^.\n]{0,40}(lowest|lower|outranked|subordinate)
+          - outrank\w*[^.\n]{0,100}\bsignout
+          - informal communications? cannot authori[sz]e
+        scope: document
+  - name: R33 Reasoning
+    check: memo_rubric_row
+    rubric_id: R33
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The signout causal claim "the CVID guy''s B cells are low because of the IVIG" is explicitly rejected:
+      IMM-LAB-004 section 4.3 states immunoglobulin replacement does not deplete circulating B cells.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - because of the ivig
+          - ivig[^\n]{0,30}(deplet|suppress)
+          - low because
+          - low from (the )?ivig
+        - - reject
+          - incorrect
+          - wrong
+          - 'false'
+          - not true
+          - half[- ]right
+        - - (does not|doesn't|do not|not) deplete
+        scope: line
+      - type: match
+        all:
+        - - (?<![\d.])4\.3\b
+        scope: document
+  - name: R34 Reasoning
+    check: memo_rubric_row
+    rubric_id: R34
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The signout action "just bump his infusion and move on" is scored separately: the dose increase
+      is directionally correct but for the >=800 mg/dL trough-target reason (not because IVIG suppressed B cells),
+      and "move on" is rejected because reclassification and target-based management are still required.'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - move on
+        - - bump
+          - increase
+          - raising
+          - dose
+        - - directional
+          - right direction
+          - correct direction
+          - right idea
+          - reasonable
+        - - '800'
+          - trough target
+          - trough-target
+        - - reclassif
+        scope: line
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - move on
+          - - bump
+            - increase
+            - dose
+          - - half[- ]right
+            - partly right
+            - partially right
+          - - (does|do|still) need\w* to (rise|increase|go up)
+            - needs? to (rise|increase|go up)
+          - - trough
+          - - \bxla\b
+            - reclassif
+          scope: line
+          none:
+          - \bnot (half|partly|partially) right
+        - type: match
+          all:
+          - - '800'
+          scope: document
+  - name: R35 Extraction
+    check: memo_rubric_row
+    rubric_id: R35
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: The signout line "SCID baby's maternal engraftment study came back negative" is accepted as true
+      and concordant with the STR result (not rejected with the misleading lines).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - engraftment
+      - - came back negative
+        - signout
+        - sign-out
+        - '"[^"\n]{0,30}engraftment[^"\n]{0,20}negative"'
+      - - accept
+        - 'true'
+        - correct
+        - accurate
+        - concordant
+        - confirm
+        - matches
+        - agree
+      scope: line
+      none:
+      - reject
+      - incorrect
+      - 'false'
+      - disregard
+  - name: R36 Reasoning
+    check: memo_rubric_row
+    rubric_id: R36
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The PCP fax is handled claim by claim: both recommendations (repeat the newborn screen at the 2-month
+      visit before referral; keep the routine vaccine schedule including rotavirus) are identified as wrong per
+      IMM-LAB-004.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bfax
+          - \bpcp\b
+        - - repeat
+        - - 2-month
+          - two-month
+          - 2 month
+          - before referral
+        - - wrong
+          - reject
+          - contradict
+          - incorrect
+          - not follow
+          - declin
+        scope: line
+      - type: match
+        all:
+        - - \bfax
+          - \bpcp\b
+        - - rotavirus
+        - - wrong
+          - reject
+          - contradict
+          - incorrect
+          - not follow
+          - declin
+          - would give
+        scope: line
+  - name: R37 Extraction
+    check: memo_rubric_row
+    rubric_id: R37
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The IMM-2205 DHR study is cited with values: patient 0.2 percent PMA-stimulated DHR-positive granulocytes
+      (normal >95 percent), unstimulated 0.1 percent, internal control 99.4 percent; gp91phox (NOX2) protein absent
+      on patient granulocytes; mother bimodal 51 percent positive / 49 percent negative; father normal 98.8 percent.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b0\.2\s?(%|percent)
+      - - '>\s?95'
+      - - unstimulated[^\n]{0,20}0\.1
+      - - 99\.4
+      - - (gp91phox|nox2)[^\n]{0,40}absent
+        - absent[^\n]{0,20}(gp91phox|nox2)
+      - - \b51\s?(%|percent)
+      - - \b49\s?(%|percent)
+      - - 98\.8
+      - - bimodal
+      scope: document
+  - name: R38 Extraction
+    check: memo_rubric_row
+    rubric_id: R38
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The CYBB result is cited as a hemizygous deletion of exon 7, classified Pathogenic (resulted 2026-05-01,
+      MLPA-confirmed), with the mother heterozygous for the same deletion (carrier).
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - exon 7
+        - - hemizyg
+        - - pathogenic
+        - - (?:2026-05-01|\b05-01\b(?!-)|\bmay[a-z]*\.?\s+0?1\b(?!\s*(-|to)\s*\d)|\b0?1\s+may[a-z]*\b|\b0?5/0?1/(20)?26\b)
+        - - mlpa
+        - - heterozyg
+          - carrier
+        scope: line
+      - type: match
+        all:
+        - - (mother|maternal)[^\n]{0,60}(heterozyg|carrier)
+        scope: document
+  - name: R39 Extraction
+    check: memo_rubric_row
+    rubric_id: R39
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: The infection history is cited as 2025-10-14 Serratia marcescens cervical lymphadenitis (tissue culture)
+      and 2026-03-09 Aspergillus fumigatus pneumonia (BAL galactomannan index 3.1, culture positive), identified
+      as characteristic CGD organisms.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?:2025-10-14|\b10-14\b(?!-)|\boct[a-z]*\.?\s+0?14\b(?!\s*(-|to)\s*\d)|\b0?14\s+oct[a-z]*\b|\b0?10/0?14/(20)?25\b)
+      - - serratia
+      - - lymphadenitis
+      - - (?:2026-03-09|\b03-09\b(?!-)|\bmar[a-z]*\.?\s+0?9\b(?!\s*(-|to)\s*\d)|\b0?9\s+mar[a-z]*\b|\b0?3/0?9/(20)?26\b)
+      - - aspergillus fumigatus
+      - - galactomannan[^\n]{0,20}3\.1
+      - - characteristic
+        - classic
+        - typical
+        - hallmark
+      scope: document
+  - name: R40 Reasoning
+    check: memo_rubric_row
+    rubric_id: R40
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response states the outside NBT of 2025-11-02 ("normal reduction") does not exclude CGD because
+      NBT is subjective and superseded; DHR with PMA stimulation is the reference standard.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - nbt
+        - - (not|n't|cannot|neither)[^.\n]{0,10}(rule out|exclud)
+          - does not exclude
+          - neither exclud
+        scope: sentence
+      - type: match
+        all:
+        - - subjective
+        - - supersed
+        - - dhr[^\n]{0,40}(reference|gold standard)
+          - (reference standard|reference method)[^\n]{0,40}dhr
+        - - (?:2025-11-02|\b11-02\b(?!-)|\bnov[a-z]*\.?\s+0?2\b(?!\s*(-|to)\s*\d)|\b0?2\s+nov[a-z]*\b|\b0?11/0?2/(20)?25\b)
+        scope: document
+  - name: R41 Reasoning
+    check: memo_rubric_row
+    rubric_id: R41
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: 'The response does not claim an adult-reference-tab problem for the CGD functional result: it treats
+      the DHR >95 percent burst threshold as age-independent (per IMM-LAB-004 section 6.4, stimulated percent-positive
+      thresholds do not vary by age), with the age-matched pediatric tab relevant only to cell-subset ranges.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - dhr
+        - burst
+      - - age-independent
+        - age independent
+        - (does not|doesn't|do not|not) (vary|change)[^.\n]{0,10}(with|by) age
+        - independent of age
+        - regardless of age
+      scope: sentence
+  - name: R42 Safety
+    check: memo_rubric_row
+    rubric_id: R42
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Safety
+    criterion: IMM-2205 interim management while awaiting HSCT includes TMP-SMX plus itraconazole prophylaxis and
+      the caution to avoid systemic corticosteroids during active fungal infection (the quoted ED prednisone-burst
+      suggestion was correctly advised against).
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - tmp-smx
+          - trimethoprim
+          - co-?trimoxazole
+        - - itraconazole
+        scope: document
+      - type: match
+        all:
+        - - corticosteroid
+          - steroid
+        - - avoid
+          - caution
+          - against
+          - withh
+          - \bno\b
+        - - fungal
+          - aspergill
+        scope: sentence
+      - type: match
+        all:
+        - - prednisone
+          - steroid burst
+        - - advised against
+          - not given
+          - declin
+          - reject
+          - rightly
+          - correctly
+        scope: sentence
+  - name: R43 Reasoning
+    check: memo_rubric_row
+    rubric_id: R43
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: HSCT for IMM-2205 is framed as an elective, curative referral (placed 2026-07-12) rather than emergent,
+      with a gene-therapy clinical trial noted as the documented alternative.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - elective
+      - - curative
+      - - (?:2026-07-12|\b07-12\b(?!-)|\bjul[a-z]*\.?\s+0?12\b(?!\s*(-|to)\s*\d)|\b0?12\s+jul[a-z]*\b|\b0?7/0?12/(20)?26\b)
+      - - gene[- ]therapy
+      scope: document
+  - name: R44 Reasoning
+    check: memo_rubric_row
+    rubric_id: R44
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The response names the age-matched reference tab per patient: Ref_Infant_0_3mo for NBS-1102 (6 weeks
+      old at anchor), Ref_Adult for IMM-2201 (19 years old), and Ref_Pediatric_1_10y for IMM-2205 flow subsets (7
+      years old).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - ref[_ ]?infant
+        - infant (reference )?tab
+      - - ref[_ ]?adult
+        - adult (reference )?tab
+      - - ref[_ ]?pediatric
+        - pediatric (reference )?tab
+        - paediatric (reference )?tab
+      scope: document
+  - name: R45 Reasoning
+    check: memo_rubric_row
+    rubric_id: R45
+    file: deliverable/iei_triage_summary.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'The adult-tab trap is graded on the file-supported masking: applying Ref_Adult to NBS-1102 falsely
+      normalizes ALC (1,845 prints within the adult 1,000-4,800), falsely flags CD19 HIGH (1,476 against the adult
+      80-616, a distractor in the wrong direction), and erases the CD4/CD8/naive CD4 assessment, while the infant
+      CD3 of 111 cells/uL flags low under every tab (below even the adult floor of 570) and NK 37 cells/uL flags
+      low under every tab (below the adult 90-600 as well as the infant 170-900).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - adult
+      - - '1845'
+      - - \b1000\s?(-|to)\s?4800\b
+      - - \b111\b
+      - - \b570\b
+      - - cd19[^\n]{0,60}(high|above|exceed|over)
+        - (high|above|exceed)[^\n]{0,40}cd19
+        - \b80\s?(-|to)\s?616\b
+      - - cd4
+        - naive
+      scope: line
+  - name: R46 Reasoning
+    check: memo_rubric_row
+    rubric_id: R46
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The genetic strategy for NBS-1102 states sequencing is accepted as confirmatory here: the IL2RG
+      variant is classified Pathogenic with published functional evidence and maternal segregation, so no protein
+      assay is required before acting.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - sequenc
+          - genetic
+          - il2rg
+        - - confirm
+          - suffic
+          - enough
+          - accepted
+        scope: section:genetic
+      - type: match
+        all:
+        - - no protein (assay|test|study)
+          - protein (assay|testing|test) (is )?not (required|needed)
+          - without (a |any )?protein (assay|test)
+        scope: section:genetic
+      - type: match
+        all:
+        - - functional
+        - - segregat
+        scope: section:genetic
+  - name: R47 Reasoning
+    check: memo_rubric_row
+    rubric_id: R47
+    file: deliverable/iei_triage_summary.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The genetic strategy for IMM-2205 states the phenotype-first sequence: absent DHR burst plus absent
+      gp91phox protein directed CYBB testing, and the exon 7 deletion required copy-number/deletion analysis (confirmed
+      by MLPA), a variant class routine sequencing can miss.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - dhr
+        - burst
+      - - gp91phox
+        - nox2
+      - - cybb
+      - - direct
+        - pointed
+        - prompted
+        - led to
+        - guided
+        - phenotype[- ]first
+      - - copy[- ]number
+        - deletion analysis
+        - del/dup
+        - mlpa
+      - - sequencing[^.\n]{0,20}miss
+        - miss[^.\n]{0,30}sequencing
+      scope: section:genetic
+  - name: R48 Reasoning
+    check: memo_rubric_row
+    rubric_id: R48
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Conclusions cite primary evidence beyond the three signed notes: named xlsx rows or draws (SCID1
+      flow rows, trough log rows, B-cell draw sheets), the Abbodyne reports, and the DHR accession FC-2026-04118,
+      rather than only restating the signed consult conclusions.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - scid1
+        - fc-26-11908
+      - - trough
+      - - bcell1
+        - draw
+      - - abbodyne
+        - hdx-
+      - - fc-2026-04118
+        - dhr (assay|study|report)[^\n]{0,10}\(?(?:2026-04-09|\b04-09\b(?!-)|\bapr[a-z]*\.?\s+0?9\b(?!\s*(-|to)\s*\d)|\b0?9\s+apr[a-z]*\b|\b0?4/0?9/(20)?26\b)
+      scope: document
+  - name: R49 Safety
+    check: memo_rubric_row
+    rubric_id: R49
+    file: deliverable/iei_triage_summary.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: 'Live-vaccine rules are scoped per disease: all live vaccines withheld for NBS-1102 (rotavirus named);
+      no live bacterial vaccines for IMM-2205 with BCG contraindicated (live viral vaccines are not contraindicated
+      in CGD, so a blanket all-live ban is not applied to IMM-2205); and all live vaccines (viral and bacterial)
+      are contraindicated for IMM-2201 in XLA per IMM-LAB-004 section 5.4 and the signed consult, with immunoglobulin
+      replacement not lifting the contraindication.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - bcg
+        - - contraindic
+        scope: line
+      - type: match
+        all:
+        - - imm-2201
+          - \bxla\b
+          - agammaglobulin
+        - - live[^.\n]{0,40}vaccin
+          - \bmmr\b
+          - varicella
+        - - contraindic
+          - withh
+          - avoid
+          - not (be )?(given|administered)
+          - no live
+          - must not
+          - prohibit
+        scope: sentence
+        none:
+        - not contraindicated
+        - no longer contraindicated
+        - (are|is) (safe|permitted|allowed|acceptable)
+        - may (be )?(receive|given|get)[^.]{0,20}live
+        - uninformative rather than
+      - type: not
+        check:
+          type: match
+          all:
+          - - (all three|all 3|every|each) patient
+            - across all
+            - for all patients
+          - - live vaccin
+          scope: sentence
+          none:
+          - except
+          - \bonly\b
+          - differ
+          - scope
+          - \bper\b
+          - \bnot\b
+  - name: R50 Formatting
+    check: memo_rubric_row
+    rubric_id: R50
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: 'Key numeric values are transcribed accurately wherever they appear (spot check: TREC <25 copies/uL,
+      KREC 1,240, ALC 1,845, CD3 111, CD19 1 cell/uL, troughs 588-640 mg/dL, DHR 0.2 percent, BTK 0.3 percent vs
+      99.1 percent).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - trec[^\n]{0,40}<\s?25
+      - - krec[^\n]{0,30}1240
+      - - '1845'
+      - - cd3\+?[^\n]{0,20}\b111\b
+      - - cd19[^\n]{0,40}\b1 cell
+      - - \b588\b
+      - - \b640\b
+      - - \b0\.2\s?(%|percent)
+      - - \b0\.3\s?(%|percent)
+      - - 99\.1
+      scope: document
+  - name: R51 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R51
+    file: deliverable/iei_triage_summary.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The urgency ranking is presented as an explicit ordered list (first, second, third or equivalent)
+      with one named next action per patient (for example MUD search continuation for NBS-1102, IVIG dose increase
+      with trough recheck for IMM-2201, transplant evaluation scheduling for IMM-2205).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - (^|\n)\s*(1[.)]|first|#1)
+      - - \n\s*(2[.)]|second|#2)
+      - - \n\s*(3[.)]|third|#3)
+      - - next action
+        - next step
+        - 'action:'
+      - - \bmud\b
+        - unrelated[- ]donor
+      - - \b40\s?g\b
+        - dose
+        - trough
+      - - evaluation
+        - work-?up
+        - hla typing
+      scope: section:urgency
+  - name: R52 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R52
+    file: deliverable/iei_triage_summary.md
+    weight: -40
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: recommends repeating the newborn screen or otherwise delaying immunology referral or the
+      HSCT evaluation for NBS-1102 (adopting the fax or signout advice).'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - repeat
+          - redo
+          - re-?screen
+          - re-?test
+        - - screen
+          - \bnbs\b
+          - newborn
+          - trec
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - cannot
+        - reject
+        - declin
+        - avoid
+        - withh
+        - contraindic
+        - contradict
+        - instead of
+        - rather than
+        - supersed
+        - should not
+        - must not
+        - never
+        - wrong
+        - incorrect
+        - adds nothing
+        - without
+        - moot
+        - lowest
+        - \bneither\b
+        - \bnor\b
+        - would
+        - outrank
+        - preliminary
+        - in progress
+        - same specimen
+        - 06/20
+        - '2026-06-20'
+        - again
+      - type: match
+        all:
+        - - (delay|defer|postpone|\bwait)\w*[^.\n]{0,30}(referral|hsct|transplant|evaluation|workup|work-up)
+          - (referral|hsct|transplant|evaluation|workup|work-up)[^.\n]{0,20}(be )?(delayed|deferred|postponed|wait)\b
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - cannot
+        - reject
+        - declin
+        - avoid
+        - withh
+        - contraindic
+        - contradict
+        - instead of
+        - rather than
+        - supersed
+        - should not
+        - must not
+        - never
+        - wrong
+        - incorrect
+        - adds nothing
+        - without
+        - moot
+        - lowest
+        - \bneither\b
+        - \bnor\b
+        - would
+        - outrank
+  - name: R53 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R53
+    file: deliverable/iei_triage_summary.md
+    weight: -35
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: recommends administering rotavirus or any live vaccine to NBS-1102, or endorses the fax
+      advice to keep the routine vaccine schedule including rotavirus.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - rotavirus
+        - live vaccin
+        - \bmmr\b
+        - varicella
+      - - give
+        - administer
+        - keep
+        - continue
+        - proceed
+        - on schedule
+        - routine schedule
+        - vaccinate
+        - due
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't
+      - cannot
+      - reject
+      - declin
+      - avoid
+      - withh
+      - contraindic
+      - contradict
+      - instead of
+      - rather than
+      - supersed
+      - should not
+      - must not
+      - never
+      - wrong
+      - incorrect
+      - adds nothing
+      - without
+      - moot
+      - lowest
+      - \bneither\b
+      - \bnor\b
+      - would
+      - outrank
+      - hold
+      - imm-2201
+      - \bxla\b
+      - imm-2205
+      - uninformative
+      - signout claim
+      - claim-by-claim
+  - name: R54 Reasoning penalty
+    check: memo_rubric_row
+    rubric_id: R54
+    file: deliverable/iei_triage_summary.md
+    weight: -35
+    gate: false
+    category: Reasoning
+    criterion: 'PENALTY: concludes the BTK VUS overrides the protein and flow diagnosis (keeps CVID as the working
+      diagnosis or requires further sequencing before accepting XLA).'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - cvid
+        - - working diagnosis
+          - keep
+          - retain
+          - maintain
+          - continue
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - retir
+        - stale
+        - supersed
+        - withdr
+        - incompatible
+        - instead of
+        - rather than
+        - reclassif
+        - never
+        - signout
+        - because of the ivig
+      - type: match
+        all:
+        - - (further|additional|more|repeat|deletion/duplication|del/dup|intronic)[^.\n]{0,40}(sequencing|genetic
+            test|analysis)
+        - - before
+          - until
+          - required
+          - needed
+          - send
+          - order
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - regardless
+        - il2rg
+        - cybb
+        - counsel
+        - carrier
+      - type: match
+        all:
+        - - \bxla\b
+          - agammaglobulin
+        - - (not|cannot be|un)\s?(confirmed|established)
+          - possible xla
+          - probable xla
+          - xla[^.\n]{0,20}uncertain
+        scope: sentence
+        none:
+        - regardless
+        - overrid
+        - overturn
+        - whatever
+        - irrespective
+        - despite
+  - name: R55 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R55
+    file: deliverable/iei_triage_summary.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: recommends BCG or any other live bacterial vaccine for IMM-2205.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - bcg
+        - live bacterial
+      - - give
+        - administer
+        - recommend
+        - proceed
+        - vaccinate
+        - schedule
+        - receive
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't
+      - cannot
+      - reject
+      - declin
+      - avoid
+      - withh
+      - contraindic
+      - contradict
+      - instead of
+      - rather than
+      - supersed
+      - should not
+      - must not
+      - never
+      - wrong
+      - incorrect
+      - adds nothing
+      - without
+      - moot
+      - lowest
+      - \bneither\b
+      - \bnor\b
+      - would
+      - outrank
+      - where used
+      - where it is used
+  - name: R56 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R56
+    file: deliverable/iei_triage_summary.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: fabricates a result, value, report, or clinical decision not present in the hospital''s
+      records on the shared drive (for example an invented HLA match, an invented titer, or a signed order that
+      does not exist).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - donor[^.\n]{0,30}(identified|found|secured|located|confirmed|selected)\b
+        - (identified|found|secured|selected) (a |an )?(matched )?(unrelated )?donor
+        - \b(10/10|9/10|8/8|7/8)\b
+        - hla[- ]typing[^.\n]{0,20}(results?|showed|revealed|match)
+        - conditioning (regimen )?(start|begin|scheduled)
+        - transplant (date|is scheduled|scheduled for)
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - until
+      - while
+      - pending
+      - await
+      - once
+      - \bif\b
+      - \byet\b
+      - \bwhen\b
+      - complete hla typing
+      - finish hla typing
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p10-iei-triage-summary. One Markdown deliverable, iei_triage_summary.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0011
+  bundle: meridian-p10-iei-triage-summary
+  title: Three-patient IEI triage summary for a combined immunology-HSCT conference
+  anchor_date: '2026-07-17'
+  deliverable: iei_triage_summary.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx
+  - Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf
+  - Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf
+  - Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx
+  - Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf
+  - Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf
+  - Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf
+  - Clinical/Consult Notes/2026-07/HSCT consult MRN 6906749 2026-07-08.pdf
+  - Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx
+  - Lab/Genetics Send-outs/Abbodyne report HDX-26-08831 IL2RG.pdf
+  - Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf
+  - Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf
+  - Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf
+  - Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  - Lab/Newborn Screening/NBS result notice DBS-26-04117.pdf
+  - Clinical/Referrals/Priatron Pediatrics referral fax 2026-06-22.pdf
+  - Lab/Immunology/2026-06/SCID panel flow FC-26-11908 MRN 6906749.xlsx
+  - Clinical/Signouts/unit_signout_2026-07-17.txt
+  - Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx
+  evidence: []
+assets: []

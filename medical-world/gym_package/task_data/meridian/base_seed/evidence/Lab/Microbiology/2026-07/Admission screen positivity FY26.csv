@@ -1,0 +1,51 @@
+month,screen,method,tested,positive,positivity_pct,pre_admission_or_outpatient,inpatient_admission,rejected,main_rejection_reason,median_tat_h,comment
+2025-09,MRSA nares PCR,PCR-3,636,39,6.1,214,422,5,Wrong site,18.9,Batch rerun
+2025-09,VRE rectal chromogenic,"Chromogenic agar, 48 h",270,17,6.3,62,208,1,No label,20.0,
+2025-09,CRE rectal chromogenic,"Chromogenic agar, 48 h",208,1,0.5,79,129,3,Over 24 h,13.7,IPC audit month
+2025-09,C. difficile PCR (tcdB),PCR-3,406,53,13.1,140,266,5,No label,21.0,
+2025-09,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",75,17,22.7,30,45,2,Wrong site,19.0,
+2025-10,MRSA nares PCR,PCR-3,810,45,5.6,274,536,3,Over 24 h,19.3,
+2025-10,VRE rectal chromogenic,"Chromogenic agar, 48 h",235,14,6.0,93,142,1,Insufficient fecal material,17.9,Batch rerun
+2025-10,CRE rectal chromogenic,"Chromogenic agar, 48 h",143,1,0.7,48,95,4,Over 24 h,14.1,IPC audit month
+2025-10,C. difficile PCR (tcdB),PCR-3,391,39,10.0,112,279,0,No label,20.7,Batch rerun
+2025-10,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",109,20,18.3,35,74,5,Insufficient fecal material,14.9,Reagent lot change
+2025-11,MRSA nares PCR,PCR-3,686,40,5.8,268,418,3,Dry swab,15.7,IPC audit month
+2025-11,VRE rectal chromogenic,"Chromogenic agar, 48 h",319,17,5.3,102,217,5,No label,17.6,IPC audit month
+2025-11,CRE rectal chromogenic,"Chromogenic agar, 48 h",177,3,1.7,45,132,5,Dry swab,16.3,IPC audit month
+2025-11,C. difficile PCR (tcdB),PCR-3,500,42,8.4,123,377,5,No label,17.6,Batch rerun
+2025-11,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",64,16,25.0,21,43,1,Dry swab,21.6,Courier delay
+2025-12,MRSA nares PCR,PCR-3,787,68,8.6,315,472,5,Wrong site,14.9,Reagent lot change
+2025-12,VRE rectal chromogenic,"Chromogenic agar, 48 h",269,18,6.7,95,174,4,Dry swab,17.5,Courier delay
+2025-12,CRE rectal chromogenic,"Chromogenic agar, 48 h",230,1,0.4,76,154,2,Over 24 h,16.1,
+2025-12,C. difficile PCR (tcdB),PCR-3,394,38,9.6,157,237,3,No label,19.2,
+2025-12,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",78,20,25.6,19,59,4,Wrong site,16.0,Batch rerun
+2026-01,MRSA nares PCR,PCR-3,777,47,6.0,196,581,0,Insufficient fecal material,18.8,
+2026-01,VRE rectal chromogenic,"Chromogenic agar, 48 h",267,17,6.4,81,186,0,Over 24 h,21.0,Batch rerun
+2026-01,CRE rectal chromogenic,"Chromogenic agar, 48 h",237,5,2.1,96,141,1,Wrong site,17.9,Courier delay
+2026-01,C. difficile PCR (tcdB),PCR-3,405,37,9.1,121,284,4,Wrong site,14.3,Courier delay
+2026-01,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",66,17,25.8,20,46,4,Wrong site,15.7,
+2026-02,MRSA nares PCR,PCR-3,692,55,7.9,165,527,5,Over 24 h,21.2,
+2026-02,VRE rectal chromogenic,"Chromogenic agar, 48 h",222,15,6.8,57,165,6,Over 24 h,16.0,
+2026-02,CRE rectal chromogenic,"Chromogenic agar, 48 h",232,1,0.4,84,148,1,Dry swab,17.6,
+2026-02,C. difficile PCR (tcdB),PCR-3,435,51,11.7,151,284,1,No label,17.4,
+2026-02,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",121,30,24.8,42,79,0,No label,14.9,IPC audit month
+2026-03,MRSA nares PCR,PCR-3,729,41,5.6,171,558,1,Dry swab,19.7,
+2026-03,VRE rectal chromogenic,"Chromogenic agar, 48 h",305,13,4.3,95,210,2,Insufficient fecal material,19.2,Courier delay
+2026-03,CRE rectal chromogenic,"Chromogenic agar, 48 h",148,3,2.0,41,107,1,Insufficient fecal material,21.7,IPC audit month
+2026-03,C. difficile PCR (tcdB),PCR-3,422,37,8.8,107,315,4,Insufficient fecal material,16.6,Reagent lot change
+2026-03,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",77,19,24.7,28,49,4,Wrong site,19.7,
+2026-04,MRSA nares PCR,PCR-3,794,49,6.2,301,493,4,Over 24 h,14.5,Reagent lot change
+2026-04,VRE rectal chromogenic,"Chromogenic agar, 48 h",261,20,7.7,72,189,1,Wrong site,14.0,IPC audit month
+2026-04,CRE rectal chromogenic,"Chromogenic agar, 48 h",155,3,1.9,51,104,2,Wrong site,16.8,Batch rerun
+2026-04,C. difficile PCR (tcdB),PCR-3,492,63,12.8,155,337,0,Over 24 h,15.3,
+2026-04,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",78,17,21.8,25,53,1,Wrong site,20.7,
+2026-05,MRSA nares PCR,PCR-3,697,39,5.6,162,535,3,Wrong site,20.9,
+2026-05,VRE rectal chromogenic,"Chromogenic agar, 48 h",252,19,7.5,89,163,5,No label,18.9,
+2026-05,CRE rectal chromogenic,"Chromogenic agar, 48 h",156,1,0.6,59,97,1,Insufficient fecal material,22.5,IPC audit month
+2026-05,C. difficile PCR (tcdB),PCR-3,448,50,11.2,176,272,3,Over 24 h,19.3,
+2026-05,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",80,21,26.2,26,54,2,Dry swab,22.7,Reagent lot change
+2026-06,MRSA nares PCR,PCR-3,772,61,7.9,216,556,6,No label,15.7,IPC audit month
+2026-06,VRE rectal chromogenic,"Chromogenic agar, 48 h",243,13,5.3,81,162,1,Over 24 h,17.1,
+2026-06,CRE rectal chromogenic,"Chromogenic agar, 48 h",150,1,0.7,39,111,0,No label,16.3,
+2026-06,C. difficile PCR (tcdB),PCR-3,480,54,11.2,135,345,2,Insufficient fecal material,15.8,Courier delay
+2026-06,"Group B strep, antenatal screen","Enrichment broth, chromogenic agar",124,31,25.0,32,92,0,Wrong site,16.5,

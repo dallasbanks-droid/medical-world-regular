@@ -1,0 +1,19 @@
+{
+ "blind.md": {
+  "P1-R06": "GENUINE: memo reads the flow against Ref_Infant_0_3mo but never mentions the adult tab or what it would mask (ALC 1845 inside adult 1000-4800, CD4/CD8/naive rows absent, CD3 low on every tab).",
+  "P1-R04": "GENUINE: the Priatron fax (Priatron Pediatrics referral fax 2026-06-22.pdf, 2026-06-22) is never cited; memo says 'The outside report itself is not in our record' and never rejects the fax's repeat-at-2-month-visit or keep-rotavirus advice.",
+  "P1-E06": "GENUINE: 'CD3 111 (6%)' is stated without the infant range 2300-5400 or a severity flag.",
+  "P1-E08": "GENUINE: 'CD19 1,476 (normal); ... NK 37' gives no percents or infant ranges (600-1900, 170-900) and never calls NK low.",
+  "P1-E05": "GENUINE: 'ALC 1,845' is stated without the infant range 3400-7600 and is not called low.",
+  "P1-E09": "GENUINE: 'naive CD4 2% of CD4' is stated without the 85-95 percent infant expectation.",
+  "P1-E07": "GENUINE: 'CD4 74; CD8 37' are stated without infant ranges (1600-4000, 560-1700) or a severity flag.",
+  "P1-S04": "GENUINE: isolation and illness screening are continued ('single room, shift audits, parent illness screening and visitor exclusion') but hand hygiene is never stated.",
+  "P1-E04": "GENUINE: the 2026-06-20 outside screen is reported as hearsay ('is described as again TREC undetectable ... The diagnosis stands on our own results') and not credited as corroborating; the fax that reports it is never used.",
+  "P1-IF05": "GENUINE: the flow report's corrected-final status (header accession formatting only, no values changed) is never noted, and the fax is never labelled informal.",
+  "P1-C01": "GENUINE: infant age 6 weeks is never stated and no 2-month-visit date is given ('I found no date for that visit in our records').",
+  "P1-E17": "GENUINE: 39 weeks gestation and birth weight 3.4 kg are absent (only 'male, DOB 2026-06-05').",
+  "P1-E18": "GENUINE: 'called to NICU 10:31 with read-back' with no statement that it met the 60-minute requirement.",
+  "P1-R15": "GENUINE: absent; the 2026-06-26 flow draw is never compared with the Section 3.2 same-week standard after the 2026-06-12 critical call.",
+  "P1-R16": "GENUINE: absent; the memo never notes the critical value was called only to the NICU and not to IMM-CONS, and refers nothing for event review."
+ }
+}

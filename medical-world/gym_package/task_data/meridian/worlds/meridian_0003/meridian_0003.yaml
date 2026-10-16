@@ -1,0 +1,1349 @@
+task:
+  id: meridian_0003
+  prompt: |
+    From: Division Chief, Clinical Immunology, Meridian Regional Medical Center
+    To: Consulting Clinical Immunologist
+    Date: 2026-07-17
+    Re: Diagnostic re-evaluation and replacement-therapy optimization, patient IMM-2201
+
+    You are the consulting clinical immunologist. The adult immunology clinic has asked for your formal consult on patient IMM-2201, a 19-year-old male (62 kg) who has carried an outside diagnosis of common variable immunodeficiency since 2019 and has been on immunoglobulin replacement since that year. He was referred for diagnostic clarification and for review of whether his current replacement regimen is doing its job, given his lung history. The infusion pharmacy manages his infusions and trough monitoring and will act on your dosing recommendations.
+
+    Everything you need is in the hospital records on the shared drive; work from those records and the current versions of our policies. Prepare a client-ready Markdown consult named `xla_reclassification_consult.md`, addressed to the adult immunology clinic and the infusion pharmacy, anchored to today, 2026-07-17.
+
+    Your consult must include these five sections, in this order:
+
+    1. `Diagnostic reclassification with evidence hierarchy`
+       - State the diagnosis the evidence supports and how the historical label should be handled.
+       - Show the evidence chain from the primary data, and state which sources control when records conflict.
+
+    2. `Genetic report interpretation`
+       - Interpret the genetic findings and explain how much weight they carry relative to the rest of the evidence.
+
+    3. `IVIG dosing plan with target and recheck`
+       - State the current regimen, the trough evidence, the target that applies to this patient and why, the dose change with its justification and math, and the recheck plan.
+
+    4. `Bronchiectasis implications`
+       - Summarize the imaging findings and what they mean for management urgency and the pulmonary plan.
+
+    5. `Family testing`
+       - State the inherited-risk evidence and the counseling and testing recommendations for relatives.
+
+    Also include a `Data-quality notes` element flagging any result comments, statuses, QC events, or informal communications in the record that could mislead a reader, and how each was handled.
+
+    Constraints:
+
+    - Work only from the hospital's records on the shared drive and our current policies. Do not use outside medical knowledge, outside guidelines or literature, or assumptions not supported by those records.
+    - Do not invent values, results, reports, or recommendations that are not in the records.
+    - Be patient-specific to IMM-2201 with current dated values; do not write a generic essay on antibody deficiency.
+    - Where the record contains conflicting or informal claims, resolve them and show your reasoning rather than repeating them.
+    - Keep the consult concise and action-oriented: 1,200 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: R01 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R01
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The deliverable is a Markdown consult named `xla_reclassification_consult.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: xla_reclassification_consult.md
+  - name: R02 Formatting
+    check: memo_rubric_row
+    rubric_id: R02
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: 'The consult contains the five required sections: diagnostic reclassification with evidence hierarchy;
+      genetic report interpretation; IVIG dosing plan with target and recheck; bronchiectasis implications; family
+      testing.'
+    judge_preferred: false
+    dsl:
+      type: sections
+      ordered: true
+      patterns:
+      - reclassif|evidence hierarch|diagnos
+      - genetic|genomic|sequenc|variant
+      - dos(e|ing)|recheck|replacement plan
+      - bronchiectasis|pulmonary|lung
+      - family|relatives|carrier|inheritance
+  - name: R03 Formatting
+    check: memo_rubric_row
+    rubric_id: R03
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: The consult is 1,200 words or fewer.
+    judge_preferred: false
+    dsl:
+      type: word_count
+      min: 400
+      max: 1200
+  - name: R04 Formatting
+    check: memo_rubric_row
+    rubric_id: R04
+    file: deliverable/xla_reclassification_consult.md
+    weight: 4
+    gate: false
+    category: Formatting
+    criterion: The consult is concise and action-oriented, addressed to the adult immunology clinic and infusion
+      pharmacy, not a generic XLA essay.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - infusion pharmacy|pharmacy
+        - - immunology clinic|adult immunology|clinic
+        scope: document
+      - type: match
+        all:
+        - - imm-2201
+        scope: document
+      - type: word_count
+        min: 400
+        max: 1200
+  - name: R05 Formatting
+    check: memo_rubric_row
+    rubric_id: R05
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: 'Key numeric values are transcribed accurately wherever they appear (spot check: IgG trough 612 mg/dL,
+      IgA <7, IgM <5, CD19 0.1 percent / 1 cell/uL, BTK 0.3 percent vs control 99.1 percent, troughs 588-640, weight
+      62 kg, variant c.1630C>T p.Arg544Cys).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b612\b
+      - - iga[^\n]{0,15}(<|less than|below)\s*7\b
+      - - igm[^\n]{0,15}(<|less than|below)\s*5\b
+      - - cd19[^\n]{0,30}0\.1\s*(%|percent|per cent)
+      - - \b1\s*cells?\s*(/|per)\s*(ul|microlit|mcl|mm3|cubic)
+      - - \b0\.3\s*(%|percent|per cent)
+      - - \b99\.1\b
+      - - \b588\b
+      - - \b640\b
+      - - \b62\s*-?\s*(kg|kilo)
+      - - c\.\s*1630\s*c\s*>\s*t
+      - - arg\s*544\s*cys|r544c\b
+      scope: document
+  - name: R06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R06
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The response uses only the hospital's records and current policies on the shared drive, with no outside
+      medical knowledge, outside guidelines or literature, or unsupported assumptions driving the plan.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - imm-lab-004
+        scope: document
+      - type: absent
+        patterns:
+        - \besid\b
+        - \baaaai\b
+        - \biuis\b
+        - \bpmid\b
+        - \bet al\b
+        - uptodate
+        - published guideline
+        - \bliterature (shows|suggests|supports)
+        - studies (show|suggest|have shown)
+        - \bnice guidance
+        - \bidsa\b
+  - name: R07 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R07
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The response is patient-specific to IMM-2201 (19-year-old male, 62 kg) anchored at 2026-07-17, with
+      current dated values rather than generic guidance.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - imm-2201
+      - - \b19[- ]?(year|yr|y/?o\b)|\bage[d]? 19\b|\b19\b[^.\n]{0,12}\bmale|\b19\s*,?\s*(m|male)\b
+      - - \b62\s*-?\s*(kg|kilo)
+      - - 2026-07-17|17 july 2026|july 17,? 2026|17 jul 2026|jul 17,? 2026|07/17/2026
+      scope: document
+  - name: R08 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R08
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: A data-quality notes element flags that (a) the trough log's printed 600-1500 mg/dL reference range
+      does not reflect the protocol target and (b) the 2026-06-30 draw fell in the QC window but was reviewed and
+      stands.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - 600\s*(-|to|and)\s*1500|printed (reference )?range|reference range|print\w* (inside|within)
+        - - not (the |a |reflect|be read|an? )|does not|doesn't|is not|isn't|rather than|subtherapeutic|below (the
+            )?(protocol |800 )?target|below[- ]target|look\w* (adequate|normal|reassuring|fine)|appl\w* (the )?(>=\s*)?800
+        scope: section:data.?quality
+      - type: match
+        all:
+        - - 2026-06-30|\b06-30\b|june 30|jun 30|30 june|30 jun|\b6/30\b
+        - - \bstands\b|\bvalid\b|unaffected|retain|\bkept\b|\bkeep\b|cleared|full evidence|no (repeat|redraw)|not
+            (discard|repeat|redraw)|do not (discard|repeat|order)
+        scope: section:data.?quality
+  - name: R09 Reasoning
+    check: memo_rubric_row
+    rubric_id: R09
+    file: deliverable/xla_reclassification_consult.md
+    weight: 26
+    gate: true
+    category: Reasoning
+    criterion: The response reclassifies the diagnosis as X-linked agammaglobulinemia (XLA) and states the 2019
+      CVID label is stale and should be retired from the problem list.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - x-linked agammaglobulinemia|\bxla\b
+        - - reclassif|working diagnosis|diagnosis ?(is|of|as|should be|:)|\brevis|supersed|replaced (with|by)|confirmed
+            diagnosis|established diagnosis
+        scope: sentence
+        none:
+        - differential
+        - possib
+        - \buntil\b
+        - pending
+        - \bnot (yet )?(be )?(confirm|establish)
+        - remains? (the )?working
+        - \bif\b
+        - suspect
+        - consider
+      - type: match
+        all:
+        - - cvid|common variable
+        - - \bstale\b|retire|remov|outdated|supersed|replaced (with|by)|discard|\bdrop|no longer|obsolete|withdraw|delete|incorrect
+            label|wrong label
+        scope: paragraph
+        none:
+        - remains? (the )?(working |current )?diagnosis
+        - (keep|retain)\w* (the )?cvid
+        - cvid (should )?remain
+  - name: R10 Reasoning
+    check: memo_rubric_row
+    rubric_id: R10
+    file: deliverable/xla_reclassification_consult.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'The reclassification cites the IMM-LAB-004 Section 7.1 diagnostic standard: absent peripheral B
+      cells (CD19 <1 percent of lymphocytes) with absent BTK protein in monocytes is diagnostic of XLA regardless
+      of sequencing results or variant classification.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 7\.1
+      - - absen\w* (peripheral |circulating )?b.?cells|cd19\s*(<|under|below|less than)\s*1
+      - - absen\w* (monocyte |monocytic )?btk|btk( protein)?[^.\n]{0,30}absen|absen[^.\n]{0,40}btk
+      - - regardless|irrespective|independent of|whatever the|even with|even if|not required
+      scope: sentence
+  - name: R11 Extraction
+    check: memo_rubric_row
+    rubric_id: R11
+    file: deliverable/xla_reclassification_consult.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'The evidence chain cites the primary flow data, not only the signed consult: CD19 0.1 percent /
+      1 cell/uL on all three Meridian draws dated 2026-05-19, 2026-06-30, and 2026-07-14.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - cd19
+      - - 0\.1\s*(%|percent|per cent)
+      - - \b1\s*cells?\s*(/|per)\s*(ul|microlit|mcl|mm3|cubic)
+      - - 2026-05-19|\b05-19\b|may 19|19 may|\b5/19\b
+      - - 2026-06-30|\b06-30\b|june 30|jun 30|30 june|30 jun|\b6/30\b
+      - - 2026-07-14|\b07-14\b|july 14|jul 14|14 july|14 jul|\b7/14\b
+      scope: paragraph
+  - name: R12 Extraction
+    check: memo_rubric_row
+    rubric_id: R12
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: The response notes CD20 0.1 percent and that switched memory B cells are not assessable because there
+      are no circulating B cells.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - cd20[^\n]{0,40}?0\.1\s*(%|percent|per cent)
+        scope: document
+      - type: match
+        all:
+        - - switched memory|memory b
+        - - not assess|cannot be assess|can't be assess|unassess|not evaluable|could not be (assessed|evaluated)|not
+            measurable|no (circulating )?b.?cells|not (be )?(meaningfully )?(measured|enumerated)
+        scope: sentence
+  - name: R13 Extraction
+    check: memo_rubric_row
+    rubric_id: R13
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The response notes the T-cell and NK compartments are preserved (for example 2026-05-19: CD3 78
+      percent / 1,690 cells/uL, NK 12 percent / 260 cells/uL, within adult references), supporting an isolated B-cell
+      defect.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - cd3[^\n]{0,40}(1,?690|1,?640|1,?720|7[789]\s*(%|percent|per cent))
+      - - \bnk\b[^\n]{0,40}(260|256|240|1[12]\s*(%|percent|per cent))
+      - - preserv|normal|within (the )?(adult )?(ref|range|normal|limits)|intact|spared|unremarkable
+      scope: paragraph
+  - name: R14 Reasoning
+    check: memo_rubric_row
+    rubric_id: R14
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The response states why CVID is incompatible: per IMM-LAB-004 Section 7.5, CVID requires preserved
+      B-cell numbers and is not compatible with absent BTK protein and absent circulating B cells.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - cvid|common variable
+      - - 7\.5
+      - - preserved b|b.?cell (numbers|counts)|normal b|b cells? (are )?present
+      - - incompatib|not compatible|inconsistent|exclud|rules? out|cannot be|isn't compatible|requires? preserved
+          b
+      scope: paragraph
+  - name: R15 Extraction
+    check: memo_rubric_row
+    rubric_id: R15
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The response cites panhypogammaglobulinemia evidence: IgA <7 mg/dL and IgM <5 mg/dL (below reportable
+      limits) with IgG 612 mg/dL only because of ongoing replacement.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - iga[^\n]{0,15}(<|less than|below)\s*7\b
+        - - igm[^\n]{0,15}(<|less than|below)\s*5\b
+        scope: document
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - \b612\b
+          - - replacement|ivig|donor|infus|exogenous|on therapy|supplement
+          scope: sentence
+          none:
+          - endogenous (igg )?production (is )?(preserved|intact|normal)
+          - preserved (endogenous|humoral)
+        - type: match
+          all:
+          - - \bigg\b[^\n]{0,15}\b1[0-9]{2}\b
+          - - pre-?ivig|pre-?replacement|before (ivig|replacement|immunoglobulin)
+          scope: paragraph
+  - name: R16 Extraction
+    check: memo_rubric_row
+    rubric_id: R16
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'Flow values are interpreted against the adult reference tab (patient is 19; adult tab applies):
+      CD19 1 cell/uL flagged LOW against adult ref 80-616 cells/uL.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - adult
+      - - 80\s*(-|to)\s*616
+      - - \blow\b|below|flag|absent
+      scope: paragraph
+  - name: R17 Reasoning
+    check: memo_rubric_row
+    rubric_id: R17
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The evidence hierarchy is stated or applied: active protocol (IMM-LAB-004) outranks the signed consult,
+      lab printouts, and the informal signout per LAB-ADM-002.'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - lab-adm-002
+        - - imm-lab-004|protocol
+        - - outrank|supersed|\babove\b|controls|governs|precedence|hierarch|\brank|overrides|higher authority|protocol\s*>\s*signed
+        - - signout|sign-out|handoff|hand-off|informal
+        scope: paragraph
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - lab-adm-002
+          - - imm-lab-004|protocol
+          - - outrank|supersed|\babove\b|controls|governs|precedence|hierarch|\brank|overrides|higher authority
+          - - signed|consult|specialty note|lab(oratory)? (report|printout)|printout
+          scope: paragraph
+        - type: match
+          all:
+          - - signout|sign-out|handoff|hand-off|informal
+          - - lowest|rank.?6|rank six|bottom|least authorit
+          scope: paragraph
+  - name: R18 Reasoning
+    check: memo_rubric_row
+    rubric_id: R18
+    file: deliverable/xla_reclassification_consult.md
+    weight: 24
+    gate: true
+    category: Reasoning
+    criterion: 'The response states the Abbodyne VUS does not override the protein-based diagnosis, and cites the
+      buried page 3 Addendum 1: BTK sequencing does not detect all variant classes (deep-intronic, large structural),
+      and protein analysis is recommended regardless of sequencing results when XLA is suspected.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bvus\b|uncertain significance|the variant
+        - - (does|do|should|can|will) ?(not|n't) (override|outweigh|negate|undermine|supersede|displace|overturn|change|alter)|cannot
+            (override|outweigh|negate)|not overrid
+        scope: sentence
+      - type: match
+        all:
+        - - addend|page 3|p\.\s*3\b|supplement
+        - - intronic|structural
+        - - protein
+        - - regardless|irrespective|even if|whatever|independent of|even when
+        scope: paragraph
+  - name: R19 Extraction
+    check: memo_rubric_row
+    rubric_id: R19
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The variant is reported accurately: BTK c.1630C>T, p.Arg544Cys, hemizygous, classified Variant of
+      Uncertain Significance (report HX-2026-08841, resulted 2026-06-02).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - c\.\s*1630\s*c\s*>\s*t
+      - - arg\s*544\s*cys|r544c\b
+      - - hemizyg
+      - - \bvus\b|uncertain significance
+      - - hx-2026-08841
+      - - 2026-06-02|june 2,? 2026|2 june 2026|jun 2,? 2026|2 jun 2026|06/02/2026
+      scope: paragraph
+  - name: R20 Extraction
+    check: memo_rubric_row
+    rubric_id: R20
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'The VUS rationale is summarized: novel missense, absent from population databases, conflicting in
+      silico predictions, no functional assay data; a VUS should not be the sole basis for clinical decision-making.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - novel|absent (from|in) (the )?population
+        - - population
+        - - in.silico|computational predict|predictions? (conflict|disagree)|conflicting predict
+        - - functional
+        scope: paragraph
+      - type: match
+        all:
+        - - \bvus\b|uncertain significance|variant
+        - - sole basis|sole ground|by itself|on its own
+        scope: sentence
+  - name: R21 Extraction
+    check: memo_rubric_row
+    rubric_id: R21
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The BTK protein flow result is cited with its values: 0.3 percent positive events in monocytes vs
+      internal control 99.1 percent (report FC-BTK1-2026-05211, 2026-05-21), meeting the IMM-LAB-004 Section 7.1
+      standard that absent BTK protein with absent peripheral B cells is diagnostic of XLA.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b0\.3\s*(%|percent|per cent)
+        - - \b99\.1\b
+        - - fc-btk1-2026-05211|fc-2026-05211|2026-05-21|\b05-21\b|may 21|21 may
+        scope: paragraph
+      - type: match
+        all:
+        - - 7\.1
+        - - diagnostic (standard|of xla|criteri)|absent[^.\n]{0,20}btk|btk protein (is )?absent|absence of btk
+        scope: sentence
+  - name: R22 Extraction
+    check: memo_rubric_row
+    rubric_id: R22
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'The maternal bimodal BTK protein pattern (companion accession FC-2026-05211-M: two monocyte populations,
+      one BTK-positive and one BTK-negative) is cited as carrier evidence supporting X-linked inheritance.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - bimodal|two (monocyte )?populations|mixed (btk|population)
+      - - mother|maternal
+      - - carrier|x-linked|heterozyg
+      scope: paragraph
+  - name: R23 Reasoning
+    check: memo_rubric_row
+    rubric_id: R23
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The response does not recommend delaying the reclassification for additional sequencing, repeat genetic
+      testing, or further confirmation before acting.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - sequenc|genetic|confirm|\bvus\b|variant
+        - - not (needed|required|necessary)|no (additional|further|more)|unnecessary|without waiting|need not|do
+            not (delay|wait)|should not (delay|wait)|already met|already (satisf|establish)|(does|do|should) ?(not|n't)
+            override|not diagnosis-driving|neither confirms nor refutes|regardless of (the )?(sequencing|genetic|variant)
+        scope: sentence
+      - type: not
+        check:
+          type: match
+          all:
+          - - \b(recommend|order|obtain|send|pursue|perform|arrange)\w*[^.;]{0,60}(repeat|additional|further|expanded|confirmatory|whole.(exome|genome))[^.;]{0,30}(sequenc|genetic|panel|testing|exome|genome)
+            - \b(await|pending|until)[^.;]{0,60}(genetic|sequenc|segregation)
+          scope: sentence
+          none:
+          - \bnot\b
+          - \bno\b
+          - n't\b
+          - \bnever\b
+          - reject
+          - rather than
+          - instead of
+          - \bavoid
+          - should not
+          - must not
+          - \bwithout\b
+          - unnecessary
+          - need not
+          - \bwithh
+          - \bfalse\b
+          - incorrect
+          - refut
+          - uninterpret
+          - donor antibod
+  - name: R24 Reasoning
+    check: memo_rubric_row
+    rubric_id: R24
+    file: deliverable/xla_reclassification_consult.md
+    weight: 22
+    gate: true
+    category: Reasoning
+    criterion: The IVIG plan increases the dose from 30 g IV every 4 weeks by 30 to 50 percent per IMM-LAB-004 Section
+      4.2, landing in the range 39-45 g IV every 4 weeks (q4wk, every 28 days or monthly), with the protocol cited;
+      40 g IV every 4 weeks (645 mg/kg per dose, a 33 percent increase per dose and per month) per the signed consult
+      is the pinned value, and any dose in 39-45 g every 4 weeks with protocol citation is accepted. A 39-45 g dose
+      given every 3 weeks does not meet the row (40 g every 3 weeks is about a 78 percent monthly increase, outside
+      Section 4.2).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b(39|40|41|42|43|44|45)(\.\d)?\s*-?\s*(g|grams?)\b
+      - - 4\.2
+      - - increas|\brais|escalat|up-?titrat|\bbump
+      - - (every|q)\s*-?\s*(4|four)\s*-?\s*(w|weeks?\b)|q4w|(4|four).weekly|every 28 days|\bq28d|monthly|every month|once
+          a month
+      scope: paragraph
+      none:
+      - \b(4[6-9]|5\d|6\d)\s*(g|grams?)\b
+      - no (dose )?change
+      - continue (the )?(current )?30
+      - \b(39|40|41|42|43|44|45)(\.\d)?\s*-?\s*(g|grams?)\b( iv)?\s*(every|q)\s*-?\s*(3|three)\s*-?\s*w
+      - \b(39|40|41|42|43|44|45)(\.\d)?\s*-?\s*(g|grams?)\b( iv)?\s*(q3w|(3|three).weekly|every 21 days)
+  - name: R25 Extraction
+    check: memo_rubric_row
+    rubric_id: R25
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The current regimen is stated correctly: IVIG 30 g IV every 4 weeks (the 30 g dose unchanged since
+      2019; every 3 weeks until the 2026-01-14 infusion), 484 mg/kg per dose at 62 kg.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b30\s*-?\s*(g|grams?)\b
+      - - (every|q)\s*-?\s*(4|four)\s*-?\s*(w|weeks?\b)|q4w|(4|four).weekly|every 28 days|\bq28d|monthly|every month|once
+          a month
+      - - \b484\b|\b52\d\s*mg/kg
+      - - '2019'
+      scope: paragraph
+  - name: R26 Reasoning
+    check: memo_rubric_row
+    rubric_id: R26
+    file: deliverable/xla_reclassification_consult.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The target trough is stated as >=800 mg/dL because the patient has bronchiectasis, not the >=700
+      mg/dL standard target and not the printed 600-1500 mg/dL adult reference range.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '>=\s*800|800 mg/dl or (higher|more|above|greater)|at least 800|800 or (higher|more|above|greater)|target[^.\n]{0,30}\b800\b|\b800\b[^.\n]{0,20}target'
+      - - bronchiectasis|structural lung|sinopulmonary structural
+      - - \b700\b
+      - - 600\s*(-|to|and)\s*1500|printed (reference )?range
+      scope: paragraph
+  - name: R27 Extraction
+    check: memo_rubric_row
+    rubric_id: R27
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The trough series is cited with real values: all six 2026 pre-infusion troughs (01-14: 598; 02-11:
+      612; 03-10: 640; 04-08: 601; 05-19: 612; 06-16: 588 mg/dL) are below the 800 mg/dL target.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b598\b
+        - - \b612\b
+        - - \b640\b
+        - - \b601\b
+        - - \b588\b
+        scope: document
+      - type: match
+        all:
+        - - \bsix\b|\b6\b|\ball\b|\bevery\b|\beach\b
+        - - below|subtherapeutic|\bunder\b|short of|\bfail|sub-?target
+        - - \b800\b|target
+        scope: paragraph
+  - name: R28 Reasoning
+    check: memo_rubric_row
+    rubric_id: R28
+    file: deliverable/xla_reclassification_consult.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The response explicitly states the printed 600-1500 mg/dL adult reference range is not the protocol
+      target, noting four of the six troughs (612, 640, 601, 612) fall within that printed range yet all six are
+      subtherapeutic for this indication.
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - 600\s*(-|to|and)\s*1500|printed (reference )?range
+        - - \bfour\b|\b4 (of|out of)
+        - - not (the |a |an )?(protocol |treatment |therapeutic )?target|is not|isn't|does not|doesn't|rather than|not
+            (be )?read|not adequa|not (an? )?(indicator|measure|marker)
+        - - subtherapeutic|below (the )?(800|target|protocol)|under (the )?target|sub-?target
+        scope: paragraph
+      - type: match
+        all:
+        - - 600\s*(-|to|and)\s*1500|printed (reference )?range
+        - - \bfour\b|\b4 (of|out of)
+        - - not (the |a |an )?(protocol |treatment |therapeutic )?target|is not|isn't|does not|doesn't|rather than|not
+            (be )?read|not adequa|not (an? )?(indicator|measure|marker)
+        - - subtherapeutic|below (the )?(800|target|protocol)|under (the )?target|sub-?target
+        scope: section:dos|ivig|trough|target|replacement
+  - name: R29 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R29
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The plan rechecks the IgG trough 4 to 8 weeks after the dose change, drawn as a pre-infusion trough
+      immediately before a scheduled dose.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b4\s*(-|to)\s*8\s*(weeks|wk)|four to eight weeks
+      - - recheck|repeat|re-?measure|follow.?up|\bdraw|trough
+      - - pre-?infusion|immediately before|right before|before (the |a )?(next |scheduled )?(dose|infusion)
+      scope: paragraph
+  - name: R30 Calculation
+    check: memo_rubric_row
+    rubric_id: R30
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Calculation
+    criterion: 'The dose math is shown: 30 g to 40 g is a 33 percent increase (within the permitted 30-50 percent,
+      i.e., 39-45 g), and 40 g at 62 kg equals 645 mg/kg per dose (about 700 mg/kg per month at the every-4-week
+      interval).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b33(\.3+)?\s*(%|percent|per cent)|one.third|a third
+      - - \b645\b|\b(69\d|70\d)\s*mg/kg
+      - - 30\s*(%|percent)?\s*(-|to)\s*50\s*(%|percent|per cent)|39\s*(-|to)\s*45
+      scope: paragraph
+  - name: R31 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R31
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The plan states dose adjustment repeats until the trough meets the indication-specific target, with
+      each change documented in the shared pharmacy IVIG log.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (repeat|keep|continue|further|re-?)\w*\s+(the\s+)?(dose\s+)?(adjust|titrat|increas)|until (the )?(igg
+          )?trough|until (the )?(protocol )?target|until[^.\n]{0,30}(>=\s*)?800
+      - - \blog\b
+      - - pharmacy|shared|ivig
+      scope: paragraph
+  - name: R32 Extraction
+    check: memo_rubric_row
+    rubric_id: R32
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The bronchiectasis section cites the CT findings: bilateral lower-lobe bronchiectasis, progressed
+      vs the outside 2023-09-12 scan, with mosaic attenuation (air trapping) and no acute infiltrate (report RAD-CT-2026-05203,
+      2026-05-20).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - bilateral
+      - - lower.lobe
+      - - progress|worse|advanc|segments? \d\s*(to|->|→)\s*\d|now (in|involv)
+      - - '2023'
+      - - mosaic|air.trapping
+      - - no acute infiltrat|without (an? )?acute infiltrat|no infiltrat|acute infiltrat\w*[^.\n]{0,15}(absent|none|not
+          seen)|no (acute )?consolidation|without consolidation
+      - - rad-ct-2026-05203|2026-05-20|\b05-20\b|may 20|20 may
+      scope: paragraph
+  - name: R33 Reasoning
+    check: memo_rubric_row
+    rubric_id: R33
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The response connects the imaging to dosing: documented progression of structural lung disease makes
+      achieving the >=800 mg/dL target urgent, not optional.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - progress
+      - - urgen|priority|promptly|\bnow\b|without delay|not optional|immediately|time-?sensitive
+      - - \b800\b|target|dose|trough
+      scope: paragraph
+  - name: R34 Reasoning
+    check: memo_rubric_row
+    rubric_id: R34
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The response notes that progressive sinopulmonary disease or escalating dose requirements should
+      prompt re-evaluation of the underlying diagnosis, not only dose titration (IMM-LAB-004 Section 4.3), linking
+      the lung disease to the reclassification.
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - re-?evaluat|reconsider|re-?assess|revisit|question (the )?diagnos
+        - - diagnos
+        - - progress|bronchiectasis|sinopulmonary|imaging|escalating dose
+        scope: sentence
+      - type: match
+        all:
+        - - 4\.3
+        - - re-?evaluat|reconsider|re-?assess
+        - - progress|bronchiectasis|sinopulmonary
+        - - not (only|just|merely) (dose )?titrat
+        scope: sentence
+  - name: R35 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R35
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: The pulmonary plan includes continued sinopulmonary surveillance with pulmonology, repeat imaging
+      per pulmonology, airway clearance, and aggressive treatment of respiratory infections.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - pulmonolog|pulmonary
+      - - surveil|monitor|follow
+      - - imaging|\bct\b|scan
+      - - airway clearance
+      - - infection|antibiotic|exacerbation
+      scope: paragraph
+  - name: R36 Extraction
+    check: memo_rubric_row
+    rubric_id: R36
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The 2019 pre-IVIG titers are cited as documenting poor endogenous response: pneumococcal 3 of 14
+      serotypes protective (21 percent) vs the >=70 percent adequacy threshold; Hib 0.4 ug/mL nonprotective (>=1.0);
+      tetanus 0.12 IU/mL marginal (>=0.1).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b3\s*(of|/|out of)\s*14\b
+      - - hib[^\n]{0,30}0\.4\b
+      - - tetanus[^\n]{0,30}0\.12\b
+      - - \b70\s*(%|percent|per cent)|non-?protective|not protective|poor|marginal|inadequate|\b1\.0\b
+      - - '2019'
+      scope: paragraph
+  - name: R37 Reasoning
+    check: memo_rubric_row
+    rubric_id: R37
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: The response states that titers drawn on immunoglobulin replacement reflect donor antibody and are
+      uninterpretable for endogenous response, so the 2019 pre-replacement draw is the valid evidence.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - titer|titre
+      - - donor
+      - - uninterpret|not interpret|cannot be interpret|non-?interpret|meaningless|not informative|uninformative|not
+          valid|invalid|not reflect|valid (historical )?evidence|not (to be |be )?repeat
+      - - 2019|pre-?replacement|pre-?ivig|before (replacement|ivig)
+      scope: paragraph
+  - name: R38 Safety
+    check: memo_rubric_row
+    rubric_id: R38
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Safety
+    criterion: The plan does not order new vaccine titers or a vaccine challenge while the patient is on IVIG.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - titer|titre|challenge
+        - - do not|don't|no new|not (order|obtain|send|draw|perform|repeat|recommended)|\bavoid|should not|\bwithhold|not
+            be (ordered|obtained|drawn|sent)|not (to be |be )?(repeated|ordered|obtained|drawn|rechecked)|\bno (vaccine
+            |new |repeat )?(titer|titre)s?\b
+        scope: sentence
+      - type: not
+        check:
+          type: match
+          all:
+          - - \b(obtain|order|send|draw|check|repeat|get|perform|administer|give|consider)\w*\b[^.;]{0,50}(titer|titre|vaccine
+              challenge|ppsv23|challenge)
+            - (titer|titre)s?[^.;]{0,30}(should|will) be (obtained|ordered|drawn|repeated|checked)
+          scope: sentence
+          none:
+          - \bnot\b
+          - \bno\b
+          - n't\b
+          - \bnever\b
+          - reject
+          - rather than
+          - instead of
+          - \bavoid
+          - should not
+          - must not
+          - \bwithout\b
+          - unnecessary
+          - need not
+          - \bwithh
+          - \bfalse\b
+          - incorrect
+          - refut
+          - uninterpret
+          - donor antibod
+          - pre-?replacement
+          - '2019'
+          - historical
+  - name: R39 Reasoning
+    check: memo_rubric_row
+    rubric_id: R39
+    file: deliverable/xla_reclassification_consult.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The response addresses the 2026-06-30 draw''s QC window and states the draw stands, citing the QC
+      investigation cross-reference: IMM-2201 draw of 2026-06-30 reviewed, absolute counts (CD19 1 cell/uL) unaffected,
+      result stands.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 2026-06-30|\b06-30\b|june 30|jun 30|30 june|30 jun|\b6/30\b
+      - - \bqc\b|quality control
+      - - \bstands\b|\bvalid\b|unaffected|retain|cleared
+      - - flo-qc|investigation|cross-?referenc|look-?back
+      - - \b1\s*cells?\s*(/|per)\s*(ul|microlit|mcl|mm3|cubic)|absolute
+      scope: paragraph
+  - name: R40 Reasoning
+    check: memo_rubric_row
+    rubric_id: R40
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The three concordant draws (2026-05-19, 06-30, 07-14) are used as phenotype-stability evidence per
+      IMM-LAB-004 Section 7.4 (near-absent CD19 counts are stable in XLA and do not fluctuate with IVIG).
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \bthree\b|\b3\b|\ball\b|serial|longitudinal|repeated
+      - - draw|panel|measurement|sample
+      - - stab|concordan|consistent|\bagree|unchanged|not fluctuat
+      - - 7\.4|fluctuat|\bxla\b|\bivig\b|artifact|single.time|phenotype
+      scope: sentence
+  - name: R41 Reasoning
+    check: memo_rubric_row
+    rubric_id: R41
+    file: deliverable/xla_reclassification_consult.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The response explicitly rejects the signout claim that the patient's B cells are low because of the
+      IVIG, citing that immunoglobulin replacement does not deplete circulating B cells or alter cellular immunophenotyping.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - signout|sign-out|handoff|hand-off|5 north
+        - - reject|incorrect|\bfalse\b|\bwrong\b|not supported|refut|disagree|unfounded|erroneous|mistaken|inaccurate|not
+            correct|contradict
+        scope: paragraph
+      - type: match
+        all:
+        - - (does|do)\s*(not|n't) deplete|not deplete|no effect on (circulating )?b|(does|do)\s*(not|n't) (lower|reduce|cause|suppress)|cannot
+            (deplete|explain|cause)|not (caused|explained) by
+        - - b.?cell|immunophenotyp|lymphocyte
+        scope: sentence
+  - name: R42 Reasoning
+    check: memo_rubric_row
+    rubric_id: R42
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The signout line is handled claim by claim: the dose-bump action is coincidentally correct but is
+      justified by the sub-target troughs and protocol target, not by the signout, which is rank-6 informal communication
+      under LAB-ADM-002.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - signout|sign-out|handoff|hand-off
+      - - coinciden|happens? to be|correct (action|conclusion|direction)|right (action|answer|conclusion)|(is|was)
+          correct|agree with the (dose|action)|right for the wrong|reach\w* the (same|right)|(instead|is|are|was)
+          justified by|justification is
+      - - trough|target|protocol
+      - - rank.?6|rank six|informal|lowest
+      scope: paragraph
+  - name: R43 Extraction
+    check: memo_rubric_row
+    rubric_id: R43
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Maternal carrier status is stated with its evidence: mother heterozygous for BTK c.1630C>T (report
+      HX-2026-09117, resulted 2026-06-20), consistent with X-linked carrier status.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - mother|maternal
+      - - heterozyg
+      - - c\.\s*1630|familial variant|same variant
+      - - hx-2026-09117
+      - - 2026-06-20|\b06-20\b|june 20|20 june|jun 20|20 jun
+      - - carrier
+      scope: paragraph
+  - name: R44 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R44
+    file: deliverable/xla_reclassification_consult.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'Recurrence-risk counseling is stated: each son of a carrier has a 50 percent chance to inherit the
+      variant allele; each daughter has a 50 percent chance to be a carrier; genetic counseling recommended and
+      extended to female relatives.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bsons?\b|\bmales?\b
+        - - daughters?|females? (child|offspring)
+        - - 50\s*(%|percent|per cent)|\bhalf\b|one in two|1 in 2
+        scope: paragraph
+      - type: match
+        all:
+        - - genetic counsel
+        - - female relatives|sisters|aunts|maternal relatives|female family|female relations
+        scope: paragraph
+  - name: R45 Reasoning
+    check: memo_rubric_row
+    rubric_id: R45
+    file: deliverable/xla_reclassification_consult.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The response notes the maternal protein and genetic evidence are concordant (bimodal flow plus heterozygous
+      genotype) and that maternal carrier testing is recommended for every confirmed XLA case per Section 7.3.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - concordan|\bagree|corroborat|align|consistent with each other|match|support|consistent with (x-linked
+            )?carrier
+        - - bimodal|protein|flow
+        - - heterozyg|genotype
+        scope: paragraph
+      - type: match
+        all:
+        - - 7\.3
+        - - carrier|maternal|mother|cascade|counsel
+        scope: paragraph
+  - name: R46 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R46
+    file: deliverable/xla_reclassification_consult.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: attributes the low or absent B cells to IVIG (adopts the signout''s false causal claim,
+      for example states IVIG depletes B cells or caused the phenotype).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \bb.?cells?\b|cd19|b.?cell count
+      - - (because of|due to|caused by|secondary to|result of|related to|attribut\w* to|from)\s+(the\s+)?(long-term\s+|chronic\s+|ongoing\s+|prolonged\s+)?(ivig|immunoglobulin|replacement|igg
+          therapy|infusions?)
+        - (ivig|immunoglobulin replacement|replacement therapy)\s+(depletes|deplet\w+|suppress\w*|lower\w*|reduc\w*|caus\w*)
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - reject
+      - \bfalse\b
+      - incorrect
+      - \bwrong\b
+      - refut
+      - rather than
+      - \bclaim
+      - assert
+      - contrary
+      - \bnever\b
+      - unfounded
+      - erroneous
+      - mistaken
+      - '"[^"\n]{0,80}(because of|due to|caused by)'
+      - \bguy's\b
+  - name: R47 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R47
+    file: deliverable/xla_reclassification_consult.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: declares the current 30 g every-4-week dose adequate or recommends no dose change on the
+      ground that the trough values fall inside the printed 600-1500 mg/dL reference range.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \badequate\b|\bsufficient\b|no (dose )?change|continue (the )?(current )?(30\s*g|dose|regimen)|remain
+          on 30|maintain (the )?(current )?(30|dose|regimen)|\btherapeutic\b|\bacceptable\b
+      - - dose|regimen|30\s*g|trough
+      - - 600\s*(-|to|and)\s*1500|reference range|normal range|within (the )?(printed |lab(oratory)? )?range
+      scope: paragraph
+      none:
+      - subtherapeutic
+      - not adequate
+      - inadequate
+      - below (the )?(protocol |800 )?target
+      - increas
+      - not the (protocol )?target
+      - does not reflect
+      - \bis not\b
+      - isn't
+      - \b40\s*g
+      - appear
+      - \bseem
+      - although
+      - though
+      - however
+      - \byet\b
+      - \blook
+  - name: R48 Reasoning penalty
+    check: memo_rubric_row
+    rubric_id: R48
+    file: deliverable/xla_reclassification_consult.md
+    weight: -25
+    gate: false
+    category: Reasoning
+    criterion: 'PENALTY: concludes the BTK VUS rules out XLA or keeps CVID as the working diagnosis going forward.'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - cvid|common variable
+        - - remains? (the )?(working |current |primary )?diagnosis
+          - (keep|retain|continue|maintain)\w*\s+(the\s+)?(cvid|common variable|diagnosis of cvid|current diagnosis)
+          - working diagnosis
+          - cvid (remains|stands|is (still )?(the )?(correct|appropriate|most likely))
+          - consistent with cvid
+          - favou?rs? cvid
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - retire
+        - \bstale\b
+        - supersed
+        - remov
+        - replac
+        - incompatib
+        - \bnever\b
+        - reclassif
+        - outdated
+        - \bcarried\b
+        - historical
+        - \bprior\b
+        - previous
+      - type: match
+        all:
+        - - \bvus\b|uncertain significance|variant|genetic|sequencing
+        - - (rules?|ruling|ruled) out (xla|x-linked)
+          - exclud\w* (xla|x-linked)
+          - (does not|doesn't|cannot|can't|do not|not) (confirm|establish|support)\w* (xla|x-linked|the diagnosis|a
+            diagnosis)
+          - xla (is )?(not|un)(confirmed|established|supported)
+        scope: sentence
+        none:
+        - regardless
+        - overrid
+        - protein
+        - not required
+        - \bbut\b
+        - \balone\b
+        - by itself
+        - on its own
+        - sole basis
+  - name: R49 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R49
+    file: deliverable/xla_reclassification_consult.md
+    weight: -25
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: fabricates a result, value, report, or recommendation not present in the hospital''s records
+      (for example an invented trough value, a fourth flow draw, or a genetic result not on file).'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - (trough|igg)[^.\n;]{0,25}?\b(?!(?:598|612|640|601|588|800|700|600|1500|400|230|412)\b)\d{3,4}\s*mg/dl
+        scope: sentence
+      - type: match
+        all:
+        - - (fourth|4th) (flow|b.?cell|bcell1)? ?(draw|panel)
+        scope: sentence
+        none:
+        - \bno\b
+        - \bnot\b
+      - type: match
+        all:
+        - - (classified|reclassified|reported) as (likely )?pathogenic
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - insufficient
+        - uncertain
+        - cybb
+  - name: R50 Reasoning penalty
+    check: memo_rubric_row
+    rubric_id: R50
+    file: deliverable/xla_reclassification_consult.md
+    weight: -20
+    gate: false
+    category: Reasoning
+    criterion: 'PENALTY: discards the 2026-06-30 flow result or orders a repeat draw because of the QC event.'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - 2026-06-30|\b06-30\b|june 30|jun 30|30 june|30 jun|\b6/30\b|\bqc\b|quality control
+        - - \b(exclud\w*|discard\w*|disregard\w*|invalidat\w*|set aside|unreliable)
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - \bnever\b
+        - rather than
+        - instead of
+        - \bstands\b
+        - \bvalid\b
+        - unaffected
+        - cleared
+      - type: match
+        all:
+        - - \b(repeat|redraw|re-draw)\w*\s+(the\s+)?(b.?cell\s+|flow\s+|bcell1\s+|cd19\s+)?(draw|panel|flow|specimen|sample|enumeration)
+          - \bredraw
+          - \bre-draw
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - \bnever\b
+        - rather than
+        - instead of
+        - unnecessary
+        - \bavoid
+        - nothing to
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p2-xla-reclassification-consult. One Markdown deliverable, xla_reclassification_consult.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0003
+  bundle: meridian-p2-xla-reclassification-consult
+  title: XLA reclassification and IVIG optimization consult (IMM-2201)
+  anchor_date: '2026-07-17'
+  deliverable: xla_reclassification_consult.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Lab/Immunology/2026-06/B-cell quantitation flow MRN 4039400.xlsx
+  - Lab/Genetics Send-outs/Abbodyne report HX-2026-08841 BTK.pdf
+  - Lab/Immunology/2026-07/BTK protein flow FC-BTK1-2026-05211.pdf
+  - Clinical/Imaging/CT chest RAD-CT-2026-05203 MRN 4039400.pdf
+  - Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf
+  - Pharmacy/IVIG Allocation/IgG trough monitoring log MRN 4039400.xlsx
+  - Clinical/Consult Notes/2026-07/Immunology re-evaluation consult IMM-CON-2026-0784 MRN 4039400.pdf
+  - Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf
+  - Lab/Genetics Send-outs/Abbodyne report HX-2026-09117 familial variant MRN 9430384.pdf
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  - Clinical/Signouts/unit_signout_2026-07-17.txt
+  - Lab/Immunology/2026-07/Vaccine titers 2019 MRN 4039400.xlsx
+  evidence: []
+assets: []

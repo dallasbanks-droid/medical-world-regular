@@ -1,0 +1,65 @@
+MERIDIAN REGIONAL MEDICAL CENTER
+Electronic Consultation (E-Consult) Message Thread
+Service: Hematology e-consults (HEM-CON; e-consults reviewed Mon-Fri)
+Print of in-basket thread for the record, printed 2026-07-10 13:41
+
+E-consult number: EC-HEM-2026-0207
+Patient: MRN 8762806 | 26F
+Requesting service: Gastroenterology Clinic
+Specialty requested: Hematology
+Request type: Question for specialist review (no visit requested)
+Request submitted: 2026-07-09 09:14
+Reply sent: 2026-07-10 13:29
+Thread status: Reply sent; e-consult closed by reviewer 2026-07-10 13:29
+
+------------------------------------------------------------
+MESSAGE 1  |  2026-07-09 09:14  |  From: Gastroenterology Clinic  |  To: Hematology e-consult pool
+------------------------------------------------------------
+Clinical question:
+Persistent iron deficiency anemia in a young woman with ileal Crohn's disease despite 7 months of oral iron and now an improving inflammatory picture. Should we give intravenous iron, which product and what dose, and is any other hematologic work-up needed before we do?
+
+Pertinent history entered by requester:
+26F with ileal Crohn's disease diagnosed in January 2026, on a biologic since March with clinical improvement (stool frequency down from 6 to 2 daily, calprotectin falling). Heavy menses on a combined oral contraceptive. No overt gastrointestinal bleeding. She was started on oral ferrous sulfate every other day in December and has tolerated it. Weight 56.8 kg. No history of blood transfusion, no family history of anemia. Diet includes limited red meat.
+
+Results entered by requester:
+2026-07-07: hemoglobin 10.3 g/dL, MCV 77 fL, RDW 17.2 percent, platelets 402 x10^9/L, ferritin 14 ng/mL, transferrin saturation 9 percent, iron 28 mcg/dL, TIBC 410 mcg/dL, C-reactive protein 6 mg/L, vitamin B12 480 pg/mL, folate 11 ng/mL, reticulocyte count 1.6 percent, creatinine 0.7 mg/dL, creatinine and liver tests normal.
+For comparison: 2025-12-17 hemoglobin 10.6 g/dL, ferritin 11 ng/mL (outside office).
+
+Data packet auto-attached by the e-consult template:
+- Problem list: Crohn's disease of the ileum; iron deficiency anemia; menorrhagia
+- Active medications: biologic infusion every 8 weeks, ferrous sulfate 325 mg every other day, combined oral contraceptive
+- Allergies: no known drug allergies
+- Most recent vitals: 2026-07-07 09:21, BP 110/68, HR 76, weight 56.8 kg
+- Template note: infusion orders for intravenous iron are placed by the requesting clinician after a reply; the reviewer does not place orders.
+
+Urgency selected: routine (reply within 3 business days)
+
+------------------------------------------------------------
+MESSAGE 2  |  2026-07-09 09:41  |  System
+------------------------------------------------------------
+E-consult EC-HEM-2026-0207 queued to the Hematology e-consult pool. Next review session: 2026-07-10 early afternoon.
+
+------------------------------------------------------------
+MESSAGE 3  |  2026-07-10 13:29  |  From: Hematology e-consult reviewer  |  To: Gastroenterology Clinic
+------------------------------------------------------------
+Reply:
+Yes, intravenous iron is appropriate. Reasons: oral iron has been given for about 7 months without correcting the anemia or restoring ferritin; active inflammatory bowel disease reduces fractional absorption of oral iron through hepcidin and mucosal disease; ongoing menstrual losses add to the demand; and a transferrin saturation of 9 percent with a ferritin of 14 confirms absolute iron deficiency, so that the low ferritin is not an inflammatory artifact (CRP is 6). Current guidance supports intravenous therapy as first line in IBD when anemia is moderate or when oral therapy has failed.
+
+Suggested approach:
+1. Calculate the iron deficit: using the Ganzoni formula with a target hemoglobin of 13 g/dL, weight 56.8 kg and stores of 500 mg gives approximately 56.8 x (13 minus 10.3) x 2.4 plus 500, about 870 mg. Round to a total of 1,000 mg.
+2. Product: either ferric carboxymaltose 750 mg intravenous on day 1 and a second 250 to 500 mg dose at least 7 days later, or ferric derisomaltose 1,000 mg in a single infusion over 20 to 30 minutes, whichever is on formulary. Ferric carboxymaltose is associated with transient hypophosphatemia and a check of phosphorus 2 to 4 weeks after dosing is advised, particularly with Crohn's disease and a dietary pattern low in phosphate. If it is possible, the single-dose derisomaltose option avoids this problem and a second visit.
+3. Premedication is not needed. Observe for 30 minutes afterward for infusion reactions (flushing, back pain, chest tightness), which are usually complement activation related and settle with slowing or stopping the infusion; true anaphylaxis is rare.
+4. Stop oral iron once IV iron is given; oral iron adds side effects and little absorption in active inflammation.
+5. Monitoring: recheck hemoglobin, reticulocytes, ferritin and transferrin saturation 4 to 6 weeks after the infusion (earlier ferritin values may be falsely elevated, so wait 4 weeks). Expect the hemoglobin to rise by about 1 g/dL in 2 weeks and to normalize in 6 to 8 weeks. Repeat checks every 3 months for the first year, and re-dose when ferritin is under 30 with active disease or under 100 if the transferrin saturation is below 20.
+6. Menstrual losses: please ask gynecology or primary care to review the heavy menses, which will drive recurrent deficiency. A levonorgestrel intrauterine system or a tranexamic acid regimen are options if appropriate.
+7. Other work-up: not needed at present. The normal vitamin B12 and folate, normal reticulocyte response, and a clear iron-deficient pattern do not call for a bone marrow study, hemoglobin electrophoresis, or evaluation for hemolysis. If the hemoglobin fails to rise by at least 1 to 2 g/dL after 4 weeks of repleted iron, send the question back to us, and we will consider celiac serology (already negative in December), occult blood loss, and thalassemia trait.
+8. Counseling: she should have her blood pressure checked at infusion, report any rash or lightheadedness, and be told that the stool color may be unchanged with IV iron.
+
+This reply is advice for the requesting clinician based on information entered in the thread, without direct patient contact. A formal hematology visit is not required unless the response is incomplete.
+
+Hematology e-consult reviewer. Time spent on review: 22 minutes.
+
+------------------------------------------------------------
+MESSAGE 4  |  2026-07-10 13:29  |  System
+------------------------------------------------------------
+Reply sent to requester. E-consult closed by reviewer. Requesting clinician notified in the in-basket at 13:31.

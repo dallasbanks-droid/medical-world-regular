@@ -1,0 +1,39 @@
+LIS CHANGE CONTROL LOG - Q1 2026 (Jan - Mar)
+Printed from change register 2026-04-02 09:56 by Helen Johnson
+
+ID           DATE        REQUESTER   SUMMARY                                              OUTCOME
+CHG-26-0006  2026-01-07  Paul Miller MLS     Add lipemia index flag to chemistry autoverify       Implemented 01-09, validated by Donna Foster MLS
+CHG-26-0011  2026-01-14  Helen Johnson     Quarterly certificate renewal for interface engine   Implemented, 6 minute interface pause 05:22-05:28
+CHG-26-0014  2026-01-21  Frank Peterson MD     Molecular worksheet: add run-control lot field       Implemented 01-23
+CHG-26-0019  2026-01-28  Janet Lee      Add courier manifest barcode to receiving screen     Implemented 01-30, two scanners reconfigured
+CHG-26-0023  2026-02-04  Sarah Allen MLS     Reference-range comment text edit (wording only)     Implemented 02-05
+CHG-26-0027  2026-02-10  Helen Johnson     Upgrade to vendor release 7.5 - see downtime record  Implemented 02-18 overnight window
+CHG-26-0029  2026-02-11  Lisa Brown MD     Susceptibility report: suppress intrinsic-resistance Withdrawn by requester 02-24 pending committee review
+                                     rows from the printed output
+CHG-26-0034  2026-02-25  Joseph Green MLS      Crossmatch worklist column order                      Implemented 02-26
+CHG-26-0038  2026-03-03  Donna Foster MLS      Corrected-report banner text now shows the original  Implemented 03-05, validated 03-06 by Donna Foster MLS
+                                     result date next to the correction date
+CHG-26-0041  2026-03-10  Raymond Roberts RN      Dashboard feed to Quality: add turnaround medians    Implemented 03-12
+CHG-26-0046  2026-03-17  Helen Johnson     Retire two unused instrument interface channels      Implemented 03-19
+CHG-26-0049  2026-03-24  Karen Gray      Retention flag added to archived order records      Implemented 03-26, see retention notice
+
+Notes
+- Release 7.5 regression test set held by Helen Johnson; 41 of 41 scripted checks passed on the second run, the first run showed 2 failures in the cumulative view that were traced to a test-data problem.
+- No emergency changes were raised in the quarter.
+
+Change classes used in this register
+- Routine: scheduled, tested in the validation environment, released in the Wednesday early-morning window.
+- Urgent: one working day notice, approved by Donna Foster MLS and the laboratory medical director on call.
+- Emergency: restores service after a failure, documented after the fact within one working day. None this quarter.
+
+Validation sign-off summary
+- Eight of the twelve changes needed section-level validation; each was signed by the requesting section supervisor and by Donna Foster MLS within two working days of release.
+- CHG-26-0011 and CHG-26-0046 touched only infrastructure and were validated by Helen Johnson against the interface test script.
+- CHG-26-0029 was withdrawn before build, so no validation was performed and no production change was made.
+
+Items carried to Q2 review
+- Dashboard feed to Quality: Raymond Roberts RN has asked for a seven day rolling window in addition to monthly medians; not yet scheduled.
+- Label printing: one of the two scanners reconfigured under CHG-26-0019 still drops the first character on a damaged barcode; vendor ticket open, workaround is manual entry.
+- Quarterly access review of read-only roles is due the week of 04-13 and will be reported at the next committee.
+
+Register owner: Helen Johnson. Reviewed by Donna Foster MLS before filing in the Laboratory Quality Committee packet.

@@ -1,0 +1,61 @@
+period,unit,sets_drawn,line_draw_sets,peripheral_sets,mean_fill_ml,contaminated_sets,rate_pct,above_3pct,main_contaminant,comment
+2025-09-01 to 09-07,Emergency Department,35,4,31,9.4,0,0.0,,,
+2025-09-01 to 09-07,MICU,102,19,83,7.7,2,2.0,,Cutibacterium acnes,Refresher completed this period
+2025-09-01 to 09-07,CVICU,36,9,27,7.6,0,0.0,,,Phlebotomy coverage gap noted
+2025-09-01 to 09-07,2 North Med-Surg,20,4,16,7.7,0,0.0,,,Line draws 22 percent of sets
+2025-09-01 to 09-07,2 South Med-Surg,32,5,27,7.5,1,3.1,Y,Viridans group streptococci,
+2025-09-01 to 09-07,3 East Oncology,21,4,17,8.0,1,4.8,Y,Cutibacterium acnes,Diversion device in use
+2025-09-01 to 09-07,4 East Transplant,31,6,25,9.5,1,3.2,Y,Micrococcus species,
+2025-09-01 to 09-07,4 West Cardiac Stepdown,14,2,12,8.0,0,0.0,,,Float RN collecting on nights
+2025-09-01 to 09-07,5 North Pediatrics,39,4,35,8.3,1,2.6,,Viridans group streptococci,Refresher completed this period
+2025-09-01 to 09-07,PICU,27,8,19,8.2,0,0.0,,,Float RN collecting on nights
+2025-09-01 to 09-07,NICU,21,2,19,8.8,0,0.0,,,
+2025-09-01 to 09-07,Dialysis Unit,22,2,20,8.2,1,4.5,Y,Viridans group streptococci,
+2025-09-08 to 09-14,Emergency Department,74,10,64,9.4,1,1.4,,Coagulase-negative staphylococcus,Refresher completed this period
+2025-09-08 to 09-14,MICU,65,21,44,9.6,1,1.5,,Coagulase-negative staphylococcus,Refresher completed this period
+2025-09-08 to 09-14,CVICU,39,9,30,8.0,1,2.6,,Corynebacterium species,Diversion device in use
+2025-09-08 to 09-14,2 North Med-Surg,34,6,28,8.7,1,2.9,,Bacillus species,
+2025-09-08 to 09-14,2 South Med-Surg,8,3,5,8.8,0,0.0,,,Float RN collecting on nights
+2025-09-08 to 09-14,3 East Oncology,27,6,21,8.0,0,0.0,,,Diversion device in use
+2025-09-08 to 09-14,4 East Transplant,26,6,20,8.2,0,0.0,,,
+2025-09-08 to 09-14,4 West Cardiac Stepdown,39,9,30,9.4,0,0.0,,,
+2025-09-08 to 09-14,5 North Pediatrics,34,10,24,7.5,1,2.9,,Micrococcus species,Refresher completed this period
+2025-09-08 to 09-14,PICU,23,2,21,7.9,0,0.0,,,Diversion device in use
+2025-09-08 to 09-14,NICU,21,2,19,7.7,0,0.0,,,Float RN collecting on nights
+2025-09-08 to 09-14,Dialysis Unit,7,1,6,9.0,0,0.0,,,Line draws 22 percent of sets
+2025-09-15 to 09-21,Emergency Department,20,4,16,8.5,1,5.0,Y,Viridans group streptococci,Float RN collecting on nights
+2025-09-15 to 09-21,MICU,66,19,47,8.6,0,0.0,,,
+2025-09-15 to 09-21,CVICU,14,1,13,8.4,0,0.0,,,Float RN collecting on nights
+2025-09-15 to 09-21,2 North Med-Surg,19,3,16,8.3,1,5.3,Y,Bacillus species,Refresher completed this period
+2025-09-15 to 09-21,2 South Med-Surg,38,9,29,9.6,1,2.6,,Corynebacterium species,
+2025-09-15 to 09-21,3 East Oncology,25,3,22,9.1,1,4.0,Y,Viridans group streptococci,Line draws 22 percent of sets
+2025-09-15 to 09-21,4 East Transplant,35,3,32,7.4,1,2.9,,Cutibacterium acnes,Phlebotomy coverage gap noted
+2025-09-15 to 09-21,4 West Cardiac Stepdown,12,1,11,9.3,0,0.0,,,
+2025-09-15 to 09-21,5 North Pediatrics,36,10,26,9.3,0,0.0,,,Line draws 22 percent of sets
+2025-09-15 to 09-21,PICU,31,3,28,8.0,0,0.0,,,Diversion device in use
+2025-09-15 to 09-21,NICU,18,3,15,7.8,1,5.6,Y,Cutibacterium acnes,Phlebotomy coverage gap noted
+2025-09-15 to 09-21,Dialysis Unit,39,10,29,9.6,0,0.0,,,Float RN collecting on nights
+2025-09-22 to 09-28,Emergency Department,22,5,17,9.2,1,4.5,Y,Micrococcus species,Phlebotomy coverage gap noted
+2025-09-22 to 09-28,MICU,76,13,63,8.2,1,1.3,,Viridans group streptococci,Diversion device in use
+2025-09-22 to 09-28,CVICU,15,2,13,7.6,0,0.0,,,
+2025-09-22 to 09-28,2 North Med-Surg,9,2,7,8.3,0,0.0,,,Line draws 22 percent of sets
+2025-09-22 to 09-28,2 South Med-Surg,39,10,29,8.7,1,2.6,,Micrococcus species,
+2025-09-22 to 09-28,3 East Oncology,13,1,12,9.5,0,0.0,,,Refresher completed this period
+2025-09-22 to 09-28,4 East Transplant,40,8,32,8.9,0,0.0,,,Phlebotomy coverage gap noted
+2025-09-22 to 09-28,4 West Cardiac Stepdown,15,3,12,9.2,0,0.0,,,Float RN collecting on nights
+2025-09-22 to 09-28,5 North Pediatrics,20,4,16,9.1,1,5.0,Y,Viridans group streptococci,Line draws 22 percent of sets
+2025-09-22 to 09-28,PICU,6,1,5,9.5,0,0.0,,,Float RN collecting on nights
+2025-09-22 to 09-28,NICU,23,6,17,9.5,1,4.3,Y,Bacillus species,Float RN collecting on nights
+2025-09-22 to 09-28,Dialysis Unit,24,4,20,9.3,0,0.0,,,Phlebotomy coverage gap noted
+2025-09-29 to 09-30,Emergency Department,87,20,67,8.0,2,2.3,,Corynebacterium species,
+2025-09-29 to 09-30,MICU,23,6,17,8.9,1,4.3,Y,Corynebacterium species,Float RN collecting on nights
+2025-09-29 to 09-30,CVICU,39,6,33,9.2,0,0.0,,,
+2025-09-29 to 09-30,2 North Med-Surg,22,6,16,8.3,0,0.0,,,Line draws 22 percent of sets
+2025-09-29 to 09-30,2 South Med-Surg,6,1,5,7.8,0,0.0,,,Phlebotomy coverage gap noted
+2025-09-29 to 09-30,3 East Oncology,21,2,19,9.2,1,4.8,Y,Coagulase-negative staphylococcus,Float RN collecting on nights
+2025-09-29 to 09-30,4 East Transplant,35,8,27,9.3,0,0.0,,,Refresher completed this period
+2025-09-29 to 09-30,4 West Cardiac Stepdown,20,6,14,8.2,1,5.0,Y,Corynebacterium species,
+2025-09-29 to 09-30,5 North Pediatrics,35,11,24,9.4,1,2.9,,Bacillus species,Diversion device in use
+2025-09-29 to 09-30,PICU,24,6,18,8.7,0,0.0,,,Phlebotomy coverage gap noted
+2025-09-29 to 09-30,NICU,29,7,22,8.9,1,3.4,Y,Corynebacterium species,Float RN collecting on nights
+2025-09-29 to 09-30,Dialysis Unit,9,2,7,9.6,0,0.0,,,Phlebotomy coverage gap noted

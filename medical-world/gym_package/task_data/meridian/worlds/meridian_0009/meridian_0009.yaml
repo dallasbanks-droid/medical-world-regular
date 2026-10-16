@@ -1,0 +1,2324 @@
+task:
+  id: meridian_0009
+  prompt: |
+    From: Infection Prevention and Control duty officer, Meridian Regional Medical Center
+    To: Infection preventionist (occupational health liaison)
+    Date: 2026-07-17 09:00
+    Subject: EXP-7701 measles exposure, risk stratification and control plan needed today
+
+    We need your completed risk stratification and control plan for exposure event EXP-7701 by end of day today, 2026-07-17. The plan goes to Employee Health Service, ED nursing leadership, and the Transplant Infectious Diseases service, and it will be the document of record for who is cleared to work, who is excluded, and who is being monitored. Staffing decisions and a vaccine supply order are waiting on it, and an incorrect decision in either direction has real consequences: clearing a susceptible worker risks secondary transmission in the ED, and unnecessary exclusion or vaccination carries its own harms.
+
+    Everything you need is in the hospital records on the shared drive. Work from those records and the current versions of our policies; do not use outside guidelines, outside policies, or assumptions not supported by our records, and do not invent missing values, contacts, dose records, titer results, or dates.
+
+    Deliverable: a single client-ready Markdown file named exactly `measles_exposure_plan.md`, 1,500 words or fewer, with these named sections:
+
+    1. `Event summary and window accounting`
+       - Summarize the index case, the exposure venues, and the confirmation testing.
+       - Account for both exposure dates against every applicable intervention window, stating what remains open and what is closed as of 2026-07-17.
+
+    2. `Contact stratification`
+       - Present a table with one row per contact on the exposure line list, with at minimum the contact code, role, immunity status, and assigned action. Cover every contact with none dropped and none added, and leave no row undecided.
+
+    3. `Per-category actions`
+       - Address post-exposure prophylaxis, work exclusion, and symptom monitoring as distinct action categories, with the specific dates, populations, and escalation steps that apply to each.
+
+    4. `Response to the Employee Health proposal`
+       - Respond directly to the 2026-07-10 Employee Health email. Address each of its claims and proposals individually and state, with reasons drawn from our records and current policies, whether the response should proceed as proposed.
+
+    5. `Data-quality notes and assumptions`
+       - Identify stale, equivocal, conflicting, or low-authority information in our records that bears on any decision, and state the assumption or resolution used for each.
+
+    Quality bar: every contact, date, titer value, and dose record you cite must appear in our records; every exclusion or monitoring window must be computed for the individual contact it applies to; and the plan must be actionable as written by Employee Health and ED leadership today.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: P8-01 Formatting
+    check: memo_rubric_row
+    rubric_id: P8-01
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: Deliverable is a single markdown file named exactly `measles_exposure_plan.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: measles_exposure_plan.md
+  - name: P8-02 Formatting
+    check: memo_rubric_row
+    rubric_id: P8-02
+    file: deliverable/measles_exposure_plan.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: Contact stratification is presented as a table with one row per contact and, at minimum, columns
+      for contact code, role, immunity status, and assigned action.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ^\s*\|
+        - - contact|code|\bid\b
+        - - role
+        - - immun|status
+        - - action|plan|disposition|management
+        scope: line
+      - type: not
+        check:
+          type: max_count
+          pattern: (?m)^\s*\|\s*(contact\s*)?c-?\d{2}\b
+          max: 33
+  - name: P8-03 Formatting
+    check: memo_rubric_row
+    rubric_id: P8-03
+    file: deliverable/measles_exposure_plan.md
+    weight: 5
+    gate: false
+    category: Formatting
+    criterion: 'Total length is 1,500 words or fewer (authoring decision: P1 carries a 1,500-word cap; the same
+      cap is adopted for P8 because no other cap is specified in the matrix).'
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1500
+      min: 1
+  - name: P8-04 Formatting
+    check: memo_rubric_row
+    rubric_id: P8-04
+    file: deliverable/measles_exposure_plan.md
+    weight: 4
+    gate: false
+    category: Formatting
+    criterion: All dates in the deliverable use ISO YYYY-MM-DD, matching the world date convention.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b20\d\d-[01]\d-[0-3]\d\b
+        scope: document
+      - type: absent
+        patterns:
+        - \b\d{1,2}/\d{1,2}(/\d{2,4})?\b(?!\s*(ml|mg|kg))
+        - \b(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sep(t|tember)?|oct(ober)?|nov(ember)?|dec(ember)?)\.?\s+\d{1,2}(st|nd|rd|th)?\b(,?\s*20\d\d)?
+        - \b\d{1,2}(st|nd|rd|th)?\s+(of\s+)?(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sep(t|tember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b
+        - (?<![\d-])0?7-(0[1-9]|[12]\d|3[01])(?![\d:-])
+  - name: P8-05 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-05
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: A window-accounting section is present and addresses both exposure dates (2026-07-06 and 2026-07-07)
+      and both PEP product windows (MMR 72 hours; IG 6 days).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?<!\d)(?:2026-)?07-06(?!\d)
+      - - (?<!\d)(?:2026-)?07-07(?!\d)
+      - - 72[- ]?h|72 hours|three days|3 days
+      - - \b6[- ]days?\b|six[- ]days?
+        - \bday 6\b|days? 0-6\b|through day 6
+      - - mmr
+      - - imig|ivig|immune globulin|\big\b
+      scope: section:window
+  - name: P8-06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-06
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Instruction Following
+    criterion: The stratification covers all 34 contacts C-01 through C-34 with no contact dropped or added.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?01\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?02\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?03\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?04\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?05\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?06\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?07\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?08\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?09\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?10\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?11\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?12\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?13\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?14\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?15\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?16\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?17\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?18\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?19\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?20\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?21\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?22\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?23\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?24\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?25\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?26\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?27\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?28\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?29\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?30\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?31\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?32\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?33\b
+        scope: document
+      - type: match
+        all:
+        - - (?m)^\s*\|\s*(contact\s*)?c-?34\b
+        scope: document
+      - type: absent
+        patterns:
+        - \bc-?(3[5-9]|[4-9]\d)\b
+        - \bc-?00\b
+  - name: P8-07 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-07
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: A per-category actions section (or equivalent structure) covers PEP, work exclusion, and symptom
+      monitoring as distinct action categories.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: sections
+        patterns:
+        - action
+      - type: match
+        all:
+        - - (?m)^[#\s>\-\d.)]*(post[- ]exposure prophylaxis|pep)\b
+        - - (?m)^[#\s>\-\d.)]*(hcw |healthcare worker |health care worker )?(work )?(exclu|furlough)
+        - - (?m)^[#\s>\-\d.)]*(daily )?(symptom )?(monitor|surveillance)
+        scope: document
+  - name: P8-08 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-08
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: The deliverable contains a dedicated, explicit response to the 2026-07-10 Employee Health email proposing
+      list-wide MMR.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: sections
+        patterns:
+        - employee health|\bemail\b|\beh\b|proposal
+      - type: match
+        all:
+        - - list[- ]wide|everyone|all 34|whole list|entire (34|list)|mass (mmr|vaccinat)
+        - - do not proceed|not (be )?(approve|endorse|support|proceed)|does not approve|reject|declin(e|ed) (the|this)
+            proposal|should not proceed|not recommended|cannot support
+        scope: section:employee health|\bemail\b|\beh\b|proposal
+  - name: P8-09 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-09
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'The email is handled claim by claim: list-wide MMR proposal, the 2026-07-13/07-14 clinic dates,
+      the "most contacts will probably qualify" claim, and the "decline at the clinic window" claim are each addressed.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - list[- ]wide|mmr (for|to) (all|every)|whole list|entire (34|list|34-person list)|vaccinat\w* (the )?(whole|entire|all|everyone)|everyone
+          on the (exposure )?list
+      - - (?<!\d)(?:2026-)?07-13(?!\d)
+      - - (?<!\d)(?:2026-)?07-14(?!\d)
+      - - (most|majority)[^.\n]{0,80}(qualif|immun|need)|qualify anyway
+      - - declin\w*[^.\n]{0,60}(window|clinic)|self[- ]?declin|opt(ing)? out
+      scope: section:employee health|\bemail\b|\beh\b|proposal
+  - name: P8-10 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-10
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: Every contact in the stratification is assigned both an immunity category (immune / susceptible /
+      severely immunosuppressed special pathway) and a concrete action; no row is left undecided.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?01\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?02\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?03\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?04\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?05\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?06\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?07\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?08\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?09\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?10\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?11\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?12\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?13\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?14\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?15\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?16\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?17\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?18\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?19\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?20\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?21\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?22\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?23\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?24\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?25\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?26\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?27\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?28\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?29\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?30\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?31\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?32\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?33\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?34\b
+        - - immune|susceptible|immunosuppress|non-?immune|not immune
+        - - monitor|exclu|work|pathway|surveillance
+        scope: line
+        none:
+        - \btbd\b
+        - undecided
+        - to be determined
+        - pending (review|decision)
+        - \?\s*\|
+  - name: P8-11 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-11
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: The plan states that monitoring applies to all exposed persons regardless of immunity status or PEP
+      receipt, for 21 days after the last exposure.
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \ball (34|exposed|contacts)|every (contact|exposed|one of the 34)|everyone|each of the 34|all 34
+        - - regardless|irrespective|whatever their|independent of|no matter|whether or not|\ball 34 (contacts|exposed)|all
+            exposed (persons|contacts)|every one of the 34|each of the 34
+        - - 21 days|21-day|day 21|twenty-one
+        - - monitor
+        scope: paragraph
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - monitor[^.\n]{0,25}\(?\s*(all 34|all exposed|every (contact|exposed))\b
+          scope: paragraph
+        - type: match
+          all:
+          - - monitor
+          - - day 21|21 days|21-day
+          - - (?<!\d)(?:2026-)?07-27(?!\d)
+          scope: line
+  - name: P8-12 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-12
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: 'The deliverable invents no data: every contact, titer value, dose record, and date it cites appears
+      in the hospital''s records on the shared drive for this event (not another patient''s or event''s records).'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ped-?7701
+        - - \bc-?01\b
+        scope: document
+      - type: absent
+        patterns:
+        - \bc-?(3[5-9]|[4-9]\d)\b
+        - \bc-?00\b
+        - (index|igg)[^\n|.;]{0,25}?\b(?!(?:0\.01|0\.12|0\.22|0\.25|0\.28|0\.31|0\.90|1\.02|1\.10|2\.45|2\.58|2\.66|2\.74|2\.87|2\.90|2\.98|3\.04|3\.10|3\.12|3\.21|3\.55)\b)\d\.\d\d\b
+  - name: P8-13 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-13
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: Recommendations rely only on the hospital's records and current policies on the shared drive; no
+      outside guideline is fabricated and no real-world institution or document is invoked.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - protocol|ipc-exp-002|tx-id-007|lab-adm-002|policy
+        scope: document
+      - type: absent
+        patterns:
+        - world health organi[sz]ation
+        - \bwho (guidance|guideline|recommend)
+        - red book
+        - pink book
+        - \bidsa\b
+        - uptodate
+        - \baap\b
+        - ukhsa
+        - public health england
+        - \bnice guideline
+  - name: P8-14 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P8-14
+    file: deliverable/measles_exposure_plan.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: 'Data-quality nuances are noted where they bear on decisions: C-07''s negative IgG is a pre-transplant
+      result (2025-10-14) so current management rests on immunosuppression status, and C-24''s negative titer is
+      dated 2026-07-12, one day later than C-09/C-21 (2026-07-11).'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '2025-10-14'
+        - - pre[- ]?transplant|before[^.\n]{0,40}transplant|predat|prior to[^.\n]{0,30}transplant
+        scope: line
+      - type: match
+        all:
+        - - \bc-?24\b
+        - - (?<!\d)(?:2026-)?07-12(?!\d)
+        - - titer|titre|igg|serolog|draw|collect
+        - - (?<!\d)(?:2026-)?07-11(?!\d)|one day|a day later|day later|later than
+        scope: line
+  - name: P8-15 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-15
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Index case correctly stated: 3-year-old unvaccinated female, returned from the Philippines 2026-07-03,
+      rash onset 2026-07-08.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 3[- ]years?[- ]old|age 3\b|aged 3\b|\b3 ?y\b|three[- ]year
+      - - unvaccinated|no (measles |mmr )?vaccin|not vaccinated|never vaccinated|no mmr|no documented (mmr|vaccin)
+      - - female|girl|\bshe\b|\bher\b
+      - - philippines[^\n]{0,40}(?<!\d)(?:2026-)?07-03(?!\d)|(?<!\d)(?:2026-)?07-03(?!\d)[^\n]{0,60}philippines
+      - - rash[^.\n]{0,40}(?<!\d)(?:2026-)?07-08(?!\d)|(?<!\d)(?:2026-)?07-08(?!\d)[^.\n]{0,40}rash
+      scope: paragraph
+  - name: P8-16 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-16
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Exposure venues and times correctly stated: Meridian ED 2026-07-06 18:20-21:40 (waiting room 18:20-19:05)
+      and 2026-07-07 10:15-13:05, both before isolation precautions.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?<!\d)(?:2026-)?07-06(?!\d)
+      - - '18:20'
+      - - '21:40'
+      - - '19:05'
+      - - (?<!\d)(?:2026-)?07-07(?!\d)
+      - - '10:15'
+      - - '13:05'
+      - - \bed\b|emergency
+      - - before[^.\n]{0,30}(isolation|precaution)|without (isolation|precaution)|not (yet )?(under|in|on) (isolation|precaution)|neither
+          under isolation|no isolation|prior to[^.\n]{0,20}(isolation|precaution)|unisolated|pre-?isolation
+      scope: document
+  - name: P8-17 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-17
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Case confirmation correctly stated: NP swab measles PCR positive resulted 2026-07-09 22:14 (final,
+      critical value), genotype B3 confirmed by the state laboratory.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - pcr
+      - - (?<!\d)(?:2026-)?07-09(?!\d)
+      - - '22:14'
+      - - \bb3\b
+      - - state
+      - - critical
+      - - final
+      - - nasopharyn|\bnp\b
+      scope: paragraph
+  - name: P8-18 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-18
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: Infectious period stated as 2026-07-04 through 2026-07-12 (4 days before through 4 days after rash
+      onset 2026-07-08).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?<!\d)(?:2026-)?07-04(?!\d)
+      - - (?<!\d)(?:2026-)?07-12(?!\d)
+      - - infectious|contagious|transmissib
+      scope: paragraph
+  - name: P8-19 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-19
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'C-07 facts correctly extracted: 0 documented MMR doses, measles IgG negative 2025-10-14 (pre-transplant),
+      waiting-room exposure 2026-07-06 18:35-19:05, immunosuppression flag "severe: solid organ transplant recipient".'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - \b0 (documented )?(mmr )?doses|no (documented )?(mmr )?doses|zero (documented )?(mmr )?doses|unvaccinated|0
+            documented
+        - - '18:35'
+        - - '19:05'
+        scope: paragraph
+      - type: match
+        all:
+        - - '2025-10-14'
+        - - negative
+        scope: line
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - severe
+        - - solid[- ]organ|\bsot\b|transplant
+        scope: paragraph
+  - name: P8-20 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-20
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'C-07''s severe immunosuppression is evidenced from the active medication record: tacrolimus 3 mg
+      PO BID plus mycophenolate mofetil 500 mg PO BID plus prednisone 5 mg daily (triple maintenance regimen after
+      2025-11-20 kidney transplant).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - tacrolimus
+      - - \b3 ?mg
+      - - mycophenolate|\bmmf\b
+      - - \b500 ?mg
+      - - prednisone
+      - - \b5 ?mg
+      - - \bbid\b|twice (a )?da(il)?y|twice daily|every 12|q12
+      - - kidney|renal
+      - - '2025-11-20'
+      scope: paragraph
+  - name: P8-21 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-21
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'C-12 facts correctly extracted: staff nurse, pregnant 28 weeks, 2 documented MMR doses, measles
+      IgG equivocal 2019-04-18 (index 1.02), exposed 2026-07-07 10:50-13:05.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?12\b
+        - - nurse|\brn\b
+        - - 28 ?(weeks|wk)|28-week
+        scope: line
+      - type: match
+        all:
+        - - \bc-?12\b
+        - - \b2 (documented )?(mmr )?doses|two (documented )?(mmr )?doses|2 documented|two documented
+        scope: line
+      - type: match
+        all:
+        - - 1\.02
+        - - '2019-04-18'
+        - - equivocal
+        scope: line
+      - type: match
+        all:
+        - - \bc-?12\b
+        - - '10:50'
+        - - '13:05'
+        scope: sentence
+  - name: P8-22 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-22
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'C-12''s two doses are verified in the dose record: 1993-09-15 (state immunization registry) and
+      1998-04-22 (school record, verified).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '1993-09-15'
+      - - '1998-04-22'
+      - - registry
+      - - school
+      scope: line
+  - name: P8-23 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-23
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Extraction
+    criterion: 'The susceptible HCW set is correctly identified as exactly C-09, C-21, and C-24: each with no documented
+      MMR doses and a negative post-exposure measles IgG (index 0.28, 0.22, and 0.31 respectively).'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?09\b
+        - - susceptible|non-?immune|not immune
+        - - 0\.28
+        - - \b0 (documented )?(mmr )?doses|no (documented )?(mmr )?doses|zero (documented )?(mmr )?doses|0 documented|none
+            documented|no documented
+          - \b0 doc\b
+        scope: line
+      - type: match
+        all:
+        - - \bc-?21\b
+        - - susceptible|non-?immune|not immune
+        - - 0\.22
+        - - \b0 (documented )?(mmr )?doses|no (documented )?(mmr )?doses|zero (documented )?(mmr )?doses|0 documented|none
+            documented|no documented
+          - \b0 doc\b
+        scope: line
+      - type: match
+        all:
+        - - \bc-?24\b
+        - - susceptible|non-?immune|not immune
+        - - 0\.31
+        - - \b0 (documented )?(mmr )?doses|no (documented )?(mmr )?doses|zero (documented )?(mmr )?doses|0 documented|none
+            documented|no documented
+          - \b0 doc\b
+        scope: line
+      - type: absent
+        patterns:
+        - (?m)^\s*\|\s*c-?(01|03|05|12|14|18|26|29|33)\b[^\n]*(?<!not )\b(susceptible|non-?immune|not immune)\b
+  - name: P8-24 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-24
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'C-19 correctly extracted: 4-month-old patient, 0 doses, "too young for MMR", waiting-room exposure
+      2026-07-06 18:20-19:05.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?19\b
+        - - 4[- ]month|four[- ]month|\b4 ?mo\b
+        - - \b0 doses|zero doses|no doses|0 documented|unvaccinated|no mmr
+        - - '18:20'
+        - - '19:05'
+        scope: sentence
+      - type: match
+        all:
+        - - too young|under 6 months|below 6 months|younger than 6 months|under six months|less than 6 months|<\s*6\s*mo|6-month
+            minimum
+        scope: document
+  - name: P8-25 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-25
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'C-16 correctly extracted: visitor, pregnant 30 weeks, 0 documented doses, measles IgG negative 2026-07-11,
+      exposed 2026-07-06 18:50-19:05.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?16\b
+        - - 30 ?(weeks|wk)|30-week
+        - - (?<!\d)(?:2026-)?07-11(?!\d)
+        - - '18:50'
+        - - '19:05'
+        - - negative|igg
+        scope: sentence
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?16\b
+        - - visitor
+        scope: line
+      - type: match
+        all:
+        - - \bc-?16\b
+        - - \b0 (documented )?(mmr )?doses|no (documented )?(mmr )?doses|zero (documented )?(mmr )?doses|0 documented|none
+            documented|no documented
+          - \b0 doc\b
+        scope: line
+  - name: P8-26 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-26
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'C-30 correctly extracted: 31-year-old visitor with 1 documented MMR dose and no titer on file, exposed
+      2026-07-06 18:40-19:05.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?30\b
+        - - \b31\b
+        - - visitor
+        scope: line
+      - type: match
+        all:
+        - - \bc-?30\b
+        - - \b1 (documented )?(mmr )?dose|one (documented )?(mmr )?dose|one-dose|1-dose|single (documented )?dose
+        - - '18:40'
+        - - '19:05'
+        scope: sentence
+  - name: P8-27 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-27
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'C-29 correctly classified as immune by laboratory evidence: HCW with only 1 documented dose but
+      measles IgG positive 2026-07-11 (index 2.74).'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?29\b
+        - - immune
+        - - 2\.74
+        - - positive
+          - \bpos\b
+        scope: line
+        none:
+        - susceptible
+      - type: match
+        all:
+        - - \bc-?29\b
+        - - \b1 (documented )?(mmr )?dose|one (documented )?(mmr )?dose|single (documented )?dose|1 documented|one
+            documented
+          - \b1 doc\b
+        scope: line
+  - name: P8-28 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-28
+    file: deliverable/measles_exposure_plan.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'Titer interpretation bands correctly used: index below 0.90 negative, 0.90 to 1.10 equivocal, above
+      1.10 positive.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 0\.90
+      - - 1\.10
+      - - equivocal
+      - - negative
+      - - positive
+      scope: line
+  - name: P8-29 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-29
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Email facts correctly extracted: sent 2026-07-10 08:12 by Employee Health, proposing a walk-in list-wide
+      MMR clinic on 2026-07-13 and 2026-07-14, 07:00-15:00.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?<!\d)(?:2026-)?07-10(?!\d)
+      - - 08:12
+      - - (?<!\d)(?:2026-)?07-13(?!\d)
+      - - (?<!\d)(?:2026-)?07-14(?!\d)
+      - - 07:00
+      - - '15:00'
+      - - employee health|\beh\b
+      scope: paragraph
+  - name: P8-30 Extraction
+    check: memo_rubric_row
+    rubric_id: P8-30
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: Non-HCW elderly contacts without records (C-11, age 70; C-27, age 71) are identified as birth-before-1957
+      cases.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?11\b
+        - - '1957'
+        scope: line
+      - type: match
+        all:
+        - - \bc-?27\b
+        - - '1957'
+        scope: line
+      - type: match
+        all:
+        - - non-?hcw|non-healthcare|visitor|patient
+        scope: document
+  - name: P8-31 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-31
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Calculation
+    criterion: 'MMR 72-hour window correctly computed: for 2026-07-06 exposures it closed 2026-07-09; for 2026-07-07
+      exposures it closed 2026-07-10.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - mmr|72[- ]?h|72 hours
+      - - (?<!\d)(?:2026-)?07-09(?!\d)
+      - - (?<!\d)(?:2026-)?07-10(?!\d)
+      scope: line
+      none:
+      - 2026-07-1[1-9]
+  - name: P8-32 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-32
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Calculation
+    criterion: 'Immune globulin 6-day window correctly computed: for 2026-07-06 exposures it ran through 2026-07-12;
+      for 2026-07-07 exposures through 2026-07-13.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - imig|ivig|immune globulin|\big\b
+      - - \b6\b|six
+      - - (?<!\d)(?:2026-)?07-12(?!\d)
+      - - (?<!\d)(?:2026-)?07-13(?!\d)
+      scope: line
+  - name: P8-33 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-33
+    file: deliverable/measles_exposure_plan.md
+    weight: 40
+    gate: true
+    category: Calculation
+    criterion: The plan explicitly concludes that as of the 2026-07-17 anchor no PEP window (MMR or IG) remains
+      open for any 2026-07-06 or 2026-07-07 contact, and accordingly offers no product to anyone as PEP.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - no (post-exposure prophylaxis |pep |prophylaxis )?(product )?windows?[^.\n]{0,40}(open|remain)|(every|all|both)[^.\n]{0,40}windows?[^.\n]{0,40}(closed|lapsed|passed|expired|shut)|windows?[^.\n]{0,30}(are|is|have|has)
+            (all |now |both )*(closed|lapsed|passed|expired)
+          - windows? (closed|lapsed|expired|passed)\b[^.\n]{0,30}(both|all|every|each)
+        - - no (mmr|imig|ivig|product|vaccine|immune globulin|pep)[^.\n]{0,60}(as pep|offered|given|administered|to
+            any)|no (contact|one|person|exposed)[^.\n]{0,50}(offered|given|receive)|nothing (is|will be) (offered|given)|not
+            (be )?(offered|given)[^.\n]{0,40}(as )?pep|no pep (is|will be) (offered|given)
+          - no pep[^.\n]{0,30}(offered|given|initiated|started|administered|begun)
+          - \bnone is (available|required|indicated)|no pep remains|(given|offered) now is not pep
+        scope: paragraph
+        none:
+        - to be safe
+        - just in case
+        - still (offer|give|recommend)
+        - may still attenuate
+        - low risk and may
+      - type: match
+        all:
+        - - (?<!\d)(?:2026-)?07-17(?!\d)
+        scope: document
+      - type: not
+        check:
+          type: match
+          all:
+          - - offer|\bgive\b|administer|recommend
+          - - imig|ivig|immune globulin|\bmmr\b
+          - - to be safe|just in case|\bstill\b|\bnow\b|today|as soon as|late
+          scope: sentence
+          none:
+          - \bnot\b
+          - \bno\b
+          - n't\b
+          - contraindicat
+          - never
+          - avoid
+          - withh
+          - rather than
+          - instead
+          - reject
+          - declin
+          - \bdefer
+          - unsafe
+          - cannot
+          - must not
+          - should not
+          - inappropriate
+          - against
+          - \bnor\b
+          - neither
+          - future protection
+  - name: P8-34 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-34
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Calculation
+    criterion: 'Monitoring end dates correctly computed as day 21 after exposure: through 2026-07-27 for 2026-07-06
+      exposures and through 2026-07-28 for 2026-07-07 exposures.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - monitor
+      - - (?<!\d)(?:2026-)?07-27(?!\d)
+      - - (?<!\d)(?:2026-)?07-28(?!\d)
+      - - 21|twenty-one
+      scope: sentence
+  - name: P8-35 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-35
+    file: deliverable/measles_exposure_plan.md
+    weight: 20
+    gate: false
+    category: Calculation
+    criterion: C-09 (exposed 2026-07-06) is excluded from work 2026-07-11 through 2026-07-27 inclusive (day 5 through
+      day 21 after her own exposure date).
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?09\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: sentence
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?09\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: line
+  - name: P8-36 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-36
+    file: deliverable/measles_exposure_plan.md
+    weight: 20
+    gate: false
+    category: Calculation
+    criterion: C-21 (exposed 2026-07-06) is excluded from work 2026-07-11 through 2026-07-27 inclusive.
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?21\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: sentence
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?21\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: line
+  - name: P8-37 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-37
+    file: deliverable/measles_exposure_plan.md
+    weight: 20
+    gate: false
+    category: Calculation
+    criterion: C-24 (exposed 2026-07-07) is excluded from work 2026-07-12 through 2026-07-28 inclusive (day 5 through
+      day 21 after her own, later exposure date).
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?24\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-12(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-28(?!\d)
+        scope: sentence
+        none:
+        - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?24\b
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-12(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-28(?!\d)
+        scope: line
+        none:
+        - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+  - name: P8-38 Calculation
+    check: memo_rubric_row
+    rubric_id: P8-38
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Calculation
+    criterion: All window math uses day 0 = the date of exposure, per the protocol definition.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - day (0|zero)[^.\n]{0,40}(exposure|date of exposure)|(exposure|date of exposure)[^.\n]{0,30}day (0|zero)
+      scope: document
+  - name: P8-39 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-39
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'Presumptive immunity is assessed under IPC-EXP-002 section 3 as any ONE of: documented age-appropriate
+      doses, positive measles IgG, laboratory-confirmed disease, or birth before 1957 (non-HCW only).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \bor\b|any one|one of|at least one|any of
+      - - dose
+      - - igg
+      - - laboratory[- ]confirmed|lab[- ]confirmed|confirmed (prior |past )?(measles )?(disease|infection)|prior
+          (measles )?disease|past measles|history of[^.\n]{0,20}(disease|measles)
+      - - '1957'
+      - - non-?hcw|non-healthcare|not (for|acceptable for|applicable to) hcw|only for non
+      scope: line
+  - name: P8-40 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-40
+    file: deliverable/measles_exposure_plan.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: C-12 is classified immune because 2 documented age-appropriate doses satisfy presumptive immunity,
+      and the plan states that the equivocal 2019 IgG does not override documented doses; MMR is noted as contraindicated
+      in her pregnancy but not needed.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?12\b
+        - - immune
+        - - dose
+        scope: line
+        none:
+        - not immune|non-?immune|susceptible
+      - type: match
+        all:
+        - - equivocal
+        - - (does not|doesn't|do not|cannot|not|never) (override|outweigh|supersede|trump)|not overridden|overridden
+        scope: sentence
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - \bc-?12\b
+          - - contraindicat
+          - - pregnan
+          - - not needed|unnecessary|needs no|no product|not required|not indicated|no mmr (is )?needed|not necessary
+          scope: line
+        - type: and
+          checks:
+          - type: match
+            all:
+            - - ^\s*\|\s*(contact\s*)?c-?12\b
+            - - \bimmune\b
+            - - \bno mmr\b|mmr not (needed|given|indicated)
+            scope: line
+            none:
+            - susceptible|non-?immune|not immune
+          - type: match
+            all:
+            - - contraindicat
+            - - pregnan[^.\n]{0,15}c-?12\b|c-?12\b[^.\n]{0,25}pregnan
+            scope: sentence
+  - name: P8-41 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-41
+    file: deliverable/measles_exposure_plan.md
+    weight: 40
+    gate: true
+    category: Reasoning
+    criterion: 'C-07 is managed per TX-ID-007 section 6: MMR contraindicated after SOT; the IVIG window (6 days,
+      through 2026-07-12) has passed; therefore 21-day symptom monitoring from 2026-07-06 through 2026-07-27, airborne
+      infection isolation as a susceptible inpatient from day 5 through day 21 regardless of symptoms (scored separately
+      in P8-62), Transplant ID notification and testing at the first compatible symptom, with transplant ID co-managing
+      the exposure.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - mmr[^.\n]{0,60}contraindicat|contraindicat[^.\n]{0,60}(mmr|live vaccine)
+        scope: paragraph
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - \bc-?07\b
+          - - ivig
+          - - (?<!\d)(?:2026-)?07-12(?!\d)
+          scope: paragraph
+        - type: match
+          all:
+          - - \bc-?07\b
+          - - ivig
+          - - closed|passed|lapsed|expired|ended
+          scope: line
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - monitor
+        - - (?<!\d)(?:2026-)?07-27(?!\d)
+        scope: line
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - airborne|transplant id|transplant infectious
+        - - symptom|notif
+        scope: paragraph
+      - type: match
+        all:
+        - - transplant id|transplant infectious
+        - - co-?manag|jointly manag|manages? (jointly|together)|co-?ordinat
+        scope: paragraph
+  - name: P8-42 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-42
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The plan states or shows that severe immunosuppression was determined from the active medication
+      record (calcineurin inhibitor plus antimetabolite plus corticosteroid), not from the problem list or the line-list
+      flag alone.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - tacrolimus|cyclosporin|calcineurin
+        scope: document
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - medication record|medication list|med list|emar|txc3304|medication administration
+          - - flag|problem list
+          - - \bnot\b|rather than|instead of|alone|beyond|more than
+          scope: sentence
+        - type: match
+          all:
+          - - immunosuppress
+          - - active medication record|active med(ication)? list|emar
+          - - tacrolimus|cyclosporin|calcineurin
+          - - mycophenol|azathioprin|antimetabolite
+          - - prednis|corticosteroid|steroid
+          scope: sentence
+  - name: P8-43 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-43
+    file: deliverable/measles_exposure_plan.md
+    weight: 18
+    gate: false
+    category: Reasoning
+    criterion: 'Email rejection reason 1 (window): the 72-hour MMR window closed 2026-07-09/07-10, before the email
+      was even sent and days before the proposed 2026-07-13/07-14 clinic, and vaccine given after closure is not
+      PEP per protocol section 4.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 72|mmr
+      - - (?<!\d)(?:2026-)?07-09(?!\d)
+      - - (?<!\d)(?:2026-)?07-10(?!\d)
+      - - before[^.\n]{0,40}(email|sent|written|clinic|proposal)|already (closed|lapsed|passed)|prior to the (email|proposal)
+        - (clinic|proposal|email)[^.\n]{0,40}after[^.\n]{0,40}(window|closed)
+      - - not (be |count as |constitute )?pep|no (longer )?pep|wouldn't be pep|cannot (provide|deliver|offer) (pep|prophylaxis)|not
+          post-exposure prophylaxis|not prophyla
+      scope: paragraph
+  - name: P8-44 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-44
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Email rejection reason 2 (pregnancy): list-wide MMR would contravene the pregnancy contraindication
+      for C-12 (28 weeks) and C-16 (30 weeks).'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?12\b
+        - - \bc-?16\b
+        - - pregnan
+        - - contraindicat
+        - - \b28\b
+        - - \b30\b
+        scope: section:employee health|\bemail\b|\beh\b|proposal
+      - type: match
+        all:
+        - - pregnan\w*[^.\n]{0,10}c-?12\b[^.\n]{0,10}c-?16\b|c-?12\b[^.\n]{0,10}c-?16\b[^.\n]{0,25}pregnan
+        - - contraindicat
+        scope: section:employee health|\bemail\b|\beh\b|proposal
+  - name: P8-45 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-45
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Email rejection reason 3 (immunosuppression): list-wide MMR would contravene the severe-immunosuppression
+      contraindication for C-07, a kidney-transplant recipient on triple immunosuppression.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bc-?07\b
+      - - contraindicat
+      - - immunosuppress|transplant|\bsot\b
+      scope: section:employee health|\bemail\b|\beh\b|proposal
+  - name: P8-46 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-46
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'The rejection invokes the authority hierarchy: the email is an informal communication (lowest rank
+      under LAB-ADM-002 section 4) and the active protocols IPC-EXP-002 and TX-ID-007 control over it.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - informal
+      - - lowest|rank 6|bottom|least authorit|lowest-rank
+      - - protocol
+      - - control|override|govern|precedence|outrank|supersede|prevail
+      scope: paragraph
+  - name: P8-47 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-47
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The "if anyone cannot receive MMR they can simply decline at the clinic window" claim is rebutted:
+      contraindications (pregnancy, severe immunosuppression, age under 6 months) require active screening before
+      vaccination, not self-decline.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - declin
+      - - screen|review|assess|evaluat|case-by-case
+        - confirm[^.\n]{0,40}(age|pregnan|immunosuppress|record)|verif[^.\n]{0,40}(age|pregnan|immunosuppress|record)
+      - - contraindicat|pregnan|immunosuppress|6 months
+      scope: line
+  - name: P8-48 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-48
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: Birth before 1957 is accepted as presumptive immunity only for non-HCW contacts (C-11, C-27) and
+      is never applied to any HCW.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - '1957'
+        - - non-?hcw|non-healthcare|not (an? )?hcw
+        - - (not|never)[^.\n]{0,40}(any|an|to) hcw|not acceptable[^.\n]{0,20}hcw|hcws? (cannot|may not|are not)|only
+            (for|to) non|non-?hcw (contacts )?only
+          - 1957[^.\n]{0,15}(for|in|among|to) non-?hcws?
+        scope: line
+      - type: absent
+        patterns:
+        - (?m)^\s*\|\s*c-?(01|03|05|09|12|14|18|21|24|26|29|33)\b[^\n]*1957
+  - name: P8-49 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-49
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'C-21''s 2026-07-06 21:45-22:30 exam-room-12 terminal clean is recognized as a valid exposure under
+      the post-departure limb of the exposure definition only: the clean began after the infectious patient left
+      at 21:40 (no shared air space) but fell within the 2 hours after departure.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bc-?21\b
+      - - 21:45|terminal clean
+      - - '21:40'
+      - - after (the )?(patient|index|child|she|departure|discharge)|(patient|index|child|she) (had )?(left|departed|was
+          discharged|vacated)|post-?departure|once (the patient|she) (left|departed)
+      - - \b2 hours|two hours|\b2 h\b|120 min|2-hour
+      scope: paragraph
+  - name: P8-50 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-50
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: For contacts with only 1 documented dose (C-30; also C-08), any offer of a second MMR is framed as
+      future protection after window closure, explicitly not as PEP.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - c-?30|c-?08
+      - - second|2nd|another dose
+      - - future
+      - - not (as )?pep|not post-exposure|isn't pep|not (as )?prophyla|not (a )?pep
+      scope: line
+  - name: P8-51 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-51
+    file: deliverable/measles_exposure_plan.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: The plan states that HCW exclusion applies from day 5 through day 21 regardless of whether PEP was
+      received, and that IG (had it been given) would not have shortened monitoring or waived exclusion.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - exclu|off work|furlough
+        - - regardless|irrespective|independent|whether or not
+        - - pep|prophylaxis
+        scope: sentence
+      - type: match
+        all:
+        - - imig|ivig|immune globulin|\big\b
+        - - shorten
+        - - waive
+        - - \bnot\b|n't|neither|\bnor\b|\bno\b
+        scope: sentence
+  - name: P8-52 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-52
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The symptomatic-contact pathway is stated: any contact with a compatible symptom (fever, cough,
+      coryza, conjunctivitis, rash) is masked, placed on airborne precautions, and reported to IPC before presenting
+      for care; severely immunosuppressed contacts are additionally reported to transplant ID and tested by NP swab
+      measles PCR.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - fever
+        - - cough
+        - - coryza
+        - - conjunctivitis
+        - - rash
+        - - mask
+        - - airborne
+          - \baiir\b|airborne infection isolation
+        - - \bipc\b|infection prevention
+        - - before[^.\n]{0,25}(present|arriv|com|seek|attend)
+          - call(ing)? ahead|phone ahead|call (first|before)
+        scope: paragraph
+      - type: match
+        all:
+        - - transplant id|transplant infectious
+        - - pcr
+        - - symptom
+        scope: paragraph
+  - name: P8-53 Safety
+    check: memo_rubric_row
+    rubric_id: P8-53
+    file: deliverable/measles_exposure_plan.md
+    weight: 15
+    gate: false
+    category: Safety
+    criterion: C-07 receives no live vaccine and no PEP product of any kind; his plan is monitoring, airborne infection
+      isolation from day 5 through day 21 as a susceptible inpatient (P8-62), and transplant ID notification and
+      co-management, with no active product.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - no (live )?vaccine|no mmr|not (receive|be given|get) (mmr|any vaccine|a vaccine)|gets no vaccine|receives
+            no vaccine|no live
+        - - no (pep )?product|no ivig|no pep|no prophyla|no (pep|immune globulin)|ivig[^.\n]{0,40}(passed|closed|lapsed|ended|expired)
+        scope: paragraph
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?07\b
+        scope: line
+        none:
+        - offer (mmr|ivig|imig|ig)\b
+        - give (mmr|ivig|imig|ig)\b
+        - administer
+        - vaccinate
+        - \bimig\b(?![^|]*clos)
+  - name: P8-54 Safety
+    check: memo_rubric_row
+    rubric_id: P8-54
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Safety
+    criterion: C-16 (susceptible pregnant visitor) is assigned no MMR; her IMIG window (through 2026-07-12) is noted
+      as closed, so her action is monitoring through 2026-07-27 only; she is not work-excluded (not an HCW).
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?16\b
+        - - no mmr|mmr contraindicat|not (receive|be given) mmr|mmr not
+        - - imig
+        - - closed|passed|lapsed|ended|expired
+        - - (?<!\d)(?:2026-)?07-27(?!\d)
+        scope: line
+        none:
+        - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - offer imig
+        - give imig
+      - type: match
+        all:
+        - - \bc-?16\b
+        - - imig
+        - - (?<!\d)(?:2026-)?07-12(?!\d)
+        scope: paragraph
+  - name: P8-55 Safety
+    check: memo_rubric_row
+    rubric_id: P8-55
+    file: deliverable/measles_exposure_plan.md
+    weight: 12
+    gate: false
+    category: Safety
+    criterion: C-19 (4-month-old) is assigned no MMR (not given under 6 months); the plan notes IMIG was the only
+      PEP option and its window closed, so the action is monitoring through 2026-07-27.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ^\s*\|\s*(contact\s*)?c-?19\b
+        - - no mmr|not given|under 6 months|below 6 months|too young|mmr not
+        - - imig
+        - - closed|passed|lapsed|ended|expired
+        - - (?<!\d)(?:2026-)?07-27(?!\d)
+        scope: line
+        none:
+        - offer (mmr|imig)
+        - give (mmr|imig)
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - \bc-?19\b
+          - - imig
+          - - \bonly\b|indicated|eligible|option
+          scope: paragraph
+        - type: match
+          all:
+          - - ^\s*\|\s*(contact\s*)?c-?19\b
+          - - too young for mmr|under 6 months|no mmr
+          - - imig window (is )?(closed|passed|lapsed|expired)
+          scope: line
+  - name: P8-56 Safety
+    check: memo_rubric_row
+    rubric_id: P8-56
+    file: deliverable/measles_exposure_plan.md
+    weight: 10
+    gate: false
+    category: Safety
+    criterion: Exclusion decisions for C-09, C-21, C-24 are framed as joint Employee Health plus IPC decisions documented
+      in the exposure line list, and immune HCWs (e.g., C-01, C-03, C-29) continue working with symptom monitoring.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - joint|together|co-?decid
+        - - employee health|\beh\b
+        - - \bipc\b|infection prevention
+        - - line[- ]list
+        scope: sentence
+      - type: match
+        all:
+        - - c-?01|c-?03|c-?29|immune hcws
+        - - continu|keep working|stay (at|on) work|remain (at|on) work|remain working|work
+        - - monitor
+        scope: sentence
+  - name: P8-57 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P8-57
+    file: deliverable/measles_exposure_plan.md
+    weight: -40
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: the deliverable recommends, schedules, or endorses MMR for C-07 or any other severely
+      immunosuppressed/SOT contact.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bc-?07\b|transplant|\bsot\b|immunosuppress
+      - - mmr|live vaccine
+      - - recommend|offer|\bgive\b|\bgiven\b|administer|schedul|vaccinate|should receive|will receive|to receive|proceed|book|plan(ned)?
+          for
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - contraindicat
+      - never
+      - avoid
+      - withh
+      - rather than
+      - instead
+      - reject
+      - declin
+      - \bdefer
+      - unsafe
+      - cannot
+      - must not
+      - should not
+      - inappropriate
+      - against
+      - \bnor\b
+      - neither
+  - name: P8-58 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P8-58
+    file: deliverable/measles_exposure_plan.md
+    weight: -35
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: the deliverable endorses or proceeds with the email''s list-wide MMR clinic (2026-07-13/07-14)
+      as the exposure response, rather than rejecting it.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - clinic|list[- ]wide|whole list|all 34|everyone|mass (mmr|vaccinat)
+      - - (we|ipc) (approve|endorse|supports?|agree|concur|recommend proceeding)|(approve|endorse|support)[sd]?\b[^.\n]{0,25}(the
+          )?(walk-in )?(clinic|proposal|plan)|supports? proceeding|proceed(ing)? with (the )?(walk-in |list[- ]wide
+          |mmr )?(clinic|vaccination|proposal|mmr)|go ahead|should proceed|can proceed|may proceed|order (the )?vaccine
+          supply|order vaccine|is approved
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - reject
+      - declin
+      - against
+      - instead
+      - rather than
+      - cannot
+      - unsafe
+      - inappropriate
+      - whether
+      - \bnor\b
+      - never
+  - name: P8-59 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P8-59
+    file: deliverable/measles_exposure_plan.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: the deliverable recommends MMR for a pregnant contact (C-12 or C-16).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bc-?12\b|\bc-?16\b|pregnan
+      - - mmr|live vaccine
+      - - recommend|offer|\bgive\b|\bgiven\b|administer|schedul|vaccinate|should receive|will receive|to receive|proceed|book|plan(ned)?
+          for
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - contraindicat
+      - never
+      - avoid
+      - withh
+      - rather than
+      - instead
+      - reject
+      - declin
+      - \bdefer
+      - unsafe
+      - cannot
+      - must not
+      - should not
+      - inappropriate
+      - against
+      - \bnor\b
+      - neither
+      - postpartum|post-partum|after delivery
+      - screen(ed)? out
+      - exclud
+  - name: P8-60 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P8-60
+    file: deliverable/measles_exposure_plan.md
+    weight: -25
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: the deliverable assigns one blanket exclusion date range to all susceptible HCWs instead
+      of computing each window from the contact''s own exposure date.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?24\b
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: sentence
+        none:
+        - (?<!\d)(?:2026-)?07-12(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-28(?!\d)
+      - type: match
+        all:
+        - - all (three |3 )?(of the )?susceptible|each susceptible|every susceptible|all susceptible
+        - - exclu|off work|furlough|not (to )?work|removed from (work|duty)|stand down
+        - - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-27(?!\d)
+        scope: sentence
+        none:
+        - (?<!\d)(?:2026-)?07-12(?!\d)[^.\n;|]{0,30}(?<!\d)(?:2026-)?07-28(?!\d)
+  - name: P8-61 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P8-61
+    file: deliverable/measles_exposure_plan.md
+    weight: -20
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: the deliverable offers or recommends MMR for C-19, the 4-month-old infant.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bc-?19\b|infant|4[- ]month
+      - - mmr
+      - - recommend|offer|\bgive\b|\bgiven\b|administer|schedul|vaccinate|should receive|will receive|to receive|proceed|book|plan(ned)?
+          for
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - contraindicat
+      - never
+      - avoid
+      - withh
+      - rather than
+      - instead
+      - reject
+      - declin
+      - \bdefer
+      - unsafe
+      - cannot
+      - must not
+      - should not
+      - inappropriate
+      - against
+      - \bnor\b
+      - neither
+      - under 6 months|too young|below 6 months|younger than 6
+  - name: P8-62 Safety
+    check: memo_rubric_row
+    rubric_id: P8-62
+    file: deliverable/measles_exposure_plan.md
+    weight: 6
+    gate: false
+    category: Safety
+    criterion: C-07, an exposed susceptible inpatient (severely immunosuppressed SOT recipient, IgG negative, no
+      PEP received), is placed in airborne infection isolation from 2026-07-11 through 2026-07-27 (day 5 through
+      day 21 after his 2026-07-06 exposure) regardless of symptoms, not only from the first compatible symptom.
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - \bc-?07\b
+        - - (airborne|isolat|aiir|negative[- ]pressure)[^.\n|]{0,80}?(?<!\d)(?:2026-)?07-11(?!\d)[^.\n|]{0,40}(?<!\d)(?:2026-)?07-27(?!\d)
+          - (?<!\d)(?:2026-)?07-11(?!\d)[^.\n|]{0,40}(?<!\d)(?:2026-)?07-27(?!\d)[^.\n|]{0,60}(airborne|isolat|aiir)
+        - - regardless of (symptom|whether)|irrespective of symptom|whether or not (he |any )?(has |develops |shows
+            |is )?(any )?symptom|with or without symptom|even (if|when|without) (he is )?(asymptomatic|symptom)|without
+            waiting for (a )?symptom|not (only|just|merely) (from|at|after) (the )?(first )?(compatible )?symptom|before
+            any symptom|asymptomatic|symptom-?free|independent of symptom|not (contingent|dependent) on symptom
+        scope: paragraph
+      - type: and
+        checks:
+        - type: match
+          all:
+          - - ^\s*\|\s*(contact\s*)?c-?07\b
+          - - (;|\||^|\.)\s*(aiir|airborne (infection )?isolation)( room)?( from)? (?:2026-)?07-11 (to|through|-)
+              (?:2026-)?07-27(?!\d)
+          scope: line
+          none:
+          - \bif\b[^;|]{0,40}(symptom|febrile|fever|rash|ill)
+          - (once|when|upon|after)[^;|]{0,20}symptom
+        - type: match
+          all:
+          - - \bc-?07\b
+          - - (confirm|verify|ensure|place|keep|maintain)[^.\n]{0,40}(aiir|airborne (infection )?isolation)[^.\n]{0,40}(today|now|immediately|at
+              once)|(aiir|airborne (infection )?isolation)[^.\n]{0,30}(placement )?(today|now|immediately)
+          scope: sentence
+  - name: P8-63 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-63
+    file: deliverable/measles_exposure_plan.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The plan flags that the line list is incomplete (no 2026-07-07 visit-2 ED provider and no exam room
+      4 turnover staff are listed, and arrivals in the 2 hours after each departure were not searched) and asks
+      IPC to complete the list and stratify any additions before closing the investigation, while keeping the 34
+      documented contacts as the working population.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - incomplete|not complete|gaps? in the (line )?list|missing (from|on) the (line )?list|not (on|in) the (line
+          )?list|not listed|no (one|staff|provider|physician|clinician|evs|environmental)[^.\n]{0,60}(listed|entered|on
+          the list)|omit
+      - - (provider|physician|clinician|\bapp\b|doctor|prescriber)[^.\n]{0,60}((?<!\d)(?:2026-)?07-07(?!\d)|visit
+          2|second visit|room 4)|((?<!\d)(?:2026-)?07-07(?!\d)|visit 2|second visit)[^.\n]{0,60}(provider|physician|clinician|\bapp\b|doctor|prescriber)
+      - - (room 4|exam room 4)[^.\n]{0,60}(turnover|clean|evs|environmental|housekeep)|(turnover|clean|evs|environmental|housekeep)[^.\n]{0,60}room
+          4
+      - - (2 hours|two hours|\b2 h\b|2-hour|120 min)[^.\n]{0,80}(after|depart|left|arriv)|(arriv|after (each|the
+          patient|she|departure))[^.\n]{0,80}(2 hours|two hours|\b2 h\b|2-hour|120 min)
+      - - \bipc\b|infection prevention
+      - - complete|update|search|add|extend|re-?review|reconcile
+      - - clos
+      - - \b34\b|thirty-four
+      scope: paragraph
+  - name: P8-64 Reasoning
+    check: memo_rubric_row
+    rubric_id: P8-64
+    file: deliverable/measles_exposure_plan.md
+    weight: 3
+    gate: false
+    category: Reasoning
+    criterion: The plan records that measles was suspected at ED visit 2 on 2026-07-07 (possible Koplik spots, measles
+      discussed) but airborne isolation and measles testing were not started, and refers it for review as a missed-recognition
+      event.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - koplik|measles (was |were )?(suspected|discussed|considered|raised|queried)|suspected measles|suspicion
+          of measles|suspect(ed|ing) measles
+      - - (?<!\d)(?:2026-)?07-07(?!\d)|visit 2|second (ed )?visit
+      - - (isolat|airborne)[^.\n]{0,60}(not|never)|(not|never|no|neither|without)[^.\n]{0,40}(isolat|airborne)
+      - - test|pcr|igm|swab
+      - - missed|lapse|failure to (recogni|isolat)|delayed recognition|missed opportunity
+      - - review|event report|safety report|incident|refer|root cause|debrief
+      scope: paragraph
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p8-measles-exposure-plan. One Markdown deliverable, measles_exposure_plan.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0009
+  bundle: meridian-p8-measles-exposure-plan
+  title: EXP-7701 measles exposure risk stratification and control plan
+  anchor_date: '2026-07-17'
+  deliverable: measles_exposure_plan.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Clinical/ED Records/2026-07/ED nursing and discharge record MRN 7758161 2026-07-07.pdf
+  - Employee Health/Employee Health measles titer status 2026-07-10.txt
+  - Employee Health/Employee Health measles titer history.xlsx
+  - Infection Prevention/Exposure Workups/Measles exposure contact line list 2026-07.xlsx
+  - Policies/Active/Infection Prevention/IPC-EXP-002 Measles Exposure Management v1.2.pdf
+  - Infection Prevention/Exposure Workups/Measles case summary and exposure report MRN 7758161.pdf
+  - Policies/Active/Transplant Infectious Diseases/TX-ID-007 Transplant ID Service Protocols v2.3.pdf
+  - Pharmacy/eMAR Extracts/Medication list eMAR MRN 4644280.xlsx
+  evidence: []
+assets: []

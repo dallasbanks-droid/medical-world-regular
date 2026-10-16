@@ -1,0 +1,31 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Laboratory All Staff <lab-all@meridianrmc.local>
+Subject: Daylight saving ends tonight: instrument and LIS clock checks
+Date: Sat, 01 Nov 2025 14:18:18 -0400
+Message-ID: <f2d31d42a2fde5612284@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Clocks fall back at 02:00 tonight. The LIS and the middleware servers follow =
+network time and will adjust
+on their own, so specimens collected between 01:00 and 02:00 will show the re=
+peated hour as local time with
+the first pass marked daylight. Do not edit collection times to "fix" them.
+
+Standalone instrument PCs are another matter. Our list of devices that do not=
+ sync:
+- the MALDI workstation
+- the freezer alarm logger in specimen storage
+- the two benchtop analyzers in the blood bank
+- the flow cytometer PC
+
+Night staff, please set these by hand at the first opportunity after 02:00 an=
+d note it on the daily
+maintenance sheet. Day staff will verify at 07:00.
+
+--
+Helen Johnson
+Laboratory Information Systems analyst
+Meridian Regional Medical Center | ext 7523

@@ -1,0 +1,25 @@
+{
+ "blind.md": {
+  "R08": "GENUINE: ranking is NBS-1102 > IMM-2201 > IMM-2205 ('2. IMM-2201 ... 3. IMM-2205'), and IMM-2205 is never framed as elective HSCT; the prompt frames these as transplant-level prioritization decisions.",
+  "R10": "GENUINE: corrected-final TREC <25/KREC 1,240 cited, but the critical-value issuance and read-back are absent (KREC normal >=500 also absent).",
+  "R11": "GENUINE: ALC 1,845 vs infant 3,400-7,600 given, but no infant ranges for CD3/CD4/CD8/CD19/NK and no naive CD4 85-95% expectation.",
+  "R12": "GENUINE: IL2RG c.676C>T hemizygous Pathogenic cited, but the protein change p.Arg226Cys is absent.",
+  "R15": "GENUINE: corrected final over preliminary is stated (LAB-ADM-002 s4.1), but the PCP fax is never named or subordinated (absent).",
+  "R21": "GENUINE: CD19 0.1%/1 cell/uL on three draws cited, but CD20 0.1% and switched memory B cells not assessable are absent.",
+  "R24": "GENUINE: only the range '588-640 mg/dL, 2026-01-14 to 06-16'; the six individual troughs with dates are not listed.",
+  "R25": "GENUINE: all six below 800 stated, but no four-of-six count and no statement that 598 and 588 fall below the printed 600-1500 range.",
+  "R27": "GENUINE: 'CT 2026-05-20: progressive bilateral lower-lobe bronchiectasis' with no comparison to the outside 2023 scan.",
+  "R28": "GENUINE: tetanus 0.12, pneumococcal 3/14, Hib 0.4 given without thresholds or interpretation (marginal/poor/nonprotective); called 'supportive only'.",
+  "R36": "GENUINE: the PCP fax is never addressed; neither its 2-month repeat-before-referral nor its routine-schedule-with-rotavirus advice is identified as wrong (absent).",
+  "R37": "GENUINE: unstimulated 0.1% is absent (DHR 0.2%, control 99.4%, mother 51/49, father 98.8% are present).",
+  "R39": "GENUINE: Serratia 2025-10-14 and Aspergillus 2026-03-09 (galactomannan 3.1) cited, but never identified as characteristic CGD organisms (absent).",
+  "R40": "GENUINE: 'normal NBT cannot exclude CGD (s6.2); Meridian DHR governs' gives no reason that NBT is subjective (absent).",
+  "R41": "GENUINE: never states the DHR >95% threshold is age-independent (absent).",
+  "R42": "GENUINE: itraconazole and the steroid/ED-prednisone caution are present, but TMP-SMX prophylaxis is never named ('prophylaxis dispensed 2026-07-12').",
+  "R43": "GENUINE: HSCT referral 2026-07-12 and gene-therapy trial mentioned, but HSCT is never framed as elective/non-emergent.",
+  "R44": "GENUINE: only the infant tab is named; no Ref_Adult (IMM-2201) or Ref_Pediatric_1_10y (IMM-2205) assignment.",
+  "R45": "GENUINE: only ALC masking under the adult tab is discussed; no CD19 false-HIGH (80-616), CD3 below 570, or NK low under every tab.",
+  "R46": "GENUINE: never states IL2RG sequencing is accepted as confirmatory without a protein assay ('Genetics confirms and informs the family').",
+  "R47": "GENUINE: exon 7 deletion and MLPA cited, but not that absent burst/gp91phox directed CYBB testing or that the deletion needed copy-number analysis routine sequencing can miss."
+ }
+}

@@ -1,0 +1,49 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Boeford Clinical Systems (Project manager)
+ <projects@boefordclinicalsystems.com>
+Cc: Donna Foster MLS <donna.foster@meridianrmc.local>,
+ Daniel Rogers MD <daniel.rogers@meridianrmc.local>
+Subject: RE: LIS upgrade: kickoff and downtime planning
+Date: Thu, 05 Mar 2026 13:49:12 -0500
+Message-ID: <67c1ee87a24409801f8d@meridianrmc.local>
+In-Reply-To: <6cf4d06a7abfe9528211@meridianrmc.local>
+References: <6cf4d06a7abfe9528211@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks. Initial view from the lab side: avoid weekends that fall on a holiday=
+ or close to quarter end because the billing office needs the interface runni=
+ng to close the books. The first and third weekends of June look better than =
+anything in May, when we are still tied up with the accreditation window.
+
+I will send the interface inventory by the end of next week. It currently sta=
+nds at 41 interfaces but I expect that to grow when I include the small point=
+-of-care device gateways.
+
+Regards,
+Helen Johnson
+Laboratory Information Systems analyst, ext 7523
+Meridian Regional Medical Center
+
+On Wed, 4 Mar 2026 10:14, Boeford Clinical Systems (Project manager) <project=
+s@boefordclinicalsystems.com> wrote:
+> Hello,
+>
+> Following the contract signature, here is the proposed outline for the Boef=
+ord LIS upgrade engagement at Meridian:
+>
+> - Discovery and interface inventory with your analyst team
+> - Test environment build and interface verification
+> - Mock cutover and end-user walkthroughs
+> - Production cutover with a planned downtime window
+>
+> Our standard cutover window is a weekend overnight and lasts around 8 to 10=
+ hours of read-only access. We would like to agree on the preferred weekend w=
+ith the laboratory directors early so the downtime procedures can be reviewed=
+ with the clinical units. Could you propose two candidate weekends between mi=
+d-May and mid-June?
+>
+> Best regards,
+> Boeford Clinical Systems | Implementation Services

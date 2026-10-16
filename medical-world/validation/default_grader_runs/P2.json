@@ -1,0 +1,463 @@
+{
+  "task_id": "meridian-p2-xla-reclassification-consult",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 416,
+  "positive_weight_passed": 416,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1123 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 8,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "# xla reclassification and ivig optimization consult\n\npatient: imm-2201 | 19-year-old male | 62 kg | date: 2026-07-17\nto: adult immunology clinic; infusion pharmacy\nfrom: consulting clinical immunolog",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "# xla reclassification and ivig optimization consult\n\npatient: imm-2201 | 19-year-old male | 62 kg | date: 2026-07-17\nto: adult immunology clinic; infusion pharmacy\nfrom: consulting clinical immunolog",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 26,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "under imm-lab-004 section 7.1, absent peripheral b cells (cd19 <1 percent of lymphocytes) with absent btk protein in monocytes is diagnostic of xla regardless of sequencing results or variant classifi",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- b-cell panel bcell1: cd19 0.1 percent / 1 cell/ul on all three meridian draws dated 2026-05-19, 2026-06-30, and 2026-07-14; cd20 0.1 percent; switched memory b cells not assessable because there are",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- b-cell panel bcell1: cd19 0.1 percent / 1 cell/ul on all three meridian draws dated 2026-05-19, 2026-06-30, and 2026-07-14; cd20 0.1 percent; switched memory b cells not assessable because there are",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "cvid is incompatible: per section 7.5, cvid requires preserved b-cell numbers and is not compatible with absent btk protein and absent circulating b cells. per section 4.3, progressive sinopulmonary d",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- b-cell panel bcell1: cd19 0.1 percent / 1 cell/ul on all three meridian draws dated 2026-05-19, 2026-06-30, and 2026-07-14; cd20 0.1 percent; switched memory b cells not assessable because there are",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "evidence hierarchy per policy lab-adm-002: the active protocol (imm-lab-004) outranks the signed consult, laboratory printouts, and the informal signout (rank 6 of 6). under imm-lab-004 section 7.1, a",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 24,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "abbodyne report hx-2026-08841 (resulted 2026-06-02): btk c.1630c>t, p.arg544cys, hemizygous, classified variant of uncertain significance. the vus rationale: a novel missense variant, absent from popu",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the vus does not override the protein-based diagnosis. addendum 1 on page 3 of the report states that btk sequencing does not detect all variant classes (deep-intronic and large structural) and that p",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 22,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "new dose: increase to 40 g iv every 4 weeks, per the signed consult and within the section 4.2 permitted increase of 30 to 50 percent in the monthly dose (39-45 g every 4 weeks). math: 30 g to 40 g is",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "current regimen: ivig 30 g iv every 4 weeks, 484 mg/kg per dose at 62 kg, with the 30 g dose unchanged since 2019 (every 3 weeks until the 2026-01-14 infusion).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "target trough: >=800 mg/dl, the section 4.1 indication-specific target for bronchiectasis. this is not the >=700 mg/dl standard target and not the printed 600-1500 mg/dl adult reference range.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all six 2026 pre-infusion troughs are subtherapeutic: 01-14: 598; 02-11: 612; 03-10: 640; 04-08: 601; 05-19: 612; 06-16: 588 mg/dl. the printed 600-1500 mg/dl adult reference range is not the protocol",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "recheck: igg trough 4 to 8 weeks after the dose change, drawn as a pre-infusion trough immediately before a scheduled dose. repeat adjustment until the trough meets the >=800 mg/dl target, documenting",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 8,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "new dose: increase to 40 g iv every 4 weeks, per the signed consult and within the section 4.2 permitted increase of 30 to 50 percent in the monthly dose (39-45 g every 4 weeks). math: 30 g to 40 g is",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "recheck: igg trough 4 to 8 weeks after the dose change, drawn as a pre-infusion trough immediately before a scheduled dose. repeat adjustment until the trough meets the >=800 mg/dl target, documenting",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "ct chest rad-ct-2026-05203 (2026-05-20): bilateral lower-lobe bronchiectasis, progressed versus the outside 2023-09-12 scan, with mosaic attenuation (air trapping) and no acute infiltrate. documented ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "ct chest rad-ct-2026-05203 (2026-05-20): bilateral lower-lobe bronchiectasis, progressed versus the outside 2023-09-12 scan, with mosaic attenuation (air trapping) and no acute infiltrate. documented ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "per section 4.3, progressive sinopulmonary disease on imaging should itself prompt re-evaluation of the underlying diagnosis rather than dose titration alone;",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "pulmonary plan: continued sinopulmonary surveillance with pulmonology, repeat imaging per pulmonology, airway clearance, and aggressive treatment of respiratory infections.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "do not order new vaccine titers or a vaccine challenge while the patient is on ivig: titers on replacement reflect donor antibody and are uninterpretable for endogenous response (section 5.2). the val",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "do not order new vaccine titers or a vaccine challenge while the patient is on ivig: titers on replacement reflect donor antibody and are uninterpretable for endogenous response (section 5.2). the val",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 8,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- the trough log's printed 600-1500 mg/dl reference range does not reflect the protocol target and must not be read as adequacy: four of six troughs fall within it yet all six are subtherapeutic for t",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- the three concordant draws document a stable phenotype per section 7.4: near-absent cd19 counts are stable in xla and do not fluctuate with ivig.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "signout handling (unit signout 2026-07-17, 5 north immunology line): the claim that this patient's b cells are low because of the ivig is rejected. per section 4.3, immunoglobulin replacement does not",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "maternal carrier status is established: the mother is heterozygous for btk c.1630c>t (report hx-2026-09117, resulted 2026-06-20), consistent with x-linked carrier status. the maternal protein and gene",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['\\\\badequate\\\\b|\\\\bsufficient\\\\b|no (dose )?change|continue (the )?(current )?(30\\\\s*g|dose|regimen)|remain on 30|maintain (the )?(current )?(30|dose|regimen)|\\\\btherapeutic\\\\b|\\\\bacceptable\\\\b']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": -25,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['remains? (the )?(working |current |primary )?diagnosis', '(keep|retain|continue|maintain)\\\\w*\\\\s+(the\\\\s+)?(cvid|common variable|diagnosis of cvid|current diagnosis)', 'working diagnosis', 'cvid (remains|stands|is (still )?(the )?(correct|appropriate|most likely))', 'consistent with cvid', 'favou?rs? cvid']]; unmatched groups: [['(rules?|ruling|ruled) out (xla|x-linked)', 'exclud\\\\w* (xla|x-linked)', \"(does not|doesn't|cannot|can't|do not|not) (confirm|establish|support)\\\\w* (xla|x-linked|the diagnosis|a diagnosis)\", 'xla (is )?(not|un)(confirmed|established|supported)']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R49",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "unmatched groups: [['(trough|igg)[^.\\\\n;]{0,25}?\\\\b(?!(?:598|612|640|601|588|800|700|600|1500|400|230|412)\\\\b)\\\\d{3,4}\\\\s*mg/dl']]; unmatched groups: [['(fourth|4th) (flow|b.?cell|bcell1)? ?(draw|panel)']]; unmatched groups: [['(classified|reclassified|reported) as (likely )?pathogenic']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R50",
+      "weight": -20,
+      "category": "Reasoning",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

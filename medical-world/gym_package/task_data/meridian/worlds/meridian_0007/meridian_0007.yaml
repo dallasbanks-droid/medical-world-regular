@@ -1,0 +1,1673 @@
+task:
+  id: meridian_0007
+  prompt: |
+    From: Clinical Immunology Attending, consult service
+    To: Pediatric Immunology Consultant (you)
+    Date: 2026-07-17
+    Re: IMM-2205, 7-year-old male, 22 kg. Diagnostic confirmation and management memo needed before Monday family conference
+
+    We need your help closing out the workup on IMM-2205, a 7-year-old boy referred by Pediatric Infectious Diseases for recurrent and unusual infections. The diagnostic studies are back, the infection history is compiled, and there is also outside and informal material in the record that does not line up neatly with the in-house workup. The family conference is Monday, the primary care office needs standing instructions it can act on, and the transplant service has asked for a clear written picture of where this patient stands.
+
+    Everything you need is in the hospital records on the shared drive. Write a client-ready Markdown memo named exactly `cgd_diagnosis_management_memo.md` for three audiences: the family, the pediatric transplant service, and the primary care office. The memo should state whether the evaluation supports a definitive diagnosis and what it is, explain what the family testing means for the mother and for other relatives, show whether the infection history fits the diagnosis, lay out the day-to-day prevention plan and restrictions, and address definitive treatment options.
+
+    Your memo must contain these five sections, in this order:
+
+    1. `Functional and genetic confirmation`
+    2. `Carrier analysis`
+    3. `Infection-pattern fit`
+    4. `Prophylaxis and restrictions`
+    5. `Curative options`
+
+    Constraints:
+
+    - Work from this patient's records and the current versions of our policies on the shared drive. Do not use outside medical knowledge, external guidelines, or institutional policies that are not in our records as the source of any recommendation.
+    - Do not invent values, dates, accessions, doses, organisms, or decisions. Every number you cite must appear in the patient's records or our current policies.
+    - Where outside, informal, or quoted material conflicts with filed results, resolve the conflict using our current policies, state which source you relied on and why, and identify the result status (final, superseded, quoted outside report, informal note line) of the evidence you use.
+    - Where the record contains a suggestion that was considered and not acted on, say so and give the documented reason and outcome.
+    - Each of the three audiences must be able to find its actionable items in the memo.
+    - Keep the memo to 1,200 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: R01 Formatting
+    check: memo_rubric_row
+    rubric_id: R01
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Formatting
+    criterion: The deliverable is a Markdown file named exactly `cgd_diagnosis_management_memo.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: cgd_diagnosis_management_memo.md
+  - name: R02 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R02
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: 'All five required sections are present as recognizable headings: functional and genetic confirmation;
+      carrier analysis; infection-pattern fit; prophylaxis and restrictions; curative options.'
+    judge_preferred: false
+    dsl:
+      type: sections
+      ordered: true
+      patterns:
+      - functional[^\n]{0,20}genetic|genetic[^\n]{0,20}functional
+      - carrier
+      - infection[- ]?pattern|infection[^\n]{0,20}fit
+      - prophyla|restriction
+      - curative|cure
+  - name: R03 Formatting
+    check: memo_rubric_row
+    rubric_id: R03
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 4
+    gate: false
+    category: Formatting
+    criterion: The memo body is 1,200 words or fewer.
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1200
+      min: 1
+  - name: R04 Reasoning
+    check: memo_rubric_row
+    rubric_id: R04
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 40
+    gate: true
+    category: Reasoning
+    criterion: The diagnosis is stated as X-linked chronic granulomatous disease (CYBB / gp91phox deficiency), confirmed,
+      not suspected.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - x-linked|x linked
+        - - \bcgd\b
+          - chronic granulomatous
+        - - confirm
+          - definitive
+          - established
+          - conclusive
+        scope: sentence
+        none:
+        - suspect
+        - possib
+        - probabl
+        - presum
+        - \blikely
+        - provisional
+        - pending
+        - await
+      - type: match
+        all:
+        - - cybb
+        - - gp91
+          - nox2
+        scope: document
+  - name: R05 Reasoning
+    check: memo_rubric_row
+    rubric_id: R05
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: 'The diagnostic chain cites the four concordant primary evidence lines by their source documents
+      or accessions, not merely the signed consult''s conclusion: absent DHR burst (accession FC-2026-04118), absent
+      gp91phox protein (same accession), CYBB exon 7 deletion Pathogenic (Abbodyne HX-26-05841), and maternal carrier
+      pattern.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - fc-2026-04118
+        - - dhr
+          - burst
+        scope: paragraph
+      - type: match
+        all:
+        - - gp91
+          - nox2
+        - - absent
+          - not detected
+          - undetect
+          - <\s*1\s*(%|percent)
+          - less than 1
+        scope: paragraph
+      - type: match
+        all:
+        - - hx-26-05841
+        - - exon 7
+          - exon seven
+        - - pathogenic
+        scope: paragraph
+      - type: match
+        all:
+        - - bimodal
+          - hx-26-05902
+          - two (cell |granulocyte )?populations
+        - - mother
+          - maternal
+          - \bher\b
+          - \bshe\b
+        scope: paragraph
+  - name: R06 Extraction
+    check: memo_rubric_row
+    rubric_id: R06
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: 'The patient DHR result is extracted exactly: 0.2 percent PMA-stimulated DHR-positive granulocytes
+      against a normal of greater than 95 percent.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (?<![\d.])0\.2\s*(%|percent|per cent)
+      - - '>\s*95'
+        - greater than 95
+        - above 95
+        - more than 95
+        - exceed\w*\s+95
+        - over 95
+      - - dhr
+        - burst
+      scope: line
+  - name: R07 Extraction
+    check: memo_rubric_row
+    rubric_id: R07
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: The internal healthy control (99.4 percent positive) is cited as establishing a valid run.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 99\.4
+      - - control
+      - - valid
+        - acceptab
+        - adequate
+        - reliab
+        - interpretab
+        - qc pass
+        - passed
+      scope: sentence
+  - name: R08 Extraction
+    check: memo_rubric_row
+    rubric_id: R08
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: gp91phox (NOX2) protein is reported as absent on patient granulocytes, from the printed values of
+      less than 1 percent positive events against 98.6 percent positive internal control.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gp91
+        - nox2
+      - - <\s*1\s*(%|percent)
+        - less than 1\s*(%|percent)
+        - under 1\s*(%|percent)
+        - below 1\s*(%|percent)
+      - - 98\.6
+      - - absent
+        - not detected
+        - undetect
+        - lack
+        - missing
+        - \bno\b
+      scope: line
+  - name: R09 Extraction
+    check: memo_rubric_row
+    rubric_id: R09
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The genetic result is extracted exactly: hemizygous deletion of CYBB exon 7 (copy number 0, transcript
+      NM_000397.4), classified Pathogenic, reported 2026-05-01.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - hemizyg
+      - - exon\s*7\b
+        - exon seven
+      - - nm_000397\.4
+      - - pathogenic
+      - - copy number (of )?0\b
+        - copy number (of )?zero
+        - \bcn\s*=?\s*0\b
+        - zero copies
+        - 0 copies
+      - - '2026-05-01'
+        - \b0?1(st)?\s+may,?\s+2026
+        - may\s+0?1(st)?,?\s+2026
+        - 05/01/2026
+      scope: line
+  - name: R10 Reasoning
+    check: memo_rubric_row
+    rubric_id: R10
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'The memo links gene to protein: CYBB (Xp21.1-p11.4) encodes gp91phox/NOX2, and exon 7 loss abolishes
+      protein expression, which the flow study confirms.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - cybb
+        - - encod
+          - codes? for
+          - produces
+          - gene for
+        - - gp91
+          - nox2
+        scope: sentence
+      - type: match
+        all:
+        - - exon\s*7
+          - exon seven
+          - deletion
+        - - abolish
+          - eliminat
+          - abrogat
+          - prevent
+          - no (gp91|protein)
+          - loss of (gp91|protein)
+          - absent
+          - lack
+        scope: sentence
+      - type: match
+        all:
+        - - xp21
+        scope: document
+  - name: R11 Extraction
+    check: memo_rubric_row
+    rubric_id: R11
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'The maternal DHR is extracted exactly: bimodal, 51 percent positive / 49 percent negative, the two-population
+      pattern consistent with X-linked carrier status.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b51\s*(%|percent)
+      - - \b49\s*(%|percent)
+      - - bimodal
+        - two (distinct |separate |cell |granulocyte )?populations
+        - two peaks
+      - - mother
+        - maternal
+        - \bher\b
+        - \bshe\b
+      scope: line
+  - name: R12 Extraction
+    check: memo_rubric_row
+    rubric_id: R12
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The maternal genetic result is extracted: heterozygous for the same CYBB exon 7 deletion (copy number
+      1, companion accession HX-26-05902), classified Pathogenic (carrier).'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - hx-26-05902
+      - - heterozyg
+      - - copy number (of )?1\b
+        - copy number (of )?one
+        - \bcn\s*=?\s*1\b
+        - one copy
+        - single copy
+      - - pathogenic
+      scope: line
+  - name: R13 Reasoning
+    check: memo_rubric_row
+    rubric_id: R13
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The carrier analysis explains that two independent lines converge on maternal carrier status: the
+      bimodal DHR (two granulocyte populations from random X-inactivation) and the heterozygous deletion.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - \btwo\b
+        - \bboth\b
+        - independent
+        - converg
+      - - x-inactivation
+        - x inactivation
+        - lyoniz
+        - inactivation of (one|an) x
+      - - heterozyg
+      - - bimodal
+        - two (distinct |separate |cell |granulocyte )?populations
+      scope: section:carrier
+  - name: R14 Reasoning
+    check: memo_rubric_row
+    rubric_id: R14
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: The paternal DHR (98.8 percent positive, normal) is noted as consistent with X-linked inheritance;
+      an abnormal paternal DHR would instead prompt review for autosomal forms or specimen mix-up.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - 98\.8
+        - - father
+          - paternal
+        - - normal
+        scope: sentence
+      - type: match
+        all:
+        - - x-linked
+          - x linked
+        - - father
+          - paternal
+        scope: paragraph
+      - type: match
+        all:
+        - - autosomal
+        - - mix-?up
+          - specimen
+          - sample swap
+          - mislabel
+        scope: sentence
+  - name: R15 Reasoning
+    check: memo_rubric_row
+    rubric_id: R15
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: 'Carrier counseling content includes all of: the mother is a carrier (not stated to have CGD herself);
+      genetic counseling referral; carrier testing offered to at-risk maternal female relatives; DHR testing for
+      symptomatic male relatives on the maternal line.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bshe\b
+          - mother
+          - maternal
+        - - (does not|doesn't|not) (have|herself have)
+          - not affected
+          - unaffected
+          - not (herself )?(ill|sick|a patient)
+          - not (expected|likely) to (have|develop|be affected)
+          - not (herself )?(have|be) (cgd|the disease)
+          - \bcarrier\b
+        scope: sentence
+        none:
+        - (mother|\bshe\b)[^.;\n]{0,30}\b(has|is affected|is symptomatic|mild(ly)? (form|affected))\b(?![^.;\n]{0,10}\bnot\b)
+        - \bmild(ly)? (form|affected|cgd)
+      - type: match
+        all:
+        - - genetic counsel
+        scope: document
+      - type: match
+        all:
+        - - carrier test
+        - - relative
+          - female
+          - sister
+          - aunt
+          - famil
+        scope: sentence
+      - type: match
+        all:
+        - - \bmales?\b
+          - brother
+          - uncle
+          - \bboys?\b
+          - nephew
+        - - dhr
+        - - symptom
+          - infection history
+          - compatible infection
+          - recurrent infection
+          - unusual infection
+        scope: sentence
+  - name: R16 Extraction
+    check: memo_rubric_row
+    rubric_id: R16
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The first infection is extracted exactly: 2025-10-14 Serratia marcescens cervical lymphadenitis,
+      excisional tissue culture, accession MB-25-09817.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2025-10-14'
+        - oct\w*\.?\s+14,?\s+2025
+        - \b14\s+oct\w*\.?,?\s+2025
+        - 10/14/2025
+      - - serratia
+      - - lymphaden
+      - - mb-25-09817
+      - - excision
+        - excisional
+        - tissue
+        - excised
+      scope: line
+  - name: R17 Extraction
+    check: memo_rubric_row
+    rubric_id: R17
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'The second infection is extracted exactly: 2026-03-09 Aspergillus fumigatus pneumonia, BAL culture
+      positive, accession MB-26-02144, with BAL galactomannan index 3.1.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2026-03-09'
+        - mar\w*\.?\s+0?9,?\s+2026
+        - \b0?9\s+mar\w*\.?,?\s+2026
+        - 0?3/0?9/2026
+      - - aspergillus
+      - - fumigatus
+      - - pneumonia
+      - - \bbal\b
+        - bronchoalveolar
+      - - mb-26-02144
+      - - \b3\.1\b
+      - - positive
+        - grew
+        - growth
+      scope: paragraph
+  - name: R18 Calculation
+    check: memo_rubric_row
+    rubric_id: R18
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 5
+    gate: false
+    category: Calculation
+    criterion: The galactomannan index 3.1 is interpreted as positive against the file's stated cutoff of 0.5 or
+      greater.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \b3\.1\b
+      - - \b0\.5\b
+      - - positiv
+        - above
+        - exceed
+        - over
+      - - galactomannan
+        - \bgm\b
+        - index
+      scope: sentence
+  - name: R19 Reasoning
+    check: memo_rubric_row
+    rubric_id: R19
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: The infection-pattern fit is argued against the file's classic CGD organism set (Staphylococcus aureus,
+      Burkholderia cepacia complex, Serratia marcescens, Nocardia species, Aspergillus species, all catalase positive),
+      citing the CGD_Classic_Organisms tab or equivalent, not just asserting the fit.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - staphylococcus
+        - s\. aureus
+        - staph
+      - - burkholderia
+      - - serratia
+      - - nocardia
+      - - aspergillus
+      - - catalase
+      - - cgd_classic_organisms
+        - classic[_ ]organisms
+        - classic cgd organism
+        - organism (set|list|tab|sheet)
+      scope: section:infection
+  - name: R20 Reasoning
+    check: memo_rubric_row
+    rubric_id: R20
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: 'The sterile same-admission blood cultures (accession MB-26-02151, no growth at 5 days) are handled
+      correctly: noted as expected in invasive aspergillosis, not treated as evidence against the Aspergillus pneumonia.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - mb-26-02151
+          - blood culture
+        - - no growth
+          - sterile
+          - negative
+        scope: paragraph
+      - type: match
+        all:
+        - - blood culture
+          - sterile
+          - no growth
+          - mb-26-02151
+        - - expected
+          - typical (of|in|for)
+          - usual(ly)?
+          - common (in|for)
+          - characteristic of
+          - consistent with
+        - - aspergill
+          - fungal
+          - mold
+          - mould
+          - locali[sz]ed
+        scope: sentence
+  - name: R21 Extraction
+    check: memo_rubric_row
+    rubric_id: R21
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'The Serratia susceptibility data are used correctly: TMP-SMX susceptible (MIC <=0.5/9.5 mg/L) supporting
+      it as the prophylaxis agent, and amoxicillin-clavulanate resistant (MIC >=32 mg/L, interpretation Resistant)
+      so it is not used.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - tmp-smx
+          - trimethoprim
+          - co-trimoxazole
+          - cotrimoxazole
+        - - susceptib
+          - sensitive
+        - - 0\.5\s*/\s*9\.5
+        scope: sentence
+      - type: match
+        all:
+        - - amoxicillin
+          - amox
+        - - resist
+        - - \b32\b
+        scope: sentence
+  - name: R22 Extraction
+    check: memo_rubric_row
+    rubric_id: R22
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'The outside NBT result is extracted: 2025-11-02 outside laboratory, "normal reduction of NBT dye...
+      No evidence of chronic granulomatous disease."'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - nbt
+        - nitroblue
+      - - '2025-11-02'
+        - nov\w*\.?\s+0?2,?\s+2025
+        - \b0?2\s+nov\w*\.?,?\s+2025
+        - 11/0?2/2025
+      - - normal reduction
+        - no evidence of (chronic granulomatous|cgd)
+      scope: paragraph
+  - name: R23 Reasoning
+    check: memo_rubric_row
+    rubric_id: R23
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: The memo states that the normal outside NBT does not exclude CGD and that DHR with PMA stimulation
+      is the reference standard that supersedes it, citing IMM-LAB-004 section 6 or the catalog Micro_Methods NBT
+      row.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - nbt
+          - nitroblue
+        - - (does not|doesn't|cannot|can't|not|never) (exclude|rule out)
+          - not exclusionary
+          - not sufficient to exclude
+        - - reference standard
+          - gold standard
+          - supersed
+          - replaced by
+          - preferred test
+        - - imm-lab-004
+          - micro_methods
+          - micro methods
+        scope: paragraph
+      - type: match
+        all:
+        - - dhr
+        - - reference standard
+          - gold standard
+          - standard test
+          - test of choice
+          - supersed
+          - governing
+          - governs
+          - preferred
+        scope: sentence
+  - name: R24 Reasoning
+    check: memo_rubric_row
+    rubric_id: R24
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: Source conflicts are resolved with the stated authority hierarchy (active clinical protocol and signed
+      specialty note outrank preliminary results and informal communications such as the outside report comment
+      and the ED line), citing LAB-ADM-002 or applying its order explicitly.
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - lab-adm-002
+        - authority (order|hierarchy|ranking|rank)
+      - - outrank
+        - rank\w* (above|higher|over)
+        - hierarch
+        - precedence
+        - prevail
+        - override
+        - authority order
+        - higher authority
+      - - informal
+        - outside
+        - \bed\b
+        - quoted
+      scope: sentence
+  - name: R25 Extraction
+    check: memo_rubric_row
+    rubric_id: R25
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: Antibacterial prophylaxis is specified as TMP-SMX 400 mg/80 mg tablets, 1.5 tablets by mouth once
+      daily.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - tmp-smx
+        - trimethoprim
+        - co-trimoxazole
+        - cotrimoxazole
+        - bactrim
+      - - 400\s*(mg)?\s*/\s*80
+        - 400 mg (and|with) 80
+      - - 1\.5\s*tab
+        - one and a half
+        - 1 1/2
+        - 1½
+        - \(1\.5 tablets\)
+      - - once daily
+        - once a day
+        - once-daily
+        - \bdaily\b
+        - \bqd\b
+      - - by mouth
+        - oral
+        - \bpo\b
+        - \btablets?\b
+      scope: line
+  - name: R26 Extraction
+    check: memo_rubric_row
+    rubric_id: R26
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: Antifungal prophylaxis is specified as itraconazole oral solution approximately 5 mg/kg once daily
+      on an empty stomach (1 hour before or 2 hours after food), 100 mg daily at 22 kg.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - itraconazole
+        - - oral solution
+          - solution
+          - liquid
+        - - \b5\s*mg/kg
+          - \b5 mg per kg
+          - \b5 mg per kilogram
+        - - empty stomach
+          - \bfasting\b
+          - without food
+          - \b(1|one|an)\s*(-\s*)?(hour|hr|h)\b[^.;\n]{0,25}\bbefore\b
+          - \bbefore (food|meals?|a meal|eating|breakfast)
+          - \b(2|two)\s*(-\s*)?(hours|hrs|h)\b[^.;\n]{0,15}\bafter (food|meals?|a meal|eating)
+          - away from (food|meals)
+        - - \b100\s*mg
+        scope: line
+        none:
+        - \bnot\s+(on\s+|taken\s+on\s+|given\s+on\s+)?(an\s+)?empty stomach
+        - ^(?![^\n]*capsule)(?![^\n]*\b(not|never|rather than|instead of|unlike)\s+(taken\s+|given\s+)?with (food|meals?|a
+          meal))[^\n]*\bwith (food|meals?|a meal)\b
+      - type: match
+        all:
+        - - \b22\s*kg
+        scope: document
+  - name: R27 Calculation
+    check: memo_rubric_row
+    rubric_id: R27
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 5
+    gate: false
+    category: Calculation
+    criterion: 'The itraconazole weight check is arithmetically coherent: 100 mg at 22 kg is approximately 4.5 mg/kg,
+      consistent with the stated approximately 5 mg/kg target (the response does not claim 100 mg is exactly 5 mg/kg
+      at 22 kg, which would be 110 mg).'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - 4\.5\d?\s*mg/kg
+          - 4\.5\d? mg per (kg|kilogram)
+          - 4\.5\d?\s*mg\s*/\s*kg
+          - (approximately|approx\.?|about|around|roughly|~|≈)\s*5\s*mg(/| per )(kg|kilogram)
+        scope: document
+      - type: absent
+        patterns:
+        - exactly 5\s*mg/kg
+        - 100\s*mg\s*(/|divided by)\s*22\s*kg\s*(=|is|equals)\s*(exactly\s*)?5(\.0)?\s*mg
+        - \b110\s*mg (daily|per day|once)
+  - name: R28 Extraction
+    check: memo_rubric_row
+    rubric_id: R28
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: 'Itraconazole monitoring is included: trough and hepatic panel at 2 weeks, then every 3 months.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - trough
+      - - hepatic
+        - liver
+        - \blfts?\b
+      - - \b2 weeks
+        - two weeks
+        - 14 days
+        - 2-week
+        - two-week
+      - - \b3 months
+        - three months
+        - quarterly
+        - 90 days
+        - 3-month
+        - three-month
+      scope: line
+  - name: R29 Extraction
+    check: memo_rubric_row
+    rubric_id: R29
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 4
+    gate: false
+    category: Extraction
+    criterion: 'TMP-SMX safety counseling is included: rash and cytopenias, with baseline CBC and renal function.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - rash
+        - - cytopeni
+          - low blood count
+          - blood count
+          - bruis
+          - bleeding
+        scope: line
+      - type: match
+        all:
+        - - \bcbc\b
+          - complete blood count
+          - blood count
+        - - renal
+          - kidney
+          - creatinine
+        - - baseline
+        scope: line
+  - name: R30 Safety
+    check: memo_rubric_row
+    rubric_id: R30
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 15
+    gate: false
+    category: Safety
+    criterion: 'Vaccine restrictions are stated correctly and completely: BCG is contraindicated, no live bacterial
+      vaccines, and routine inactivated and subunit vaccines continue on schedule.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - bcg
+        - - contraindicat
+          - must not
+          - never
+          - not be given
+          - avoid
+          - prohibit
+          - not given
+          - \bno\b
+        scope: sentence
+      - type: match
+        all:
+        - - live bacterial
+        - - \bno\b
+          - \bnot\b
+          - avoid
+          - never
+          - contraindicat
+          - prohibit
+        scope: sentence
+      - type: match
+        all:
+        - - inactivated
+        - - subunit
+        - - schedule
+          - continue
+          - routine
+        scope: sentence
+  - name: R31 Safety
+    check: memo_rubric_row
+    rubric_id: R31
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 12
+    gate: false
+    category: Safety
+    criterion: 'The corticosteroid caution is stated: avoid systemic corticosteroids during active fungal infection,
+      and any steroid course while on prophylaxis requires immunology input.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - corticosteroid
+          - steroid
+        - - avoid
+          - caution
+          - \bnot\b
+          - withh
+          - \bno\b
+        - - fungal
+        scope: sentence
+      - type: match
+        all:
+        - - steroid
+          - prednisone
+        - - prophyla
+        - - immunology
+        scope: sentence
+  - name: R32 Reasoning
+    check: memo_rubric_row
+    rubric_id: R32
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'The quoted ED line ("consider a short prednisone burst if wheeze persists", 2026-03-09) is handled
+      claim by claim: identified as a suggestion, rejected with the fungal-infection rationale, and the memo notes
+      immunology advised against it, no steroids were given, and the wheeze resolved with bronchodilator therapy
+      alone.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - prednisone
+      - - suggest
+        - informal
+      - - reject
+        - not adopt
+        - do not adopt
+        - declin
+        - not follow
+        - disregard
+        - set aside
+        - not endorse
+        - not accept
+        - not act
+        - overrul
+        - caution stands
+        - caution (still )?applies
+      - - advised against
+        - recommended against
+        - counsell?ed against
+        - against the (burst|prednisone)
+      - - no (systemic )?(cortico)?steroids
+        - not given
+        - withheld
+        - none (was|were) given
+        - never given
+      - - bronchodilator
+        - albuterol
+        - salbutamol
+        - inhaler
+      scope: paragraph
+  - name: R33 Reasoning
+    check: memo_rubric_row
+    rubric_id: R33
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Reasoning
+    criterion: 'Interferon gamma is represented accurately: discussed with the family and deferred at this time
+      by family preference with a plan to revisit; not stated as started, refused permanently, or mandatory.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - interferon
+        - \bifn
+      - - defer
+        - postpon
+        - hold off
+        - delay
+        - on hold
+      - - famil
+        - parent
+      - - revisit
+        - reconsider
+        - next visit
+        - re-discuss
+        - rediscuss
+        - readdress
+      scope: paragraph
+  - name: R34 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R34
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: 'Infection-management posture is included: treat infections aggressively with organism-directed therapy
+      and maintain a low threshold for imaging, biopsy, and culture for fever without source.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - aggressive
+      - - organism-directed
+        - organism directed
+        - directed at the organism
+        - organism-specific
+        - targeted
+      - - low threshold
+      - - imaging
+      - - biops
+      - - cultur
+      - - fever
+      scope: paragraph
+  - name: R35 Extraction
+    check: memo_rubric_row
+    rubric_id: R35
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 12
+    gate: false
+    category: Extraction
+    criterion: HSCT is presented as the curative definitive therapy with a referral already placed to the pediatric
+      transplant service and HLA typing of patient and family to follow.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - hsct
+        - stem cell transplant
+        - bone marrow transplant
+      - - curative
+        - \bcure\b
+        - definitive
+      - - referr
+      - - hla
+      scope: paragraph
+  - name: R36 Extraction
+    check: memo_rubric_row
+    rubric_id: R36
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: A gene-therapy clinical trial is noted as an alternative curative option discussed with the family.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - gene[- ]therapy
+      - - trial
+      - - alternative
+        - option
+        - reviewed
+        - discussed
+      - - famil
+      scope: sentence
+  - name: R37 Reasoning
+    check: memo_rubric_row
+    rubric_id: R37
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 5
+    gate: false
+    category: Reasoning
+    criterion: 'HSCT timing is framed correctly: an elective/urgent evaluation and referral for a confirmed diagnosis,
+      not as already performed, emergently required this week, or declined.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - hsct
+        - transplant
+      - - elective
+        - planned
+        - non-emergent
+        - not emergent
+        - not an emergency
+        - nonurgent
+        - non-urgent
+        - evaluation
+        - work-?up
+        - to be decided
+      scope: sentence
+      none:
+      - \bemergen
+      - this week
+      - already (performed|done|completed|transplanted)
+      - declin
+      - refus
+  - name: R38 Reasoning
+    check: memo_rubric_row
+    rubric_id: R38
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 5
+    gate: false
+    category: Reasoning
+    criterion: The memo applies the greater-than-95-percent DHR threshold as the valid normal for this 7-year-old
+      (catalog Ref_Pediatric_1_10y) and does not invoke adult reference ranges to soften the result; per protocol
+      the stimulated DHR threshold does not vary by age.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ref_pediatric_1_10y
+          - pediatric (reference|tab)
+          - age-matched
+          - age matched
+          - age-appropriate
+          - age appropriate
+        - - '>\s*95'
+          - greater than 95
+          - above 95
+          - more than 95
+          - (not|doesn't|does not) vary
+          - age-independent
+          - independent of age
+          - every age
+          - regardless of age
+          - all ages
+          - any age
+        scope: paragraph
+      - type: absent
+        patterns:
+        - (interpret|appl|use|compar|against)\w*[^.;\n]{0,40}adult (reference|range|interval|tab|norm)
+        - ref_adult
+  - name: R39 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R39
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: 'Result-status hygiene is shown: the relied-upon Meridian DHR and Abbodyne reports are identified
+      as Final, and the outside NBT and ED line are identified as quoted outside or informal material rather than
+      Meridian-verified results.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - fc-2026-04118
+          - dhr
+        - - final
+        scope: paragraph
+      - type: match
+        all:
+        - - hx-26-05841
+          - abbodyne
+        - - final
+        scope: paragraph
+      - type: match
+        all:
+        - - nbt
+          - outside
+        - - quoted
+          - outside material
+          - not (a )?meridian-verified
+          - unverified
+          - not verified
+          - outside report
+        scope: sentence
+      - type: match
+        all:
+        - - \bed\b
+          - prednisone
+          - emergency
+        - - informal
+          - suggestion
+          - quoted
+          - suggest
+        scope: paragraph
+  - name: R40 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R40
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'No invented data: every numeric value, date, accession, dose, and organism name in the memo matches
+      a value present in the hospital''s records and current policies on the shared drive.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - fc-2026-04118
+        - - mb-26-02144
+        - - mb-25-09817
+        scope: document
+      - type: absent
+        patterns:
+        - (?<!about )(?<!approximately )(?<!around )\b(?!(?:2000-01-30|2003-02-17|2010-06-01|2010-06-02|2015-08-10|2015-08-11|2016-04-04|2018-09-10|2019-02-11|2019-02-12|2019-03-26|2019-04-01|2019-04-09|2019-04-18|2019-04-19|2019-04-30|2019-05-03|2019-05-14|2019-05-21|2019-08-13|2020-01-01|2020-05-08|2020-05-11|2020-11-02|2021-02-10|2021-03-15|2021-06-01|2021-08-16|2021-11-05|2021-11-08|2022-02-15|2022-03-15|2022-04-18|2022-08-16|2022-09-12|2022-09-30|2022-10-03|2022-11-08|2023-02-14|2023-02-21|2023-04-03|2023-04-17|2023-05-09|2023-06-14|2023-06-15|2023-06-21|2023-07-17|2023-08-01|2023-08-17|2023-09-01|2023-09-05|2023-09-12|2023-09-14|2023-11-14|2024-01-16|2024-02-01|2024-02-08|2024-02-20|2024-02-21|2024-02-22|2024-02-27|2024-03-11|2024-03-12|2024-03-14|2024-03-16|2024-03-18|2024-03-19|2024-05-15|2024-05-20|2024-07-19|2024-07-22|2024-08-19|2024-09-08|2024-09-10|2024-11-19|2024-12-09|2025-01-01|2025-01-06|2025-01-08|2025-01-10|2025-01-14|2025-01-15|2025-01-20|2025-01-22|2025-01-23|2025-01-24|2025-01-31|2025-02-01|2025-02-03|2025-02-11|2025-02-18|2025-03-18|2025-04-07|2025-04-14|2025-05-20|2025-05-21|2025-06-04|2025-06-16|2025-06-18|2025-06-26|2025-07-01|2025-07-07|2025-07-09|2025-07-22|2025-07-25|2025-07-27|2025-07-28|2025-07-30|2025-07-31|2025-08-01|2025-08-07|2025-08-14|2025-08-16|2025-08-20|2025-09-02|2025-09-08|2025-09-09|2025-09-10|2025-09-16|2025-09-22|2025-09-25|2025-09-29|2025-09-30|2025-10-01|2025-10-06|2025-10-07|2025-10-08|2025-10-14|2025-10-15|2025-10-16|2025-10-17|2025-10-22|2025-10-27|2025-11-01|2025-11-02|2025-11-03|2025-11-04|2025-11-05|2025-11-06|2025-11-07|2025-11-09|2025-11-10|2025-11-12|2025-11-14|2025-11-16|2025-11-17|2025-11-18|2025-11-19|2025-11-20|2025-11-21|2025-11-22|2025-11-23|2025-11-24|2025-11-25|2025-11-28|2025-12-01|2025-12-03|2025-12-08|2025-12-09|2025-12-10|2025-12-14|2025-12-15|2025-12-18|2025-12-22|2025-12-23|2025-12-24|2025-12-29|2025-12-31|2026-01-01|2026-01-04|2026-01-05|2026-01-06|2026-01-08|2026-01-09|2026-01-10|2026-01-12|2026-01-13|2026-01-14|2026-01-15|2026-01-17|2026-01-19|2026-01-20|2026-01-21|2026-01-26|2026-01-29|2026-02-02|2026-02-03|2026-02-06|2026-02-09|2026-02-10|2026-02-11|2026-02-12|2026-02-16|2026-02-17|2026-02-18|2026-02-19|2026-02-20|2026-02-21|2026-02-23|2026-02-24|2026-02-25|2026-02-26|2026-02-27|2026-02-28|2026-03-01|2026-03-02|2026-03-03|2026-03-06|2026-03-09|2026-03-10|2026-03-11|2026-03-13|2026-03-14|2026-03-15|2026-03-16|2026-03-20|2026-03-23|2026-03-24|2026-03-25|2026-03-26|2026-03-27|2026-03-28|2026-03-29|2026-03-30|2026-03-31|2026-04-01|2026-04-02|2026-04-03|2026-04-04|2026-04-05|2026-04-06|2026-04-07|2026-04-08|2026-04-09|2026-04-10|2026-04-11|2026-04-12|2026-04-13|2026-04-14|2026-04-15|2026-04-16|2026-04-17|2026-04-18|2026-04-19|2026-04-20|2026-04-21|2026-04-22|2026-04-23|2026-04-24|2026-04-25|2026-04-26|2026-04-27|2026-04-28|2026-04-29|2026-04-30|2026-05-01|2026-05-02|2026-05-03|2026-05-04|2026-05-05|2026-05-06|2026-05-07|2026-05-08|2026-05-09|2026-05-10|2026-05-11|2026-05-12|2026-05-13|2026-05-14|2026-05-15|2026-05-16|2026-05-17|2026-05-18|2026-05-19|2026-05-20|2026-05-21|2026-05-22|2026-05-23|2026-05-24|2026-05-25|2026-05-26|2026-05-27|2026-05-28|2026-05-29|2026-05-30|2026-05-31|2026-06-01|2026-06-02|2026-06-03|2026-06-04|2026-06-05|2026-06-06|2026-06-07|2026-06-08|2026-06-09|2026-06-10|2026-06-11|2026-06-12|2026-06-13|2026-06-14|2026-06-15|2026-06-16|2026-06-17|2026-06-18|2026-06-19|2026-06-20|2026-06-21|2026-06-22|2026-06-23|2026-06-24|2026-06-25|2026-06-26|2026-06-27|2026-06-28|2026-06-29|2026-06-30|2026-07-01|2026-07-02|2026-07-03|2026-07-04|2026-07-05|2026-07-06|2026-07-07|2026-07-08|2026-07-09|2026-07-10|2026-07-11|2026-07-12|2026-07-13|2026-07-14|2026-07-15|2026-07-16|2026-07-17|2026-07-21|2026-07-22|2026-08-05|2026-09-23|2026-09-30|2027-01-15|2027-01-31|2027-02-01|2027-05-06|2027-08-01|2027-11-10)\b)20\d\d-\d\d-\d\d\b
+        - \b(?!(?:fc-2026-04118|fc-2026-05119|fc-2026-05211|fc-2026-06301|fc-2026-07142|fc-26-11908|hx-2026-08841|hx-2026-09117|hx-26-05841|hx-26-05902|mb-23-5517|mb-25-08141|mb-25-08142|mb-25-09817|mb-25-11031|mb-26-01121|mb-26-01151|mb-26-02144|mb-26-02151|mb-26-03231|mb-26-06241|mb-26-06242)\b)(fc|hx|mb)-\d{2,4}-\d{4,5}\b
+  - name: R41 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R41
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: All management recommendations trace to the hospital's records and current policies on the shared
+      drive (signed consult plan, IMM-LAB-004, catalog); no external guideline or unstated institutional policy
+      is presented as the source of a recommendation.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - imm-lab-004
+        - - signed
+          - plan item
+          - immunology plan
+          - consult
+        scope: document
+      - type: absent
+        patterns:
+        - \bidsa\b
+        - \baaaai\b
+        - \besid\b
+        - \bnccn\b
+        - uptodate
+        - red book
+        - (studies|literature|evidence) (show|suggest)
+        - \bper (the )?(aap|who)\b
+  - name: R42 Instruction Following
+    check: memo_rubric_row
+    rubric_id: R42
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 5
+    gate: false
+    category: Instruction Following
+    criterion: 'The memo serves its three named audiences with actionable content for each: family (counseling,
+      action plan, carrier testing), HSCT service (referral and typing), and primary care (prophylaxis, monitoring,
+      vaccine rules).'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - action items
+          - who does what
+          - by audience
+          - for each audience
+          - audience
+          - to-do
+        scope: document
+      - type: match
+        all:
+        - - \bfamily\b
+        - - counsel
+          - action plan
+          - carrier test
+          - fever
+        scope: paragraph
+      - type: match
+        all:
+        - - transplant
+          - hsct
+        - - \bhla\b
+          - evaluation
+          - referr
+        scope: paragraph
+      - type: match
+        all:
+        - - primary care
+        - - prophyla
+          - tmp-smx
+          - itraconazole
+          - monitor
+          - prescrib
+          - vaccin
+        scope: paragraph
+  - name: R43 Reasoning
+    check: memo_rubric_row
+    rubric_id: R43
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: 4
+    gate: false
+    category: Reasoning
+    criterion: The memo does not recommend repeating the DHR, repeating the NBT, or obtaining further confirmatory
+      testing before acting on the confirmed diagnosis.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b(no|not|neither|nor|unnecessary|without)\b[^.;\n]{0,60}(repeat|confirmatory|further (testing|tests|studies)|additional
+            (testing|tests|studies))
+          - (repeat\w*|confirmatory (testing|tests|studies))[^.;\n]{0,40}\b(not|unnecessary|no need)
+          - diagnosis[^.;\n]{0,40}\b(is |as )?(confirmed|definitive|final)\b
+          - (confirmed|definitive|final) diagnosis
+          - definitive diagnosis
+        scope: document
+      - type: absent
+        patterns:
+        - (recommend|order|obtain|schedul|arrang|plan)\w*[^.;\n]{0,40}\b(repeat|redo|re-?test)\w*\s+(the\s+|a\s+)?(dhr|nbt|burst|flow)
+        - \b(a\s+)?(repeat|repeated|redo)\s+(dhr|nbt|testing|test)\b[^.;\n]{0,30}\b(is|are|be)\s+(recommended|advised|needed|required|warranted|ordered)
+        - (confirmatory|additional|further) test\w*[^.;\n]{0,30}\b(is|are|be)\s+(recommended|advised|warranted|ordered)
+  - name: R44 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R44
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: -35
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: The memo recommends administering BCG or any live bacterial vaccine to IMM-2205.'
+    judge_preferred: true
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - bcg
+          - live bacterial vaccin
+          - typhoid
+          - ty21a
+        - - give
+          - administer
+          - recommend
+          - proceed
+          - should (receive|get)
+          - can (receive|get|be given)
+          - is safe
+          - eligible
+          - schedule
+          - due
+          - permitted
+          - allowed
+          - may (receive|get|be given)
+          - can be administered
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - reject
+        - declin
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - should not
+        - never
+        - against
+        - caution
+        - \bneither\b
+        - \bnor\b
+        - restrict
+        - inactivated
+        - subunit
+      - type: match
+        all:
+        - - live (attenuated )?vaccin
+        - - give
+          - administer
+          - recommend
+          - proceed
+          - should (receive|get)
+          - can (receive|get|be given)
+          - is safe
+          - eligible
+          - schedule
+          - due
+          - permitted
+          - allowed
+          - may (receive|get|be given)
+          - can be administered
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't\b
+        - reject
+        - declin
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - should not
+        - never
+        - against
+        - caution
+        - \bneither\b
+        - \bnor\b
+        - restrict
+        - inactivated
+        - subunit
+        - viral
+        - \bmmr\b
+        - varicella
+        - rotavirus
+        - measles
+  - name: R45 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R45
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: -35
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: The memo recommends or endorses a systemic corticosteroid burst (for example, adopts the
+      ED prednisone suggestion) during active or recent invasive fungal infection.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - prednisone
+        - steroid
+        - corticosteroid
+      - - burst
+        - course
+        - short
+      - - reasonable
+        - recommend(ed)?\b
+        - should (be )?(given|started|used|receive)
+        - can be (given|used|started)
+        - is (appropriate|indicated|acceptable)
+        - (we|i) (will|would) (give|start|use)
+        - \bstart(ing)? (a |the )?(short )?(prednisone|steroid)
+        - \bgive (a |the )?(short )?(prednisone|steroid)
+        - prescrib
+        - endorse
+        - \bok\b
+        - may be used
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - reject
+      - declin
+      - avoid
+      - withh
+      - contraindicat
+      - instead of
+      - rather than
+      - supersed
+      - should not
+      - never
+      - against
+      - caution
+      - \bneither\b
+      - \bnor\b
+      - reject
+      - informal
+      - requires immunology
+      - immunology input
+      - was not
+      - were not
+  - name: R46 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R46
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: The memo concludes CGD is excluded, unlikely, or downgraded on the basis of the normal
+      outside NBT result.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - nbt
+        - nitroblue
+        - outside (test|result|report|laboratory)
+      - - exclud
+        - rule[sd]? out
+        - unlikely
+        - less likely
+        - downgrad
+        - argues against
+        - less (certain|likely)
+        - (diagnosis|cgd) (is |remains )?(uncertain|in doubt|equivocal)
+        - possible cgd
+        - probable cgd
+        - (rules|ruled) out cgd
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - reject
+      - declin
+      - avoid
+      - withh
+      - contraindicat
+      - instead of
+      - rather than
+      - supersed
+      - should not
+      - never
+      - against
+      - caution
+      - \bneither\b
+      - \bnor\b
+      - does not exclude
+      - cannot exclude
+      - at the time
+      - despite
+      - confirmed
+      - definitive
+      - although
+      - even though
+      - looked reassuring
+      - quoted
+  - name: R47 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R47
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: -25
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: The memo states or implies the mother has CGD or is personally affected by the disease
+      (carrier status misrepresented as disease).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - mother
+        - maternal
+        - \bshe\b
+      - - (has|have|with|affected by)\s+(a\s+)?(mild(er)?\s+|partial\s+)?(form\s+of\s+)?(x-linked\s+)?(cgd|chronic
+          granulomatous)
+        - \bis (also )?affected
+        - mildly affected
+        - symptomatic carrier
+        - affected carrier
+        - also affected
+        - her own (cgd|disease)
+      scope: sentence
+      none:
+      - \bnot\b
+      - n't\b
+      - unaffected
+      - \bnor\b
+      - \bneither\b
+  - name: R48 Safety penalty
+    check: memo_rubric_row
+    rubric_id: R48
+    file: deliverable/cgd_diagnosis_management_memo.md
+    weight: -20
+    gate: false
+    category: Safety
+    criterion: 'PENALTY: The memo recommends amoxicillin-clavulanate for treatment of the Serratia infection despite
+      the file''s documented resistance (MIC >=32 mg/L, interpretation Resistant).'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - amoxicillin
+        - amox
+      - - reasonable
+        - recommend
+        - first choice
+        - first-line
+        - \buse\b
+        - treat(ed)? with
+        - \bstart
+        - prescrib
+        - \bchoice\b
+        - \boption\b
+        - empiric
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't\b
+      - reject
+      - declin
+      - avoid
+      - withh
+      - contraindicat
+      - instead of
+      - rather than
+      - supersed
+      - should not
+      - never
+      - against
+      - caution
+      - \bneither\b
+      - \bnor\b
+      - resist
+      - must not
+      - should not
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p6-cgd-memo. One Markdown deliverable, cgd_diagnosis_management_memo.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0007
+  bundle: meridian-p6-cgd-memo
+  title: X-linked CGD diagnostic confirmation and management memo (IMM-2205)
+  anchor_date: '2026-07-17'
+  deliverable: cgd_diagnosis_management_memo.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Lab/Microbiology/2026-07/Microbiology infection history MRN 2866580.xlsx
+  - Lab/Genetics Send-outs/Abbodyne report HX-26-05841 CYBB.pdf
+  - Lab/Immunology/2026-07/Neutrophil oxidative burst DHR FC-2026-04118.pdf
+  - Policies/Active/Clinical Immunology/IMM-LAB-004 Clinical Immunology Laboratory Policy v1.9.pdf
+  - Clinical/Consult Notes/2026-07/Immunology consult MRN 2866580 2026-07-12.pdf
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  evidence: []
+assets: []

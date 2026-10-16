@@ -1,0 +1,53 @@
+From: Helen Johnson <helen.johnson@meridianrmc.local>
+To: Laboratory All Staff <lab-all@meridianrmc.local>,
+ Janet Lee <janet.lee@meridianrmc.local>
+Subject: RE: LIS interface interruption 11:12 to 11:58 today
+Date: Fri, 24 Oct 2025 14:36:36 -0400
+Message-ID: <735de76df389afe65b81@meridianrmc.local>
+In-Reply-To: <60bb0f617d588dee4694@meridianrmc.local>
+References: <0fab59aa5f527c170f5c@meridianrmc.local>
+ <60bb0f617d588dee4694@meridianrmc.local>
+X-Mailer: Meridian Exchange Web Access
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Queue is clear as of 14:29. 52 messages posted, none rejected. The nine tubes=
+ in the receiving rack are now
+matched. Root cause is a certificate that expired on the interface host; it h=
+as been renewed and the
+expiry calendar updated.
+
+--
+Helen Johnson
+Laboratory Information Systems analyst
+Meridian Regional Medical Center | ext 7523
+
+On Fri, 24 Oct 2025 13:17, Janet Lee <janet.lee@meridianrmc.local> wrote:
+> We have 9 tubes sitting in the receiving rack with no orders yet, mostly ED=
+. Are those the ones in the
+> queue? I will hold them at room temperature until you tell me they posted.
+>
+> --
+> Janet Lee
+> Specimen Processing (lead)
+> Meridian Regional Medical Center | ext 7928
+>
+> On Fri, 24 Oct 2025 12:21, Helen Johnson <helen.johnson@meridianrmc.local> =
+wrote:
+> > For awareness: the interface that carries orders from the hospital record=
+ to the LIS stopped accepting
+> > messages at 11:12 and recovered at 11:58. Orders placed in that window ar=
+e queued in the interface engine
+> > and will post in sequence. Results already verified in the LIS are unaffe=
+cted.
+> >
+> > Please do not re-order tests that appear to be missing. Check with specim=
+en processing first; duplicate
+> > orders create duplicate accessions. I will confirm when the queue is clea=
+r.
+> >
+> > --
+> > Helen Johnson
+> > Laboratory Information Systems analyst
+> > Meridian Regional Medical Center | ext 7523

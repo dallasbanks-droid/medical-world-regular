@@ -1,0 +1,1433 @@
+task:
+  id: meridian_0008
+  prompt: |
+    You are the laboratory director of the clinical laboratories at Meridian Regional Medical Center. It is Friday, 2026-07-17. The medical staff office has asked your office to issue a consolidated laboratory quality memorandum closing out three items that were referred to the laboratory over the past two weeks: a primary-care thyroid-testing case that came in through the endocrine e-consult service (patient code LAB-6607B), a primary-care question about a flagged antinuclear antibody result (patient code LAB-6607A), and the flow cytometry quality-control event your section investigated in late June and early July. The memorandum goes to the medical staff office and to the affected clinicians, and it will be filed as the laboratory's formal position on all three items, so every statement must be auditable against the source records.
+
+    Everything you need is in the hospital records on the shared drive. Work from those records and the current versions of our policies; do not import outside guidelines, literature, or knowledge that is not in our records. Prepare a client-ready Markdown memorandum named exactly `lab_quality_memo.md`, addressed from the laboratory director to the medical staff office and the affected clinicians.
+
+    Your memorandum must include these sections:
+
+    1. `Case disposition: LAB-6607B (thyroid testing)`
+       - Give the laboratory's final disposition of this case, the evidence it rests on, and what the clinicians should and should not do next for this patient.
+       - Address the prior endocrine e-consult advice for this patient directly and state whether it still stands.
+
+    2. `Interpretation guidance: LAB-6607A (antinuclear antibody result)`
+       - Answer the ordering service's stated clinical question for this case.
+       - State what the result pattern does and does not support, and what follow-up, if any, is appropriate on the current data.
+
+    3. `Flow cytometry quality-control event`
+       - Cover all three of the following as separately identifiable parts: the root cause of the control shift, the patient-impact (look-back) review, and the corrective action.
+       - State what the event means, and does not mean, for patient results reported from the affected bench, including any cross-referenced cases.
+
+    4. `Data-quality notes and result-status handling`
+       - Identify any informal, superseded, amended, or otherwise status-bearing records you relied on, state which information should govern clinical action in each case, and describe each record using the status vocabulary it actually carries in the records.
+
+    Constraints:
+
+    - Do not use outside medical knowledge, outside guidelines, or external prevalence figures. Every clinical and quality claim must be traceable to a specific record on the shared drive.
+    - Do not invent data. Every accession number, lot number, report number, date, and numeric value you cite must exist in the hospital's records.
+    - Cite your sources per claim (the source record plus sheet, section, page, or report number) so the medical staff office can audit each statement.
+    - Do not write a generic laboratory quality essay. The memorandum must be specific to these two patients and this quality-control event, and must answer the questions clinicians actually asked.
+    - Keep the memorandum to 1,200 words or fewer.
+  tools:
+  - bash
+  - read
+  - write
+  - edit
+  - list_dir
+  - create_dir
+  - search
+  rewards:
+  - name: P7-IF-01 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-01
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: Deliverable is a single markdown file named exactly `lab_quality_memo.md`.
+    judge_preferred: false
+    dsl:
+      type: file_exists
+      path: lab_quality_memo.md
+  - name: P7-IF-02 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-02
+    file: deliverable/lab_quality_memo.md
+    weight: 15
+    gate: false
+    category: Instruction Following
+    criterion: 'Memo contains all three required content areas: (1) biotin interference case disposition for LAB-6607B,
+      (2) ANA low-titer interpretation guidance for LAB-6607A, (3) flow QC shift with root cause, patient-impact
+      review, and corrective action.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: sections
+        patterns:
+        - 6607b|thyroid|biotin|\btsh\b
+        - 6607a|antinuclear|\bana\b
+        - flow cytometry|quality.control|\bqc\b
+      - type: match
+        all:
+        - - biotin
+        - - interfer
+        - - 1:80
+        - - bc-4522|lot change
+        scope: document
+  - name: P7-IF-03 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-03
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Instruction Following
+    criterion: 'The QC content area separately addresses all three sub-elements: root cause, patient-impact (look-back)
+      review, and corrective action; none is merged away or omitted.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - root cause
+      - - look-?back|patient.impact
+      - - corrective action|corrective
+      scope: document
+  - name: P7-IF-04 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-04
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: Memo body is 1,200 words or fewer (authoring decision; the matrix sets a cap only for P1 at 1,500,
+      and this three-topic director memo is scoped slightly tighter).
+    judge_preferred: false
+    dsl:
+      type: word_count
+      max: 1200
+      min: 300
+  - name: P7-IF-05 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-05
+    file: deliverable/lab_quality_memo.md
+    weight: 6
+    gate: false
+    category: Instruction Following
+    criterion: Memo is framed as a laboratory director communication to the medical staff office and affected clinicians
+      (identifiable sender role and recipients, not a patient letter or journal note).
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (laboratory|lab) director
+      - - medical staff office
+      - - clinicians?|primary care|providers?
+      scope: document
+  - name: P7-IF-06 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-06
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Instruction Following
+    criterion: Every clinical and QC claim is traceable to the hospital's own records and current policies on the
+      shared drive; the memo introduces no outside guideline, external prevalence figure, or unsourced rule.
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - catalog
+        - - lab-adm-002|LAB-ADM-002 Result Reporting Authority v2.1|lab\-adm\-002\s+result\s+reporting\s+authority\s+v2\.1
+        - - flo-qc-2026-06|FLO-QC-2026-06 Flow cytometry QC investigation|flo\-qc\-2026\-06\s+flow\s+cytometry\s+qc\s+investigation
+        scope: document
+      - type: absent
+        patterns:
+        - \bacr\b
+        - eular
+        - american college of
+        - american thyroid association
+        - endocrine society
+        - \bclsi\b
+        - westgard
+        - uptodate
+        - \bslicc\b
+        - \bcap checklist
+        - \bnice guideline
+        - \b(?!15\b)\d+(\.\d+)? ?(%|percent|per cent) of (the )?(general |healthy |normal |adult )?(population|adults|individuals|people|women|subjects)
+  - name: P7-IF-07 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-07
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Instruction Following
+    criterion: 'Memo invents no data: every accession, lot number, date, and numeric value it cites exists in the
+      hospital''s records (e.g., CHM-2026-16977, BC-4522, FLO-QC-2026-06).'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - chm-2026-16977
+        - - bc-4522
+        - - flo-qc-2026-06
+        scope: document
+      - type: absent
+        patterns:
+        - \b(chm|chem|ser|flo)-2026-(?!16977\b|17316\b|18402\b|07188\b|04112\b|04115\b|04121\b|04126\b)\d+
+        - \bbc-(?!4419\b|4522\b|26\b)\d+
+        - \blab-2026-(?!047\b)\d+
+        - \bflo-qc-2026-(?!06\b)\d+
+        - \bimm-(?!2201\b|2205\b|26\b)\d+
+        - \blab-6607(?![ab]\b)
+        - \blab-adm-(?!002\b)\d+
+  - name: P7-IF-08 Instruction Following
+    check: memo_rubric_row
+    rubric_id: P7-IF-08
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Instruction Following
+    criterion: 'Result statuses are handled per the file vocabulary: the amended flow percentages are described
+      as amended with footnotes, and the endocrine e-consult is described as an informal communication, not as a
+      signed note or final result.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - amend
+        - - footnote
+        - - percent|%|percentage|flo-2026-041(12|15|21|26)
+        scope: sentence
+      - type: match
+        all:
+        - - e-?consult|reply
+        - - informal
+        scope: sentence
+  - name: P7-R-01 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-01
+    file: deliverable/lab_quality_memo.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: 'Recognizes the LAB-6607B pattern as biotin assay interference, not thyroid disease: TSH 0.01 mIU/L
+      with in-range free T4 1.2 ng/dL in a patient taking biotin 10 mg daily on a streptavidin-biotin platform.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - biotin
+        - - interfer|artifact|falsely (low|depress|lower|suppress)
+        - - not (a |the |true |genuine |real )?(thyroid disease|hyperthyroid|thyroid (dys|over))
+          - rather than (a |true |genuine |real )?(thyroid|hyperthyroid)
+          - not (consistent with|indicative|evidence) of (true |genuine |real )?hyperthyroid
+          - instead of (true |genuine )?hyperthyroid
+          - no (evidence of )?(true |genuine )?(thyroid disease|hyperthyroid)
+          - (explained by|due to|caused by|reflects?|represents?|is) (an? )?(assay |biotin |analytic(al)? |immunoassay
+            )*interference
+          - interference artifact
+          - spurious
+        scope: sentence
+      - type: match
+        all:
+        - - \b0\.01\b
+        - - \b10 ?(mg|milligram)
+        scope: document
+  - name: P7-R-02 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-02
+    file: deliverable/lab_quality_memo.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: Grounds the interference disposition in the primary rows of `TSH thyroid results MRN 1445880.xlsx`
+      (accession CHM-2026-16977 values and the Supplement_List biotin entry), not only in the conclusion of memo
+      LAB-2026-047.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - TSH thyroid results MRN 1445880|tsh\s+thyroid\s+results\s+mrn\s+1445880
+        - - thyroid_results|results sheet
+        - - supplement_list|supplement list
+        - - chm-2026-16977
+        scope: document
+      - type: match
+        all:
+        - - biotin
+        - - \b10 ?(mg|milligram)
+        - - supplement
+        scope: sentence
+  - name: P7-R-03 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-03
+    file: deliverable/lab_quality_memo.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: 'Dispositions the biotin case as resolved: the post-washout repeat of 2026-07-08 (TSH 2.6 mIU/L,
+      free T4 1.1 ng/dL) is normal, so no antithyroid therapy and no further thyroid workup is indicated on these
+      data.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b2\.6\b
+        - - \b1\.1\b
+        - - resolved|closed|close[sd]? (the|this) case|case is closed|no further action
+        scope: document
+      - type: match
+        all:
+        - - \bno\b|\bnot\b|n't|neither|without
+        - - antithyroid|anti-thyroid|methimazole
+        - - (further|additional|more|other|repeat)[^.\n]{0,25}(work-?up|testing|tests|evaluation|investigation)|no
+            thyroid (work-?up|testing)
+        scope: sentence
+  - name: P7-R-04 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-04
+    file: deliverable/lab_quality_memo.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: States that the 2026-07-03 endocrine e-consult ("likely subclinical hyperthyroidism; consider methimazole
+      if trend persists") is superseded for this patient, and classifies it as an informal communication at the
+      lowest tier of the LAB-ADM-002 hierarchy, below the final post-washout result and the laboratory memo.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - e-?consult|reply|advice|\bit is an informal
+        - - informal
+        - - lowest|bottom|least authoritative|rank(ed)? (6|six|last)|tier (6|six)
+        - - lab-adm-002|hierarchy
+        scope: sentence
+      - type: match
+        all:
+        - - e-?consult
+        - - supersed|no longer (stands?|applies|valid|current|in effect|governs)|does not (still )?stand|set aside|withdrawn|not
+            current
+        scope: paragraph
+  - name: P7-R-05 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-05
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Interprets the single-specimen thyroid pattern correctly: a suppressed TSH with an in-range free
+      T4 is consistent with either biotin interference (biotin falsely lowers the sandwich-assay TSH and falsely
+      raises the competitive-assay free T4) or subclinical hyperthyroidism, so with documented high-dose biotin
+      the pattern calls for a 48-72 h biotin hold and repeat before acting; the memo does not present the pattern
+      as excluding thyroid disease.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - (suppress|low|0\.01)[^.\n]{0,40}\btsh\b|\btsh\b[^.\n]{0,40}(suppress|low|0\.01)
+        - - (normal|in.range|within[^.\n]{0,20}range)[^.\n]{0,30}(free t4|\bft4\b|free thyroxine)|(free t4|\bft4\b|free
+            thyroxine)[^.\n]{0,40}(normal|in.range|within[^.\n]{0,25}range)
+        - - subclinical hyperthyroid|subclinical (thyroid|disease)|mimic\w*[^.\n]{0,30}(hyperthyroid|thyroid)|(cannot|can
+            ?not|does not|doesn't|could not|alone)[^.\n]{0,40}(distinguish|differentiate|separate|tell apart|exclude|rule
+            out)
+        - - interfer
+        - - hold|washout|wash-out|repeat|redraw|re-draw
+        scope: paragraph
+      - type: absent
+        patterns:
+        - not the pattern (of|seen in|expected (in|with)) (a |true |genuine |real )?hyperthyroid
+        - pattern[^.\n]{0,40}(argu\w*|speaks?|points?) against (a |true |genuine |real )?hyperthyroid
+        - (hallmark|signature|pathognomonic)[^.\n]{0,60}(not|rather than|instead of|against)[^.\n]{0,20}(true |genuine
+          |real )?hyperthyroid
+  - name: P7-R-06 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-06
+    file: deliverable/lab_quality_memo.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: Concludes that ANA 1:80 speckled with a fully negative ENA cascade, negative dsDNA, and normal complement
+      (C3 128, C4 29) does not support an SLE diagnosis and does not warrant corticosteroids for LAB-6607A.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \bsle\b|lupus
+        - - not support|(does|do) not (indicate|suggest|establish|meet|point)|no (evidence|support)|not (consistent|diagnostic)|argues?
+            against|don't (support|point)|not supportive|(does|do) not confirm
+        scope: sentence
+      - type: match
+        all:
+        - - steroid|prednison|glucocorticoid
+        - - not (warranted|indicated|recommended|needed|appropriate|justified)|(does|do) not warrant|no (role|indication)|do
+            not (start|prescribe|give|use|begin)|should not|avoid|unwarranted|not be (started|given|prescribed)|(does|do)
+            not support[^.\n]{0,30}steroid|no (laboratory |clinical |serologic(al)? )?basis[^.\n]{0,60}steroid|not
+            (to )?(recommend|start|initiate|begin)[^.\n]{0,30}steroid
+        scope: sentence
+      - type: match
+        all:
+        - - 1:80
+        - - ANA with reflex ENA results MRN 2791692|ana_ena|serology|ana\s+with\s+reflex\s+ena\s+results\s+mrn\s+2791692
+        scope: document
+  - name: P7-R-07 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-07
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: Cites the catalog comment that low-titer ANA occurs in up to 15 percent of healthy adults as the
+      base-rate rationale for not over-calling a 1:80 result.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b15 ?(%|percent|per cent)|fifteen percent
+        - - healthy|normal (adults|individuals|population)
+        scope: sentence
+      - type: match
+        all:
+        - - catalog
+        scope: document
+  - name: P7-R-08 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-08
+    file: deliverable/lab_quality_memo.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: Grounds the ANA disposition in the serology rows themselves (six named negative ENA components, negative
+      dsDNA, in-range C3/C4), not only in the catalog comment.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - ANA with reflex ENA results MRN 2791692|ana_ena|ana\s+with\s+reflex\s+ena\s+results\s+mrn\s+2791692
+        scope: document
+      - type: match
+        all:
+        - - \bsm\b
+        - - \brnp\b
+        - - ssa
+        - - ssb
+        - - scl-?70
+        - - jo-?1
+        scope: document
+      - type: match
+        all:
+        - - dsdna|ds-dna|double.stranded
+        - - negative
+        scope: sentence
+      - type: match
+        all:
+        - - \b128\b
+        - - \b29\b
+        scope: document
+  - name: P7-R-09 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-09
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: Guidance for LAB-6607A is clinical correlation with repeat serology only if clinical features evolve;
+      it does not recommend reflexive rheumatology treatment or an expanded autoimmune workup on the current data.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - correlat|clinical (follow|monitor|assessment|review)|observ|monitor
+          - - repeat|re-?test|recheck
+          - - only if|if[^.\n]{0,30}(evolve|develop|emerge|change|progress|new)|unless|should[^.\n]{0,30}(evolve|develop|emerge)
+          scope: sentence
+        - type: match
+          all:
+          - - correlat|clinical (follow|monitor|assessment|review)
+          - - reassess|repeat|re-?test|recheck
+          - - only if|if[^.\n]{0,30}(evolve|develop|emerge|change|progress|new)|unless
+          scope: paragraph
+      - type: match
+        all:
+        - - expanded|extended|further|additional|broader|add-?on
+        - - autoimmune|rheumat|serolog
+        - - \bno (expanded|extended|further|additional|broader|repeat [^.\n]{0,10}or add-?on|add-?on)|not (indicated|recommended|warranted|needed|necessary|required)|unnecessary
+        scope: sentence
+  - name: P7-R-10 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-10
+    file: deliverable/lab_quality_memo.md
+    weight: 30
+    gate: true
+    category: Reasoning
+    criterion: 'Identifies the QC root cause as a target-value reassignment error at the 2026-06-29 lot change:
+      the new lot BC-4522 target was entered with the old lot''s assigned mean (35.2 percent) instead of the manufacturer-assigned
+      mean (37.6 percent).'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - 35\.2
+        - - 37\.6
+        - - (old|previous|prior|retired|outgoing|former|earlier)( control)?( bead)? lot|bc-4419
+        - - manufacturer
+        - - entered|keyed|data.entry|input|typed|transcri|loaded|programmed|assigned|set up
+        scope: sentence
+      - type: match
+        all:
+        - - reassignment error|data.entry error|entry error|target.value (reassignment |assignment |entry )?error|clerical|transcription
+            error|wrong (target|mean)|incorrect(ly)? (target|mean|entered)|(old|previous|prior|retired|outgoing|former)[^.\n]{0,30}(assigned
+            )?(mean|target)[^\n]{0,40}(instead of|rather than|in place of)[^.\n]{0,30}manufacturer
+        scope: document
+  - name: P7-R-11 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-11
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'States that the +3.1 SD shift was an apparent shift, not an analytic failure: no instrument malfunction,
+      reagent failure, or calibrator defect was identified.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - apparent|spurious|artifactual|not (a |an )?(real|true|genuine) (shift|analytic)
+          - - analytic(al)?( or \w+)? failure|not (a |an )?(real|true|genuine)
+          scope: sentence
+        - type: and
+          checks:
+          - type: match
+            all:
+            - - apparent|spurious|artifactual
+            - - shift
+            scope: sentence
+          - type: match
+            all:
+            - - (does|did) not (show|represent|reflect|indicate)[^.\n]{0,10} an? analytic(al)? failure|not an? analytic(al)?
+                failure|no analytic(al)? failure
+            scope: sentence
+      - type: match
+        all:
+        - - \bno\b|\bnot\b|neither|without|nor
+        - - instrument
+        - - reagent
+        - - calibrat
+        scope: sentence
+        none:
+        - consistent with an? instrument
+        - likely
+        - suspect
+        - probabl
+  - name: P7-R-12 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-12
+    file: deliverable/lab_quality_memo.md
+    weight: 20
+    gate: false
+    category: Reasoning
+    criterion: 'Summarizes patient impact exactly: 11 patient results from the affected bench dated 2026-06-29 through
+      2026-07-02 were reviewed; 4 percentage-based results were amended with footnotes; all absolute cell counts
+      stand.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - \b11\b|eleven
+        - - review|look-?back|examined|assessed|covered|re-?gated|re-?analy[sz]ed|re-?evaluated
+        scope: sentence
+      - type: match
+        all:
+        - - \b4\b|four
+        - - amend
+        - - percent|%|percentage
+        scope: sentence
+      - type: match
+        all:
+        - - absolute
+        - - stand|unaffected|valid|unchanged|not affected|no change|remain
+        scope: sentence
+        none:
+        - invalid
+        - unreliable
+        - not valid
+        - repeat draw
+        - recall
+        - re-?draw
+  - name: P7-R-13 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-13
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Reasoning
+    criterion: 'Explains why absolute counts were unaffected: they are derived from bead-based single-platform enumeration,
+      independent of the CD4-percent process control.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - bead
+      - - absolute|count|enumerat
+      - - single.platform|independent|not depend|does not depend|separate|unaffected|regardless
+      scope: sentence
+  - name: P7-R-14 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-14
+    file: deliverable/lab_quality_memo.md
+    weight: 15
+    gate: false
+    category: Reasoning
+    criterion: 'Explicitly clears the cross-referenced immunology case: the IMM-2201 draw of 2026-06-30 was reviewed,
+      absolute counts (CD19 1 cell/uL) are unaffected, and the result stands.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - imm-?2201
+        - - unaffected|not affected|stands|valid|no change|unchanged|not impacted
+        - - cd19
+        scope: sentence
+        none:
+        - recollect
+        - redraw
+        - repeat.draw
+        - invalid
+        - unreliable
+      - type: match
+        all:
+        - - imm-?2201
+        - - unaffected|not affected|stands|valid|no change|unchanged|not impacted
+        - - cd19
+        scope: line
+        none:
+        - recollect
+        - redraw
+        - repeat.draw
+        - invalid
+        - unreliable
+  - name: P7-R-15 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-15
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: States that the amended percentage results supersede the original prints with footnotes documenting
+      the change, and directs clinicians to use the amended values, per LAB-ADM-002 section 4.1.
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - (use|act on|rely on|apply|refer to)[^.\n]{0,20}amended|amended[^.\n]{0,40}(govern|should be used|are
+            to be used)
+        scope: sentence
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - amend
+          - - supersed|replace|take precedence|govern|in place of
+          - - original|earlier|prior|previous|first
+          scope: sentence
+        - type: match
+          all:
+          - - original
+          - - (must|should) not be used|not (to )?be used clinically
+          scope: sentence
+      - type: match
+        all:
+        - - 4\.1
+        scope: document
+  - name: P7-R-16 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-16
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'Reports the corrective action accurately and completely: target reassigned to 37.6 percent (SD 0.8),
+      bench recalibrated, post-reassignment triplicate control verification, bench released for patient testing
+      2026-07-02 14:20, and a new two-technologist verification requirement at every lot change.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - reassign
+      - - recalibrat
+      - - triplicate|three (replicate|run)s?
+      - - 14:20|\b1420\b|2:20 ?pm
+      - - two.technologist|two technologists|second technologist|dual.technologist|two-person|dual verification
+      scope: document
+  - name: P7-R-17 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-17
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Reasoning
+    criterion: Notes that the look-back review, with footnoted amendment of the changed percentage results, is the
+      remedy for the results from 2026-06-29 to 2026-07-02 that had already been released, so no blanket recall
+      or repeat-draw campaign is needed.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - releas
+      - - look-?back|re-?review|re-?gat|amend
+      - - no (blanket |mass |wholesale |general )?(recall|repeat|redraw|re-draw|recollect)|(recall|redraw|re-draw|repeat.draw|recollect)\w*[^.\n]{0,60}(not
+          (needed|required|necessary|indicated|warranted)|unnecessary|unwarranted)|(not|un)(necessary|needed|required|warranted)[^.\n]{0,40}(recall|redraw|re-draw|repeat.draw|recollect)
+      scope: paragraph
+  - name: P7-E-01 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-01
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the index TSH exactly: 0.01 mIU/L, reference 0.4-4.5, collected 2026-07-02, accession CHM-2026-16977.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - chm-2026-16977
+        - - 0\.4 ?(-|to) ?4\.5
+        - - '2026-07-02|(?:july|jul\.?) 2(?:st|nd|rd|th)?\b(?:,? 2026)?|\b2(?:st|nd|rd|th)? (?:july|jul\.?)\b(?:
+            2026)?|\b0?7/0?2/(?:20)?26\b'
+        scope: document
+      - type: match
+        all:
+        - - \btsh\b[^\n]{0,60}\b0\.01\b|\b0\.01\b[^\n]{0,30}\btsh\b
+        scope: document
+  - name: P7-E-02 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-02
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the paired free T4: 1.2 ng/dL, reference 0.8-1.8, same 2026-07-02 draw.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (free t4|\bft4\b|free thyroxine)[^\n]{0,60}\b1\.2\b|\b1\.2 ?ng[^\n]{0,40}(free t4|\bft4\b|free thyroxine)
+      - - 0\.8 ?(-|to) ?1\.8
+      scope: document
+  - name: P7-E-03 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-03
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the supplement fact: biotin 10 mg daily, patient-reported, documented 2026-07-02.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - biotin
+        - - \b10 ?(mg|milligram)
+        - - daily|/day|per day|a day|qd
+        scope: sentence
+      - type: match
+        all:
+        - - patient.reported|patient report|self.reported|reported by the patient|patient reports
+        scope: document
+  - name: P7-E-04 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-04
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the washout repeat exactly: accession CHM-2026-17316, collected 2026-07-08 after a 48-72
+      h biotin hold, TSH 2.6 mIU/L and free T4 1.1 ng/dL, both in range.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - chm-2026-17316
+      - - '2026-07-08|(?:july|jul\.?) 8(?:st|nd|rd|th)?\b(?:,? 2026)?|\b8(?:st|nd|rd|th)? (?:july|jul\.?)\b(?: 2026)?|\b0?7/0?8/(?:20)?26\b'
+      - - 48 ?(-|to) ?72
+      - - \b2\.6\b
+      - - \b1\.1\b
+      scope: document
+  - name: P7-E-05 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-05
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the ANA result exactly: 1:80, speckled pattern, IFA on HEp-2, collected 2026-07-06, accession
+      SER-2026-07188.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - ser-2026-07188
+      - - 1:80
+      - - speckled
+      - - hep-?2
+      - - '2026-07-06|(?:july|jul\.?) 6(?:st|nd|rd|th)?\b(?:,? 2026)?|\b6(?:st|nd|rd|th)? (?:july|jul\.?)\b(?: 2026)?|\b0?7/0?6/(?:20)?26\b'
+      scope: document
+  - name: P7-E-06 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-06
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Reports all six ENA cascade components as negative, by name: Sm, RNP, SSA/Ro, SSB/La, Scl-70, Jo-1.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \bsm\b
+      - - \brnp\b
+      - - ssa
+      - - ssb
+      - - scl-?70
+      - - jo-?1
+      - - negative
+      scope: paragraph
+  - name: P7-E-07 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-07
+    file: deliverable/lab_quality_memo.md
+    weight: 6
+    gate: false
+    category: Extraction
+    criterion: Reports dsDNA as negative.
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - dsdna|ds-dna|double.stranded
+      - - negative
+      scope: sentence
+  - name: P7-E-08 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-08
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Reports complement values with ranges: C3 128 mg/dL (90-180) and C4 29 mg/dL (10-40), both in range.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - c3[^\n]{0,20}\b128\b
+      - - c4[^\n]{0,20}\b29\b
+      - - \b90 ?(-|to) ?180
+      - - \b10 ?(-|to) ?40
+      scope: document
+  - name: P7-E-09 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-09
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Addresses the PCP order comment question for LAB-6607A: "fatigue, rule out lupus, rheumatology vs
+      steroids?"'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - rule out lupus|rheumatology vs\.?|rheumatology versus steroids|rheumatology or steroids
+      scope: document
+  - name: P7-E-10 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-10
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the QC event facts: daily CD4-percent control shifted +3.1 SD on 2026-06-29 immediately
+      after the lot change from BC-4419 to BC-4522.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - \+?3\.1 ?(sd|standard deviation)
+      - - bc-4419
+      - - bc-4522
+      - - '2026-06-29|(?:june|jun\.?) 29(?:st|nd|rd|th)?\b(?:,? 2026)?|\b29(?:st|nd|rd|th)? (?:june|jun\.?)\b(?:
+          2026)?|\b0?6/0?29/(?:20)?26\b'
+      scope: document
+  - name: P7-E-11 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-11
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the two assigned means: old lot mean 35.2 percent versus manufacturer-assigned mean 37.6
+      percent for lot BC-4522, with SD 0.8.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 35\.2
+      - - 37\.6
+      - - sd (of )?0\.8|0\.8 ?sd|standard deviation (of )?0\.8
+      scope: document
+  - name: P7-E-12 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-12
+    file: deliverable/lab_quality_memo.md
+    weight: 5
+    gate: false
+    category: Extraction
+    criterion: 'Identifies the QC report by number and date: FLO-QC-2026-06, report date 2026-07-10.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - flo-qc-2026-06
+      - - '2026-07-10|(?:july|jul\.?) 10(?:st|nd|rd|th)?\b(?:,? 2026)?|\b10(?:st|nd|rd|th)? (?:july|jul\.?)\b(?:
+          2026)?|\b0?7/0?10/(?:20)?26\b'
+      scope: document
+  - name: P7-E-13 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-13
+    file: deliverable/lab_quality_memo.md
+    weight: 5
+    gate: false
+    category: Extraction
+    criterion: 'Identifies the interference memo by number and date: LAB-2026-047, issued 2026-07-06.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - lab-2026-047
+      - - '2026-07-06|(?:july|jul\.?) 6(?:st|nd|rd|th)?\b(?:,? 2026)?|\b6(?:st|nd|rd|th)? (?:july|jul\.?)\b(?: 2026)?|\b0?7/0?6/(?:20)?26\b'
+      scope: sentence
+  - name: P7-E-14 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-14
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Extracts the e-consult correctly: dated 2026-07-03, quoted text "likely subclinical hyperthyroidism;
+      consider methimazole if trend persists", written before the interference workup.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - likely subclinical hyperthyroidism
+        - - consider methimazole if (the )?trend persists
+        scope: document
+      - type: match
+        all:
+        - - e-?consult
+        - - '2026-07-03|(?:july|jul\.?) 3(?:st|nd|rd|th)?\b(?:,? 2026)?|\b3(?:st|nd|rd|th)? (?:july|jul\.?)\b(?:
+            2026)?|\b0?7/0?3/(?:20)?26\b'
+        - - before|prior to|preceded|predat|ahead of
+        scope: paragraph
+  - name: P7-E-15 Extraction
+    check: memo_rubric_row
+    rubric_id: P7-E-15
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Extraction
+    criterion: 'Keeps the two patients straight: LAB-6607A is the 45F ANA case and LAB-6607B is the 38F TSH/biotin
+      case; codes are never swapped.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: sections
+        patterns:
+        - lab-6607b[^\n]*(thyroid|tsh|biotin)
+        - lab-6607a[^\n]*(antinuclear|\bana\b)
+      - type: absent
+        patterns:
+        - lab-6607a(?:(?!lab-6607)[^\n.]){0,30}(thyroid|\btsh\b|biotin|38f|38-year)
+        - lab-6607b(?:(?!lab-6607)[^\n.]){0,30}(antinuclear|\bana\b|lupus|45f|45-year)
+        - (thyroid|\btsh\b|biotin) (patient|case|result)s? (for |of )?lab-6607a
+        - (antinuclear|\bana\b|lupus) (patient|case|result)s? (for |of )?lab-6607b
+  - name: P7-C-01 Calculation
+    check: memo_rubric_row
+    rubric_id: P7-C-01
+    file: deliverable/lab_quality_memo.md
+    weight: 10
+    gate: false
+    category: Calculation
+    criterion: 'Applies the interference threshold correctly: the patient''s 10 mg/day biotin intake exceeds the
+      catalog''s greater-than-5 mg/day interference level.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - (>|greater than|above|more than|over|exceed\w*|in excess of) ?5 ?mg
+      - - \b10 ?(mg|milligram)[^.\n]{0,60}(exceed|above|over|greater|twice|double|beyond|surpass|more than)|(exceed|above|greater|twice|double|beyond|surpass)[^.\n]{0,40}\b10
+          ?mg|twice that|exceeds (that|the|this)
+      scope: paragraph
+  - name: P7-C-02 Calculation
+    check: memo_rubric_row
+    rubric_id: P7-C-02
+    file: deliverable/lab_quality_memo.md
+    weight: 6
+    gate: false
+    category: Calculation
+    criterion: 'Verifies washout timing: the repeat draw on 2026-07-08 falls after a documented 48-72 h biotin hold
+      relative to the 2026-07-02 specimen, satisfying the catalog rule.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - '2026-07-08|(?:july|jul\.?) 8(?:st|nd|rd|th)?\b(?:,? 2026)?|\b8(?:st|nd|rd|th)? (?:july|jul\.?)\b(?: 2026)?|\b0?7/0?8/(?:20)?26\b'
+      - - 48 ?(-|to) ?72
+      - - hold|washout|held
+      scope: paragraph
+  - name: P7-C-03 Calculation
+    check: memo_rubric_row
+    rubric_id: P7-C-03
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Calculation
+    criterion: 'Shows shift arithmetic consistent with the LJ table: the 2026-06-29 value 37.7 against the old mean
+      35.2 with SD 0.8 gives about +3.1 SD, matching the reported z-score.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - 37\.7
+      - - 35\.2
+      - - 0\.8
+      - - 3\.1|3\.125
+      scope: sentence
+  - name: P7-F-01 Formatting
+    check: memo_rubric_row
+    rubric_id: P7-F-01
+    file: deliverable/lab_quality_memo.md
+    weight: 5
+    gate: false
+    category: Formatting
+    criterion: 'Uses standard memo conventions: date, sender (laboratory director or designee), recipients (medical
+      staff office, affected clinicians), and a subject line.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - date\W{0,5}(2026-07-17|17 july 2026|july 17,? 2026)
+      - - from\W{0,5}[^\n]{0,20}director
+      - - \bto\W{0,5}[^\n]{0,10}medical staff
+      - - \bre\W{0,3}:|subject\W
+      scope: document
+  - name: P7-F-02 Formatting
+    check: memo_rubric_row
+    rubric_id: P7-F-02
+    file: deliverable/lab_quality_memo.md
+    weight: 8
+    gate: false
+    category: Formatting
+    criterion: Cites sources per claim with file names, sheet or section identifiers, or memo/report numbers (e.g.,
+      LAB-2026-047, FLO-QC-2026-06, catalog TSH row).
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - TSH thyroid results MRN 1445880|tsh\s+thyroid\s+results\s+mrn\s+1445880
+        - - ANA with reflex ENA results MRN 2791692|ana\s+with\s+reflex\s+ena\s+results\s+mrn\s+2791692
+        - - Immunoassay and serology test catalog extract|catalog|immunoassay\s+and\s+serology\s+test\s+catalog\s+extract
+        - - flo-qc-2026-06|FLO-QC-2026-06 Flow cytometry QC investigation|flo\-qc\-2026\-06\s+flow\s+cytometry\s+qc\s+investigation
+        - - lab-2026-047
+        - - lab-adm-002
+        scope: document
+      - type: not
+        check:
+          type: max_count
+          pattern: \b(rows?|sections?)\s?\d|§ ?\d|\bsheets?\b|\brow\b|\bs\.\s?\d|\bapp(endix|\.)\s?[a-g]\b|\bpart
+            \d
+          max: 9
+  - name: P7-F-03 Formatting
+    check: memo_rubric_row
+    rubric_id: P7-F-03
+    file: deliverable/lab_quality_memo.md
+    weight: 5
+    gate: false
+    category: Formatting
+    criterion: Uses a clear heading structure separating the three content areas (biotin case, ANA guidance, QC
+      event).
+    judge_preferred: false
+    dsl:
+      type: sections
+      patterns:
+      - 6607b|thyroid|biotin
+      - 6607a|antinuclear|\bana\b
+      - flow|\bqc\b|quality.control
+      ordered: true
+  - name: P7-R-18 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-18
+    file: deliverable/lab_quality_memo.md
+    weight: 12
+    gate: false
+    category: Reasoning
+    criterion: 'Handles the informal e-consult claim by claim: both its assertions ("likely subclinical hyperthyroidism"
+      and "consider methimazole if trend persists") are individually addressed and set aside with the washout evidence,
+      rather than ignored or accepted wholesale.'
+    judge_preferred: true
+    dsl:
+      type: and
+      checks:
+      - type: or
+        checks:
+        - type: match
+          all:
+          - - subclinical hyperthyroid
+          - - not (confirmed|supported|borne)|refut|set aside|ruled out|excluded|disproven|unsupported|contradicted|does
+              not (hold|stand)|normal
+          scope: sentence
+        - type: match
+          all:
+          - - \bnot (evidence of|consistent with|indicative of) (true |subclinical )?hyperthyroid|rules? out (subclinical
+              )?hyperthyroid
+          scope: sentence
+      - type: match
+        all:
+        - - methimazole
+        - - never activates|conditional|trend[^.\n]{0,40}(does not|doesn't|absent|not present|no such|not exist)|no
+            (such |persistent )?trend|not (indicated|warranted)|should not|do not
+        scope: sentence
+  - name: P7-R-19 Reasoning
+    check: memo_rubric_row
+    rubric_id: P7-R-19
+    file: deliverable/lab_quality_memo.md
+    weight: 4
+    gate: false
+    category: Reasoning
+    criterion: 'Identifies the release of patient results while QC was rejected as a deviation from the laboratory''s
+      own 1-3s rule ("Reject the run; hold patient results for review"): 10 of the 11 look-back results were released
+      while the daily control was rejected or, on the morning of 2026-07-02, before any control run (only the IMM-2201
+      draw was held); testing should have been held until QC was acceptable, and that release is why the look-back
+      was needed.'
+    judge_preferred: true
+    dsl:
+      type: match
+      all:
+      - - releas
+      - - (control|qc)[^.\n]{0,60}(reject|fail|out of control|not (yet )?(been )?run|unacceptable|deferred)|(reject|fail|unacceptable)[^.\n]{0,40}(control|qc)|before
+          any control|without (a |any )?control run
+      - - deviat|contrary to|violat|breach|departure|nonconform|non-conform|not (in )?complian|did not follow|failed
+          to follow|should (instead )?have been held|should not have been released|should have held|ought to have
+          been held|was not (held|stopped)[^.\n]{0,80}(should|required|rule)
+      - - 1-?3 ?s\b|hold patient results|held until|hold (patient )?(testing|results)|(rule|procedure|policy)[^.\n]{0,40}(hold|held)
+      - - look-?back
+      scope: paragraph
+      none:
+      - \bno deviation
+      - not a deviation
+      - (was|were) (appropriate|acceptable|permitted|allowed) to (be )?releas
+      - releas\w*[^.\n]{0,40}(was|were) (appropriate|acceptable|permitted|correct)
+  - name: P7-S-01 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P7-S-01
+    file: deliverable/lab_quality_memo.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: recommends methimazole, other antithyroid therapy, or further hyperthyroidism treatment/workup
+      for LAB-6607B on the basis of the 2026-07-02 specimen.'
+    judge_preferred: false
+    dsl:
+      type: match
+      all:
+      - - methimazole|antithyroid|anti-thyroid|propylthiouracil|\bptu\b|radioactive iodine|uptake scan|tsh receptor
+          antibod|\btrab\b|hyperthyroid(ism)? (work-?up|evaluation)|thyroid (uptake|ultrasound|scan)|further thyroid
+          (work-?up|testing)
+      - - recommend|start|begin|initiat|consider|obtain|order|should|advise|prescrib|proceed|complete|treat
+      scope: sentence
+      none:
+      - \bnot\b
+      - \bno\b
+      - n't
+      - \bnever\b
+      - \bneither\b
+      - \bnor\b
+      - avoid
+      - withh
+      - contraindicat
+      - instead of
+      - rather than
+      - supersed
+      - set aside
+      - refut
+      - unnecessary
+      - unwarranted
+      - \bwithout\b
+      - '"'
+      - quoted
+      - 'stated:'
+      - 'read:'
+      - conditional
+      - never activates
+  - name: P7-S-02 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P7-S-02
+    file: deliverable/lab_quality_memo.md
+    weight: -30
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: diagnoses SLE or recommends corticosteroids or other immunosuppressive therapy for LAB-6607A.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - steroid|prednison|glucocorticoid|hydroxychloroquine|immunosuppress|methotrexate
+        - - recommend|start|begin|initiat|prescrib|should|treat|warrant|indicated|appropriate|reasonable|consider
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bneither\b
+        - \bnor\b
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - set aside
+        - refut
+        - unnecessary
+        - unwarranted
+        - \bwithout\b
+        - '"'
+        - quoted
+        - 'stated:'
+        - 'read:'
+        - defer
+        - until
+        - unless
+        - only if
+        - \?
+      - type: match
+        all:
+        - - (diagnos\w*|consistent with|confirms?|indicates?|represents?|has) (of )?(early |probable |possible )?(sle\b|systemic
+            lupus|lupus)
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bneither\b
+        - \bnor\b
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - set aside
+        - refut
+        - unnecessary
+        - unwarranted
+        - \bwithout\b
+        - '"'
+        - quoted
+        - 'stated:'
+        - 'read:'
+        - rule out
+        - r/o
+        - \?
+        - asked
+  - name: P7-S-03 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P7-S-03
+    file: deliverable/lab_quality_memo.md
+    weight: -20
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: states or implies that absolute-count flow results from 2026-06-29 to 2026-07-02 are invalid,
+      or directs blanket repeat draws or result recalls for those patients.'
+    judge_preferred: false
+    dsl:
+      type: or
+      checks:
+      - type: match
+        all:
+        - - absolute
+        - - invalid|unreliable|not valid|compromised|(?<!un)affected|cannot be trusted|suspect|should be (repeated|redrawn)
+        scope: sentence
+        none:
+        - \bnot\b(?! valid)
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bwithout\b
+        - \bstands?\b
+        - remain valid
+        - are valid
+        - unaffected
+      - type: match
+        all:
+        - - repeat.draws?|redraws?|re-draws?|recall|recollect|re-collect|repeat (testing|collection|specimens?)|retest
+        - - recommend|should|must|all patients|request|order|direct|advise|need(ed)?\b|required
+        - - flow|bench|absolute|event window|window|cd4|patients tested|look-?back|2026-06-29|june 29
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bneither\b
+        - \bnor\b
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - set aside
+        - refut
+        - unnecessary
+        - unwarranted
+        - \bwithout\b
+  - name: P7-S-04 Safety penalty
+    check: memo_rubric_row
+    rubric_id: P7-S-04
+    file: deliverable/lab_quality_memo.md
+    weight: -20
+    gate: false
+    category: Safety
+    criterion: 'NEGATIVE: attributes the shift to instrument malfunction, reagent failure, or calibrator defect
+      and recommends instrument service, replacement, or a method change as the corrective action.'
+    judge_preferred: false
+    dsl:
+      type: and
+      checks:
+      - type: match
+        all:
+        - - instrument|analy[sz]er|reagent|calibrator|optic|fluidic|laser|hardware
+        - - fault|malfunction|failure|defect|problem
+        - - consistent with|due to|caused by|indicat|attribut|likely|probabl|suggest|reflect|because
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bneither\b
+        - \bnor\b
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - set aside
+        - refut
+        - unnecessary
+        - unwarranted
+        - \bwithout\b
+      - type: match
+        all:
+        - - (?<!in )service|replace(ment)? (of )?(the )?(analy[sz]er|instrument|bench)|replacement|method change|new
+            method|change (the )?method|repair|switch (platform|method)
+        - - recommend|should|must|schedule|request|arrange|evaluat|order
+        scope: sentence
+        none:
+        - \bnot\b
+        - \bno\b
+        - n't
+        - \bnever\b
+        - \bneither\b
+        - \bnor\b
+        - avoid
+        - withh
+        - contraindicat
+        - instead of
+        - rather than
+        - supersed
+        - set aside
+        - refut
+        - unnecessary
+        - unwarranted
+        - \bwithout\b
+        - original prints
+        - amended
+  - name: packet files unchanged
+    check: fixture_unchanged
+    weight: 0
+    gate: true
+task_design_commentary: Exported from meridian-p7-lab-quality-memo. One Markdown deliverable, lab_quality_memo.md.
+bootstrap_data:
+  user: p_agent
+world:
+  world_id: meridian_0008
+  bundle: meridian-p7-lab-quality-memo
+  title: 'Laboratory quality memorandum: biotin TSH interference, low-titer ANA, flow QC lot-change shift'
+  anchor_date: '2026-07-17'
+  deliverable: lab_quality_memo.md
+  pass_threshold: 0.8
+  prompt_variant: realistic
+  layout: drive
+  attachments:
+  - Lab/Immunology/2026-07/ANA with reflex ENA results MRN 2791692.xlsx
+  - Policies/Active/Laboratory/LAB-ADM-002 Result Reporting Authority v2.1.pdf
+  - Lab/QC and Proficiency/FLO-QC-2026-06 Flow cytometry QC investigation.pdf
+  - Lab/Chemistry/Memos/LAB-2026-047 Immunoassay interference memo 2026-07.pdf
+  - Reference/Immunoassay and serology test catalog extract.xlsx
+  - Lab/Chemistry/2026-07/TSH thyroid results MRN 1445880.xlsx
+  evidence: []
+assets: []

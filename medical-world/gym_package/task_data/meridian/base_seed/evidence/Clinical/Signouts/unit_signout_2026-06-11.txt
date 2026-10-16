@@ -1,0 +1,36 @@
+UNIT SIGNOUT (NIGHTS TO DAYS)
+Date/time: 2026-06-11 07:51
+Resident: night float.  For: day services, 2 South / 5 South / Behavioral Health 6 West / ED
+
+2 SOUTH
+- Nothing new. One discharge delayed for transport.
+
+5 SOUTH WOMEN'S HEALTH
+- MRN 4959011, 94F, continues improved, therapy sessions going well, discharge planning toward rehabilitation facility. If the bed at the rehab is not available this week, social work will call.
+
+BEHAVIORAL HEALTH 6 WEST
+- MRN 5232985, 36F, ECG repeated, QTc 452 and OK. Continue current dose.
+- MRN 3618642, 95M, fall at 02:30 with no head strike on the bed-side exam; neuro checks every 2 hours until noon. If any new confusion beyond baseline get a CT head and call me.
+
+ED
+- MRN 5431017, 55F, abdominal pain, lipase 640, ultrasound shows gallstones, surgery consulted. NPO. Probably just needs fluids and pain control, then surgery clinic. Disposition by the surgical team.
+- MRN 8257199, 44M, motorcycle crash, rib fractures x3, admitted to trauma, not medicine.
+
+Heads up: LIS slow around 06:15 for 10 minutes, resolved.
+
+OVERNIGHT EVENTS:
+- 2 South: quiet. One patient with chest discomfort relieved by nitroglycerin, ECG unchanged and troponin flat.
+- 6 West: a patient refused the 21:00 dose, accepted at 23:50. A second patient had a normal ECG after palpitations.
+- The ED abdominal pain patient got 1 L lactated Ringer and 4 mg morphine at 04:05, pain now 3 out of 10. Surgery asked for a repeat lipase at 12:00 and for the patient to stay NPO until they see her.
+
+PENDING AT SIGNOUT:
+- Liver panel on the ED patient: AST 58, ALT 61, bilirubin 1.4, alkaline phosphatase 112. Repeat at the 12:00 draw.
+- Rehab facility call back about the 94 year old expected before noon.
+- Neuro checks on 6 West fall patient continue every 2 hours, last at 07:10, no change from baseline.
+- 2 South discharge awaiting transport at 09:15, family here.
+
+LAB NOTE: LIS slowness this morning delayed the 06:00 chemistry set by about 10 minutes, nothing was lost.
+
+BED STATUS: house at 91 percent, 3 beds on 2 South, 2 on 5 South.
+
+Done 07:51.

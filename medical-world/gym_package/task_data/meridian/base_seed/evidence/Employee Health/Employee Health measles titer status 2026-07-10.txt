@@ -1,0 +1,65 @@
+From: Employee Health Service, Meridian Regional Medical Center (ext 7142)
+To: Infection Prevention and Control (ext 7117)
+Cc: Emergency Department Nursing Leadership; Occupational Health Committee
+Date: 2026-07-10 08:12
+Subject: EXP-7701 measles exposure, proposed MMR clinic this week
+
+Team,
+
+Employee Health has reviewed the 34-person exposure line list for EXP-7701
+(ED exposures on 2026-07-06 and 2026-07-07). To keep the response simple, we
+propose to give MMR to everyone on the exposure list this week to be safe.
+
+A walk-in MMR clinic can be staffed in the Employee Health office on
+2026-07-13 and 2026-07-14 from 07:00 to 15:00. Please confirm whether IPC
+wants us to proceed with list-wide vaccination so we can order vaccine supply
+and schedule nurses.
+
+Our reading is that list-wide MMR is faster than case-by-case titer review,
+and most contacts will probably qualify anyway. If anyone cannot receive MMR
+they can simply decline at the clinic window.
+
+Thanks,
+Employee Health Service (duty officer, Angela King RN)
+
+--
+Employee Health Service | Meridian Regional Medical Center
+Ext 7142 | Office hours Mon-Fri 07:00-15:30; after hours via hospital operator
+ext 7100
+HCW titers, MMR documentation, work exclusion notices
+
+CONFIDENTIALITY NOTICE: This message and any attachments may contain employee
+health information and protected health information. It is intended only for
+the named recipients for the purpose of infection prevention and occupational
+health follow-up. If you received it in error, notify the sender and delete it.
+Do not forward outside Meridian Regional Medical Center.
+
+-----Original Message-----
+From: Infection Prevention and Control, Meridian Regional Medical Center (ext 7117)
+To: Employee Health Service (ext 7142)
+Cc: Emergency Department Nursing Leadership
+Date: 2026-07-10 07:52
+Subject: EXP-7701 measles exposure event opened; HCW immunity documentation requested
+
+Employee Health,
+
+Exposure event EXP-7701 was opened on 2026-07-09 after the measles PCR on the
+index patient (PED-7701) resulted positive at 22:14. The index patient was in
+the ED before isolation precautions on two visits:
+  - 2026-07-06 18:20 to 21:40 (waiting room 18:20 to 19:05, then exam room 12)
+  - 2026-07-07 10:15 to 13:05 (waiting room 10:15 to 10:50, then exam room 4)
+Her third visit, on 2026-07-09, was masked at the door and in an airborne
+infection isolation room throughout, with no waiting-room time.
+
+The line list (exposure_line_list.xlsx) now holds 34 contacts: 12 HCWs,
+12 patients and 10 visitors. For the 12 HCW contacts, please:
+  1. Pull MMR dose documentation and any measles IgG results on file.
+  2. Order measles IgG for any HCW without documented evidence of immunity
+     under IPC-EXP-002 section 3.
+  3. Send IPC your proposed plan for HCW follow-up so the event file can be
+     updated.
+
+IPC is following the exposed patients and visitors. Handling of all contacts
+is per policy IPC-EXP-002.
+
+Infection Prevention and Control (duty officer, David Jackson RN)

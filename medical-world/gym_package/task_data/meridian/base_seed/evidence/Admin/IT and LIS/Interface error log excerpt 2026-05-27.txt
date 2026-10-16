@@ -1,0 +1,40 @@
+INTERFACE ENGINE - ERROR/WARNING EXCERPT (printer export)
+Host: lis-ie-02   Channel group: HL7 outbound results, HL7 inbound orders
+Window: 2026-05-26 18:00:00 to 2026-05-27 06:00:00      Printed 2026-05-27 06:31 by Helen Johnson
+
+2026-05-26 19:12:44 WARN  OUT-RES   retry 1/3  destination busy  msg 000481772
+2026-05-26 19:12:59 INFO  OUT-RES   delivered on retry 2  msg 000481772
+2026-05-26 20:47:03 WARN  IN-ORD    segment PV1 missing visit number, order held for review  msg 000482219
+2026-05-26 20:49:31 INFO  IN-ORD    order released by manual correction (Helen Johnson remote)  msg 000482219
+2026-05-26 23:08:17 WARN  OUT-RES   ACK delayed 11 s (threshold 8 s)  msg 000483004
+2026-05-27 01:35:52 WARN  IN-ORD    duplicate order id from record system, second copy dropped  msg 000483655
+2026-05-27 02:10:09 INFO  PURGE     monthly molecular raw file purge finished, 0 errors
+2026-05-27 03:26:40 ERROR OUT-RES   destination refused connection  msg 000484102
+2026-05-27 03:26:55 WARN  OUT-RES   retry 1/3  msg 000484102
+2026-05-27 03:27:25 INFO  OUT-RES   delivered on retry 2  msg 000484102
+2026-05-27 04:44:12 WARN  IN-ORD    unknown location code "5S-WH" mapped to default, order accepted  msg 000484690
+2026-05-27 05:51:37 INFO  HEALTH    queue depth 3, oldest message age 4 s
+
+Summary: 1 error (self-resolved), 5 warnings, 0 held results at 06:00.
+Action: location code 5S-WH to be added to the mapping table (Helen Johnson note: raised with record system team).
+
+Channel summary for the window
+Channel      Messages    Errors  Warnings  Retries  Median ACK (s)
+OUT-RES      4812        1       3         4        1.4
+IN-ORD       3977        0       2         0        0.9
+ADT-FEED     1260        0       0         0        0.6
+OUT-BB       318         0       0         0        1.1
+
+Notes on individual entries
+- msg 000481772, 000483004: brief slowness on the outbound results channel during the evening result peak. No action needed.
+- msg 000482219: inbound order arrived with an empty visit number in the PV1 segment. Order held by rule; released after Helen Johnson filled the field from the ADT feed.
+- msg 000483655: the record system sent the same order identifier twice within 4 seconds. The duplicate was dropped by the engine as designed and the single copy was filed.
+- msg 000484102: the receiving system refused the connection for 30 seconds during its own nightly maintenance. Delivered on retry 2.
+- msg 000484690: location code 5S-WH is not in the mapping table. Orders from that location are mapped to the default location, which sends results to the central unit queue instead of the unit view. Helen Johnson to correct with the record system team.
+
+Engine health at 06:00
+- CPU 21 percent, memory 48 percent, disk 61 percent. Certificate expiry 2026-09-14 (renewal ticket already created).
+- Last backup completed 02:45 without errors.
+- No stuck messages and no channels in a stopped state.
+
+Printed 2026-05-27 06:31 by Helen Johnson. Kept with the daily interface checks in the LIS on-call binder.

@@ -1,0 +1,56 @@
+CHEMISTRY ANALYZER DAILY QC EXPORT
+Analyzer ID ........ CH-2 (core chemistry, module 2)
+Software ........... v7.3.0
+Export generated ... 2026-07-09 07:34
+Shift .............. Night to day handover
+Operator ........... TECH 11
+Reagent pack check . all packs on board within onboard stability
+
+CONTROL MATERIAL
+  Level 1 lot ..... QC1-26-0412   exp per vial label
+  Level 2 lot ..... QC2-26-0413   exp per vial label
+  Run times ........ L1 06:48   L2 06:51
+
+RESULTS (mean / SD from the 20-day cumulative)
+  test    units    L1_obs   L1_mean   L1_SD   L1_z    L2_obs   L2_mean   L2_SD   L2_z    status
+  Na      mmol/L   128.0    127.6     0.9     +0.4    148.0    148.3     1.1     -0.3    PASS
+  K       mmol/L   3.1      3.12      0.06    -0.3    6.2      6.18      0.08    +0.3    PASS
+  Cl      mmol/L   88       88.4      1.1     -0.4    108      107.6     1.3     +0.3    PASS
+  CO2     mmol/L   14.2     14.6      0.5     -0.8    32.9     32.3      0.7     +0.9    PASS
+  BUN     mg/dL    11.6     11.4      0.4     +0.5    58.0     57.2      1.5     +0.5    PASS
+  Creat   mg/dL    0.82     0.80      0.03    +0.7    5.21     5.15      0.12    +0.5    PASS
+  Gluc    mg/dL    62       61.4      1.8     +0.3    268      265.0     5.3     +0.6    PASS
+  Ca      mg/dL    7.4      7.3       0.2     +0.5    12.9     12.7      0.3     +0.7    PASS
+  Mg      mg/dL    1.2      1.21      0.04    -0.3    3.9      3.84      0.09    +0.7    PASS
+  Phos    mg/dL    2.6      2.54      0.10    +0.6    8.6      8.50      0.21    +0.5    PASS
+  AST     U/L      34       33.1      1.9     +0.5    211      205.0     8.4     +0.7    PASS
+  ALT     U/L      28       28.6      1.6     -0.4    190      187.0     7.0     +0.4    PASS
+  ALP     U/L      72       70.8      3.1     +0.4    355      348.0     12.0    +0.6    PASS
+  TBil    mg/dL    0.7      0.68      0.05    +0.4    7.9      7.76      0.20    +0.7    PASS
+  Alb     g/dL     2.6      2.62      0.07    -0.3    4.9      4.85      0.10    +0.5    PASS
+  TP      g/dL     4.4      4.37      0.10    +0.3    7.6      7.52      0.15    +0.5    PASS
+  Lipase  U/L      21       20.2      1.6     +0.5    287      279.0     9.8     +0.8    PASS
+  Lactate mmol/L   1.1      1.08      0.06    +0.3    5.4      5.31      0.14    +0.6    PASS
+  Li      mmol/L   0.62     0.60      0.03    +0.7    2.41     2.40      0.07    +0.1    PASS
+
+WESTGARD CHECK
+  1-3s .... no violations
+  2-2s .... no violations (across levels and within level)
+  R-4s .... no violations
+  4-1s .... no violations
+  10-x .... no violations; 10 consecutive L2 glucose values above mean (cumulative bias +0.6 SD) flagged INFORMATIONAL only
+
+CALIBRATION STATUS
+  Last full calibration, Na/K/Cl (ISE) ... 2026-07-06 05:58
+  Last full calibration, lipase ......... 2026-06-29 06:40   next due 2026-07-27
+  Last reagent lot change ............... AST, ALT (new lot 2026-07-07 06:15) verified with three patient pairs, bias within 4 percent
+
+MAINTENANCE LOG
+  2026-07-08 22:14  probe wash and cuvette check, daily, complete
+  2026-07-08 22:31  ISE electrode conditioning complete
+  2026-07-09 05:49  water quality check 0.3 uS/cm, within limit
+  2026-07-09 06:02  reagent inventory: lipase pack at 22 percent, replacement requested from stock room
+
+COMMENTS
+  Glucose level 2 drift noted. Technologist TECH 11 will watch the next three days; if the 10-x flag reaches 12 consecutive values the group lead will request a fresh vial of level 2 material from the refrigerator rotation. Patient testing released at 06:56 after QC review.
+  Reviewed by Michael Baker MD, 2026-07-09 09:12.

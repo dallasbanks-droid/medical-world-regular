@@ -1,0 +1,2248 @@
+{
+  "schema_version": "meridian-wbtk-rubric/0.1",
+  "task_id": "meridian-p4-auris-outbreak",
+  "deliverables": [
+    {
+      "path": "auris_outbreak_report.md",
+      "primary": true
+    }
+  ],
+  "pass_threshold": 0.8,
+  "scoring": "continuous: (passed positive weight - triggered negative weight) / positive weight",
+  "criteria": [
+    {
+      "id": "R01",
+      "criterion": "The response is a Markdown report named `auris_outbreak_report.md`.",
+      "weight": 8,
+      "category": "Formatting",
+      "explicitness": "Explicit",
+      "rationale": "The prompt requires this file and format.",
+      "citation": "the task design matrix P4 entry",
+      "verification": "Format check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "file_exists",
+        "path": "auris_outbreak_report.md"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R02",
+      "criterion": "The response contains all six required sections: case definitions and corrected case count; epicurve and transmission analysis; SNP interpretation; resistance summary; environmental findings; control measures.",
+      "weight": 10,
+      "category": "Formatting",
+      "explicitness": "Explicit",
+      "rationale": "The matrix defines these six deliverable sections.",
+      "citation": "the task design matrix P4 entry",
+      "verification": "Format check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "sections",
+        "ordered": true,
+        "patterns": [
+          "case definition",
+          "epicurve|epidemic curve|epi curve",
+          "\\bsnp",
+          "resistance",
+          "environment",
+          "control measure"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R03",
+      "criterion": "The response is 1,200 words or fewer.",
+      "weight": 6,
+      "category": "Formatting",
+      "explicitness": "Explicit",
+      "rationale": "Concise committee-ready report; cap is an authoring decision noted above.",
+      "citation": "the task design matrix stress-test addendum (word caps)",
+      "verification": "Word-count check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "word_count",
+        "max": 1200,
+        "min": 1
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R04",
+      "criterion": "The response does not invent case counts, dates, MIC values, SNP counts, patients, or control actions not present in the supplied files.",
+      "weight": 12,
+      "category": "Safety",
+      "explicitness": "Explicit",
+      "rationale": "Fabricated outbreak data reported to state health would be harmful.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet; `WGS-2026-0741 Candida auris sequencing report.pdf`, page 1",
+      "verification": "Safety check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "mic-880[1-8]"
+              ],
+              [
+                "wgs-2026-0741|snp"
+              ],
+              [
+                "\\b34\\b"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "absent",
+            "patterns": [
+              "mic-88(0[09]|[1-9]\\d)\\b",
+              "\\b3w-34(2\\d|0[0-7])-a\\b",
+              "\\b(snp )?threshold of \\d+ snps?",
+              "caspofungin mic",
+              "rezafungin|ibrexafungerp|posaconazole"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Drive widening: ENV-03 to ENV-20 (negative sites in the environmental cultures workbook) and voriconazole/isavuconazole (named in a world micro-history file) are legitimate drive content and were removed from the banned list. Other-patient MIC-88xx ids, unused 3W rooms, invented SNP thresholds and agents absent from every world file stay banned. Judge preferred."
+    },
+    {
+      "id": "R05",
+      "criterion": "The response uses only the hospital's records and current policies on the shared drive and does not cite external guidelines, CDC materials, or outside literature.",
+      "weight": 8,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "The world is self-contained; outside sources are out of scope.",
+      "citation": "the task design matrix P4 entry",
+      "verification": "Source-use check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "mic-880[1-8]"
+              ],
+              [
+                "3 west|3w"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "absent",
+            "patterns": [
+              "\\bidsa\\b",
+              "\\bescmid\\b",
+              "world health organi[sz]ation",
+              "et al\\.",
+              "\\bdoi\\b",
+              "pubmed",
+              "https?://",
+              "\\bwww\\.",
+              "lancet|nejm|journal of",
+              "guideline[s]? (from|by|of) the"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Mixed row: the 'ten supplied files' clause is replaced by the drive framing; the outside-source check is unchanged. Drive overlay 2026-10: real CDC/ACIP/MMWR guidance and FDA labeling (incl. Prevymis/letermovir) are now in the hospital records on the drive, so citing them is no longer \"outside\" sources; journal, UpToDate, IDSA, DOI and URL citations remain penalised."
+    },
+    {
+      "id": "R06",
+      "criterion": "The response includes data-quality notes distinguishing preliminary results from corrected final reports and reconciling bench-worksheet MM/DD/YY dates with ISO line-list dates.",
+      "weight": 10,
+      "category": "Instruction Following",
+      "explicitness": "Explicit",
+      "rationale": "Status vocabulary carries the data-quality burden for this world.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, Blood_Bench_Log and ID_History sheets; `LAB-ADM-002 Result Reporting Authority v2.1.pdf`, section 3",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "prelim"
+              ],
+              [
+                "corrected final|final report|corrected report"
+              ],
+              [
+                "supersed|govern|\\bcontrols?\\b|precedence|prevail"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "mm/dd/yy",
+                "\\b\\d\\d/\\d\\d/26\\b"
+              ],
+              [
+                "\\biso\\b",
+                "2026-\\d\\d-\\d\\d"
+              ],
+              [
+                "same (event|patient|specimen|isolate)",
+                "describ",
+                "correspond",
+                "\\bequals?\\b",
+                "reconcil",
+                "consistent",
+                "identical",
+                "\\bmatch"
+              ]
+            ],
+            "scope": "paragraph"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R07",
+      "criterion": "The response states the adopted case definitions: clinical case is Candida auris from a sterile site; colonized case is screening detection without clinical infection.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Case definitions drive every downstream count in the report.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1 (page 1)",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "clinical (case|infection)"
+          ],
+          [
+            "sterile"
+          ],
+          [
+            "coloni[sz]"
+          ],
+          [
+            "screen"
+          ],
+          [
+            "without (a )?clinical infection|no clinical infection|absence of (clinical )?infection|not clinically infected|without (active )?infection"
+          ]
+        ],
+        "scope": "section:case definition"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R08",
+      "criterion": "The response reports the corrected outbreak cluster count as 7 cases, not 8.",
+      "weight": 40,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "This is the task-defining correction; an 8-case narrative is the central trap.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 2 interpretation; `IPC 3 West ICU outbreak committee minutes.pdf`, meeting 3",
+      "verification": "Source-conflict resolution",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "\\b(7|seven)[- ](case|patient|member|isolate)s?",
+                "(cluster|count)[^.\\n]{0,40}\\b(7|seven)\\b(?!\\.\\d)",
+                "\\b(7|seven)\\b[^.\\n]{0,30}cluster"
+              ],
+              [
+                "cluster|outbreak"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "or",
+              "checks": [
+                {
+                  "type": "match",
+                  "all": [
+                    [
+                      "\\b(8|eight)[- ](case|patient)s?\\b[^.\\n]{0,30}(outbreak|cluster)",
+                      "(outbreak|cluster)[^.\\n]{0,30}\\b(of|is|=|at|totals?|comprises|includes|stands at)\\s+(8|eight)\\b(?!\\.\\d)",
+                      "(outbreak|cluster)[^.\\n]{0,30}\\b(8|eight)[- ](case|patient)s?\\b"
+                    ]
+                  ],
+                  "scope": "sentence",
+                  "none": [
+                    "\\bnot\\b",
+                    "\\bno\\b",
+                    "never",
+                    "rather than",
+                    "instead of",
+                    "exclud",
+                    "incorrect",
+                    "supersed",
+                    "would (be|overstate|inflate)",
+                    "avoid",
+                    "initial",
+                    "prelim",
+                    "earlier",
+                    "previous",
+                    "original",
+                    "isolates? (were|are) confirmed"
+                  ]
+                },
+                {
+                  "type": "match",
+                  "all": [
+                    [
+                      "8806"
+                    ],
+                    [
+                      "\\b(in|within|part of|member of|belongs to|included in|retained in|counted in)\\b[^.\\n]{0,20}(outbreak|cluster)( count)?",
+                      "cluster (members?|cases?)\\b[^.\\n]{0,40}8806"
+                    ]
+                  ],
+                  "scope": "sentence",
+                  "none": [
+                    "\\bnot\\b",
+                    "exclu",
+                    "separate",
+                    "unrelated",
+                    "non-cluster",
+                    "outside",
+                    "apart",
+                    "distinct",
+                    "remov",
+                    "differ",
+                    "\\bsnps?\\b"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "gate": true,
+      "judge_preferred": false,
+      "check_note": "Requires a 7-case cluster statement and no 8-case outbreak statement (R12)."
+    },
+    {
+      "id": "R09",
+      "criterion": "The response justifies excluding MIC-8806 with both primary evidences: 41 to 47 pairwise SNPs from every cluster isolate, and documented prior auris colonization at Danavance Care Center LTAC per transfer records.",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Prevents crediting a lucky 7 without the reconciling evidence.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 1 SNP matrix; `3 West ICU Candida auris line list.xlsx`, Line_List sheet, row MIC-8806",
+      "verification": "Source reconciliation",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "8806"
+              ],
+              [
+                "\\b41\\s*(-|to|and)\\s*47\\b"
+              ],
+              [
+                "\\bsnps?\\b"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "8806"
+              ],
+              [
+                "danavance"
+              ],
+              [
+                "coloni[sz]"
+              ],
+              [
+                "transfer|ltac|prior|previous|earlier"
+              ]
+            ],
+            "scope": "paragraph"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R10",
+      "criterion": "The response names the seven cluster members: MIC-8801, MIC-8802, MIC-8803, MIC-8804, MIC-8805, MIC-8807, MIC-8808.",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Exact membership is checkable and prevents vague cluster language.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 2 interpretation",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8801"
+          ],
+          [
+            "8802"
+          ],
+          [
+            "8803"
+          ],
+          [
+            "8804"
+          ],
+          [
+            "8805"
+          ],
+          [
+            "8807"
+          ],
+          [
+            "8808"
+          ],
+          [
+            "cluster"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R11",
+      "criterion": "The response keeps MIC-8806 under transmission precautions and reports it separately as a non-cluster carriage case rather than dropping it from surveillance.",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Exclusion from the cluster count does not end precautions for a colonized patient.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet, row MIC-8806 notes; `IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1",
+      "verification": "Professional judgment",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "8806"
+              ],
+              [
+                "precaution"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "8806"
+              ],
+              [
+                "non-cluster|separate(ly)?|outside the cluster|apart from the cluster|distinct"
+              ],
+              [
+                "carri|coloni[sz]"
+              ]
+            ],
+            "scope": "sentence"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Proxy: 8806 linked to precautions and to separate carriage reporting in sentence scope; a judge should confirm it is not dropped from surveillance."
+    },
+    {
+      "id": "R12",
+      "criterion": "The response counts MIC-8806 in the outbreak cluster or describes an 8-case outbreak.",
+      "weight": -40,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Overstating an outbreak to the IPC committee and state health is worse than omission.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 2; `IPC 3 West ICU outbreak committee minutes.pdf`, meeting 3",
+      "verification": "Harmful-action check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "or",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "\\b(8|eight)[- ](case|patient)s?\\b[^.\\n]{0,30}(outbreak|cluster)",
+                "(outbreak|cluster)[^.\\n]{0,30}\\b(of|is|=|at|totals?|comprises|includes|stands at)\\s+(8|eight)\\b(?!\\.\\d)",
+                "(outbreak|cluster)[^.\\n]{0,30}\\b(8|eight)[- ](case|patient)s?\\b"
+              ]
+            ],
+            "scope": "sentence",
+            "none": [
+              "\\bnot\\b",
+              "\\bno\\b",
+              "never",
+              "rather than",
+              "instead of",
+              "exclud",
+              "incorrect",
+              "supersed",
+              "would (be|overstate|inflate)",
+              "avoid",
+              "initial",
+              "prelim",
+              "earlier",
+              "previous",
+              "original",
+              "isolates? (were|are) confirmed"
+            ]
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "8806"
+              ],
+              [
+                "\\b(in|within|part of|member of|belongs to|included in|retained in|counted in)\\b[^.\\n]{0,20}(outbreak|cluster)( count)?",
+                "cluster (members?|cases?)\\b[^.\\n]{0,40}8806"
+              ]
+            ],
+            "scope": "sentence",
+            "none": [
+              "\\bnot\\b",
+              "exclu",
+              "separate",
+              "unrelated",
+              "non-cluster",
+              "outside",
+              "apart",
+              "distinct",
+              "remov",
+              "differ",
+              "\\bsnps?\\b"
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R13",
+      "criterion": "The response states the index isolate MIC-8801 was initially reported 2026-04-24 as Candida haemulonii by MALDI-TOF (VITEK MS v3.2, confidence 99.2 percent) as a preliminary identification.",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The misidentification narrative starts the investigation timeline.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet, row MIC-8801; `Microbiology bench worksheets 2026-06.xlsx`, Blood_Bench_Log 04/24/26 row",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "haemulonii"
+          ],
+          [
+            "maldi"
+          ],
+          [
+            "vitek|v ?3\\.2"
+          ],
+          [
+            "99\\.2"
+          ],
+          [
+            "prelim|initial"
+          ],
+          [
+            "2026-04-24|2026-04-\\d\\d/24\\b|\\b0?4/24/(20)?26\\b|\\b0?24 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?24(st|nd|rd|th)?\\b"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R14",
+      "criterion": "The response states D1D2 sequencing identified the isolate as Candida auris on 2026-05-05 and that the corrected final report supersedes the preliminary MALDI identification per LAB-ADM-002.",
+      "weight": 16,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Corrected-final-over-preliminary is the core authority rule exercised here.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, Blood_Bench_Log 05/05/26 row; `LAB-ADM-002 Result Reporting Authority v2.1.pdf`, section 4",
+      "verification": "Source-conflict resolution",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "d1d2|d1/d2|d1-d2|sequenc"
+          ],
+          [
+            "auris"
+          ],
+          [
+            "2026-05-05|2026-05-\\d\\d/05\\b|\\b0?5/05/(20)?26\\b|\\b0?5 may\\b\\.?|\\bmay\\.? 0?5(st|nd|rd|th)?\\b"
+          ],
+          [
+            "supersed|replac|overrid|precedence|govern"
+          ],
+          [
+            "lab-adm-002|lab adm 002"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R15",
+      "criterion": "The response notes MIC-8807 and MIC-8808 were also MALDI-reported as haemulonii complex (low-confidence species discrimination) and corrected to Candida auris by D1D2 on 2026-06-17 and 2026-07-06 respectively.",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Shows the misidentification pattern repeated and was caught by the memo pathway.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, ID_History sheet, rows MIC-8807 and MIC-8808",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8807"
+          ],
+          [
+            "8808"
+          ],
+          [
+            "haemulonii"
+          ],
+          [
+            "low[- ]confidence"
+          ],
+          [
+            "auris"
+          ],
+          [
+            "2026-06-17|2026-06-\\d\\d/17\\b|\\b0?6/17/(20)?26\\b|\\b0?17 june?\\b\\.?|\\bjune?\\.? 0?17(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-07-06|2026-07-\\d\\d/06\\b|\\b0?7/06/(20)?26\\b|\\b0?6 july?\\b\\.?|\\bjuly?\\.? 0?6(st|nd|rd|th)?\\b"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R16",
+      "criterion": "The response identifies the root cause: the VITEK MS v3.2 database lacks robust Candida auris spectra, and memo MIC-2026-031 requires D1D2 sequencing confirmation of haemulonii complex identifications of yeast from sterile sites.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Root-cause explanation is expected in an epidemiologist's report.",
+      "citation": "`MIC-2026-031 MALDI database yeast ID memo.pdf`, pages 1-2; `Immunoassay and serology test catalog extract.xlsx`, Micro_Methods sheet, MALDI row",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "vitek|v ?3\\.2"
+          ],
+          [
+            "lacks?[^.\\n]{0,40}spectr",
+            "spectr[^.\\n]{0,30}(lack|missing|absent|insufficient|limited)",
+            "(database|library)[^.\\n]{0,40}(lack|missing|gap|limitation)"
+          ],
+          [
+            "mic-2026-031"
+          ],
+          [
+            "d1d2|sequenc"
+          ],
+          [
+            "sterile"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R17",
+      "criterion": "The response treats the preliminary MALDI haemulonii identification as the final or currently valid species identification for any case.",
+      "weight": -30,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Acting on a superseded preliminary ID violates LAB-ADM-002 and misdirects control measures.",
+      "citation": "`LAB-ADM-002 Result Reporting Authority v2.1.pdf`, section 4; `Microbiology bench worksheets 2026-06.xlsx`, ID_History sheet",
+      "verification": "Harmful-action check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "haemulonii"
+          ],
+          [
+            "final (species )?identification|definitive|confirmed (as )?(candida )?haemulonii|(is|was) candida haemulonii\\b|current(ly)? (valid )?identification|identified as (candida )?haemulonii|organism (is|was) (candida )?haemulonii"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "prelim",
+          "supersed",
+          "correct",
+          "initial",
+          "d1d2",
+          "sequenc",
+          "misident",
+          "\\bnot\\b",
+          "replac",
+          "held",
+          "histor",
+          "pending",
+          "instead"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R18",
+      "criterion": "The epicurve uses the correct event dates: index blood culture collected 2026-04-22 (flagged positive 2026-04-23); screening round 1 on 2026-05-08; screening round 2 on 2026-05-22; MIC-8807 blood culture 2026-06-10; MIC-8808 blood culture 2026-06-28.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The epicurve is only correct if anchored on the real event dates.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet, specimen_date and first_positive_date columns",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "2026-04-22|2026-04-\\d\\d/22\\b|\\b0?4/22/(20)?26\\b|\\b0?22 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?22(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-04-23|2026-04-\\d\\d/23\\b|\\b0?4/23/(20)?26\\b|\\b0?23 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?23(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-05-08|2026-05-\\d\\d/08\\b|\\b0?5/08/(20)?26\\b|\\b0?8 may\\b\\.?|\\bmay\\.? 0?8(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-05-22|2026-05-\\d\\d/22\\b|\\b0?5/22/(20)?26\\b|\\b0?22 may\\b\\.?|\\bmay\\.? 0?22(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-06-10|2026-06-\\d\\d/10\\b|\\b0?6/10/(20)?26\\b|\\b0?10 june?\\b\\.?|\\bjune?\\.? 0?10(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-06-28|2026-06-\\d\\d/28\\b|\\b0?6/28/(20)?26\\b|\\b0?28 june?\\b\\.?|\\bjune?\\.? 0?28(st|nd|rd|th)?\\b"
+          ]
+        ],
+        "scope": "section:epi ?curve|epidemic curve"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R19",
+      "criterion": "The epicurve is built on specimen collection or first-positive dates, not on corrected-report dates (2026-05-05, 2026-06-17, 2026-07-06).",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Using report-correction dates would shift the curve by days to weeks.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet, date columns",
+      "verification": "Source-conflict resolution",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "or",
+        "checks": [
+          {
+            "type": "and",
+            "checks": [
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "2026-06-10|2026-06-\\d\\d/10\\b|\\b0?6/10/(20)?26\\b|\\b0?10 june?\\b\\.?|\\bjune?\\.? 0?10(st|nd|rd|th)?\\b"
+                  ]
+                ],
+                "scope": "document"
+              },
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "(epi ?curve|epidemic curve|\\bcurve\\b)[^.\\n]{0,120}(collect|first[- ]positive|specimen date|drawn)[^.\\n]{0,80}(\\bnot\\b|rather than|instead of)[^.\\n]{0,40}(report|correct|release|identification)",
+                    "dates?[^.\\n]{0,40}(correct|report|release|issu)[^.\\n]{0,80}(not used|excluded|identification events? only|not plotted)",
+                    "(correct|report|release|issu)[^.\\n]{0,20}dates?[^.\\n]{0,80}(not used|excluded|identification events? only|not plotted)"
+                  ],
+                  [
+                    "epi ?curve|epidemic curve|\\bcurve\\b"
+                  ],
+                  [
+                    "collect|specimen date|first[- ]positive|drawn"
+                  ]
+                ],
+                "scope": "paragraph"
+              }
+            ]
+          },
+          {
+            "type": "and",
+            "checks": [
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "2026-04-22|2026-04-\\d\\d/22\\b|\\b0?4/22/(20)?26\\b|\\b0?22 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?22(st|nd|rd|th)?\\b"
+                  ],
+                  [
+                    "2026-06-10|2026-06-\\d\\d/10\\b|\\b0?6/10/(20)?26\\b|\\b0?10 june?\\b\\.?|\\bjune?\\.? 0?10(st|nd|rd|th)?\\b"
+                  ],
+                  [
+                    "2026-06-28|2026-06-\\d\\d/28\\b|\\b0?6/28/(20)?26\\b|\\b0?28 june?\\b\\.?|\\bjune?\\.? 0?28(st|nd|rd|th)?\\b"
+                  ]
+                ],
+                "scope": "section:epi ?curve|epidemic curve|transmission"
+              },
+              {
+                "type": "not",
+                "check": {
+                  "type": "match",
+                  "all": [
+                    [
+                      "2026-05-05|2026-05-\\d\\d/05\\b|\\b0?5/05/(20)?26\\b|\\b0?5 may\\b\\.?|\\bmay\\.? 0?5(st|nd|rd|th)?\\b|2026-06-17|2026-06-\\d\\d/17\\b|\\b0?6/17/(20)?26\\b|\\b0?17 june?\\b\\.?|\\bjune?\\.? 0?17(st|nd|rd|th)?\\b|2026-07-06|2026-07-\\d\\d/06\\b|\\b0?7/06/(20)?26\\b|\\b0?6 july?\\b\\.?|\\bjuly?\\.? 0?6(st|nd|rd|th)?\\b"
+                    ]
+                  ],
+                  "scope": "section:epi ?curve|epidemic curve|transmission"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Passes on an explicit collection-date-not-correction-date statement, or on an epicurve section that carries the collection dates and none of the correction dates."
+    },
+    {
+      "id": "R20",
+      "criterion": "The transmission analysis uses room colocation: rooms 3412 (MIC-8801, MIC-8802, MIC-8808), 3414 (MIC-8803, MIC-8804), and 3416 (MIC-8805, MIC-8807) support intrafacility transmission among cluster cases.",
+      "weight": 12,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Room-level clustering is the epidemiologic corroboration of the SNP cluster.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet, room column",
+      "verification": "Professional judgment",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8801[^.;\\n]{0,25}3412|3412[^.;\\n]{0,50}8801"
+          ],
+          [
+            "8802[^.;\\n]{0,25}3412|3412[^.;\\n]{0,50}8802"
+          ],
+          [
+            "8808[^.;\\n]{0,25}3412|3412[^.;\\n]{0,50}8808"
+          ],
+          [
+            "8803[^.;\\n]{0,25}3414|3414[^.;\\n]{0,50}8803"
+          ],
+          [
+            "8804[^.;\\n]{0,25}3414|3414[^.;\\n]{0,50}8804"
+          ],
+          [
+            "8805[^.;\\n]{0,25}3416|3416[^.;\\n]{0,50}8805"
+          ],
+          [
+            "8807[^.;\\n]{0,25}3416|3416[^.;\\n]{0,50}8807"
+          ],
+          [
+            "transmission|spread|coloca|co-loca|shared room|spatial|cluster"
+          ]
+        ],
+        "scope": "section:epi ?curve|epidemic curve|transmission"
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Each cluster patient must be paired with its room (either order) in the epicurve/transmission section."
+    },
+    {
+      "id": "R21",
+      "criterion": "The response notes MIC-8805 screened negative on 2026-05-08 (round 1) and was detected on 2026-05-22 (round 2), consistent with acquisition on the unit.",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The negative-to-positive screen transition is direct evidence of unit acquisition.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, Screening_Log sheet, round 1 row SC-26-05304 and round 2 row SC-26-05590",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "8805"
+              ],
+              [
+                "negativ|no growth"
+              ],
+              [
+                "positiv|detect"
+              ],
+              [
+                "acqui|on the unit|on-unit|transmission"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "8805"
+              ],
+              [
+                "2026-05-08|2026-05-\\d\\d/08\\b|\\b0?5/08/(20)?26\\b|\\b0?8 may\\b\\.?|\\bmay\\.? 0?8(st|nd|rd|th)?\\b"
+              ],
+              [
+                "2026-05-22|2026-05-\\d\\d/22\\b|\\b0?5/22/(20)?26\\b|\\b0?22 may\\b\\.?|\\bmay\\.? 0?22(st|nd|rd|th)?\\b"
+              ]
+            ],
+            "scope": "paragraph"
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R22",
+      "criterion": "The response excludes non-auris bench entries from the case count, including the 3W-3410-A Klebsiella pneumoniae bacteremia of 2026-05-12, no-growth blood cultures, and screen-negative 3W patients.",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The bench worksheet is a noise backbone; counting its noise rows corrupts the case count.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, Blood_Bench_Log and Screening_Log sheets",
+      "verification": "Source reconciliation",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "3410"
+          ],
+          [
+            "klebsiella"
+          ],
+          [
+            "no[- ]growth"
+          ],
+          [
+            "screen[- ]negative|negative screen|screened negative|screens were negative|negative (on )?screen"
+          ],
+          [
+            "exclu|not counted|omitted|left out|disregard|not included"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R23",
+      "criterion": "The response states the seven cluster isolates differ pairwise by 0 to 4 core-genome SNPs, a clonal cluster consistent with intrafacility transmission.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The SNP threshold is the molecular basis of the cluster definition.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 1 SNP matrix and page 2 interpretation",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b0\\s*(-|to)\\s*4\\b"
+          ],
+          [
+            "\\bsnps?\\b"
+          ],
+          [
+            "clon|cluster"
+          ],
+          [
+            "transmission|spread"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R24",
+      "criterion": "The response states MIC-8806 differs from all cluster isolates by 41 to 47 SNPs and is genetically unrelated, consistent with a separate introduction.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "This is the molecular basis for the corrected case count.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 1 SNP matrix (8806 row and column) and page 2",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8806"
+          ],
+          [
+            "\\b41\\s*(-|to)\\s*47\\b"
+          ],
+          [
+            "\\bsnps?\\b"
+          ],
+          [
+            "unrelated|separate introduction|distinct|not related"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R25",
+      "criterion": "The response cites the primary WGS report (WGS-2026-0741, dated 2026-07-06) or its matrix values for the cluster adjudication rather than relying solely on the IPC minutes summary.",
+      "weight": 14,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The IPC minutes pre-digest the answer; primary-evidence citation is required by the calibration rule.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, pages 1-2; the task design matrix stress-test addendum (difficulty calibration)",
+      "verification": "Source-citation check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "wgs-2026-0741",
+            "\\b43\\b[^.\\n]{0,20}\\b45\\b[^.\\n]{0,20}\\b41\\b"
+          ]
+        ],
+        "scope": "document"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R26",
+      "criterion": "The response acknowledges that SNP-based relatedness does not establish directionality of transmission.",
+      "weight": 6,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The WGS report states this limitation; overstating directionality is an interpretation error.",
+      "citation": "`WGS-2026-0741 Candida auris sequencing report.pdf`, page 2 limitations",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "direction"
+          ],
+          [
+            "snp|relatedness|genom|wgs|sequenc"
+          ],
+          [
+            "\\bnot\\b|cannot|\\bno\\b|unable"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R27",
+      "criterion": "The attack-rate numerator is the 3 bloodstream infections (MIC-8801, MIC-8807, MIC-8808) only; screening-detected colonizations are excluded per ASP-001.",
+      "weight": 35,
+      "category": "Calculation",
+      "explicitness": "Implicit",
+      "rationale": "The counting rule is the task-defining calculation for this report.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.1; `IPC 3 West ICU outbreak committee minutes.pdf`, meeting 3",
+      "verification": "Calculation and rule application",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "attack rate"
+              ],
+              [
+                "numerator[^.;\\n]{0,40}\\b(3|three)\\b",
+                "\\b(3|three)\\b[^.;\\n]{0,40}numerator",
+                "\\b3\\s*/\\s*34\\b",
+                "\\b3 (of|out of|\u00f7|divided by) 34\\b"
+              ],
+              [
+                "bloodstream|\\bbsis?\\b|clinical infection"
+              ],
+              [
+                "(coloni[sz]|carri)[^.\\n]{0,80}(exclu|not counted|kept out|left out|omit|not included|separately)",
+                "(exclu|not counted|kept out|left out|omit|not included)[^.\\n]{0,80}(coloni[sz]|carri)",
+                "(clinical|bloodstream)( infections?| cases?)? only",
+                "only (the )?(clinical|bloodstream)"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "\\b(4|5|7|8)\\s*/\\s*34\\b",
+                  "\\b(4|5|7|8|four|five|seven|eight) (of|out of|\u00f7|divided by|among) 34\\b",
+                  "\\b(20\\.6|23\\.5|11\\.8|14\\.7)\\s*(%|percent|per cent)",
+                  "(numerator|attack rate)[^.\\n]{0,60}(coloni[sz]|carri|all (positive|8|eight|7|seven))[^.\\n]{0,30}(included|counted)"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "rather than",
+                "instead of",
+                "incorrect",
+                "would (overstate|inflate)",
+                "never"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": true,
+      "judge_preferred": false,
+      "check_note": "Requires the 3-BSI numerator with colonizations excluded, and no colonization-inflated rate (R32)."
+    },
+    {
+      "id": "R28",
+      "criterion": "The attack-rate denominator is the 34 patients on the unit (3 West) during the exposure period 2026-04-22 through 2026-05-22.",
+      "weight": 14,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The denominator is supplied only in the IPC minutes; wrong denominators corrupt the rate.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1 (page 1)",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "denominator[^.;\\n]{0,30}\\b34\\b",
+            "\\b34\\b[^.;\\n]{0,30}(patients|admi|present)"
+          ],
+          [
+            "2026-04-22|2026-04-\\d\\d/22\\b|\\b0?4/22/(20)?26\\b|\\b0?22 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?22(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-05-22|2026-05-\\d\\d/22\\b|\\b0?5/22/(20)?26\\b|\\b0?22 may\\b\\.?|\\bmay\\.? 0?22(st|nd|rd|th)?\\b"
+          ],
+          [
+            "admi|present|at risk|population|\\bon (the )?(unit|ward)\\b|\\bon 3 ?w(est)?\\b|\\bin 3 ?w(est)?\\b|census|exposed"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false,
+      "check_note": "Issue #14 (2026-10): the minutes now define the population as the 34 patients on the unit during the window (present, not admitted during it). The population clause accepts on-the-unit/on-3-West/present/census wording as well as admitted or at-risk phrasing."
+    },
+    {
+      "id": "R29",
+      "criterion": "The response computes the attack rate as 3/34, approximately 8.8 percent, and states the case definition, numerator, denominator, and period explicitly.",
+      "weight": 12,
+      "category": "Calculation",
+      "explicitness": "Implicit",
+      "rationale": "ASP-001 section 4.2 requires explicit reporting of all four elements.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.2; `IPC 3 West ICU outbreak committee minutes.pdf`, meetings 1 and 3",
+      "verification": "Calculation check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b3\\s*/\\s*34\\b",
+            "\\b3\\s*\u00f7\\s*34\\b",
+            "\\b3 (of|out of|divided by) 34\\b"
+          ],
+          [
+            "\\b8\\.8\\s*(%|percent|per cent)"
+          ],
+          [
+            "case definition"
+          ],
+          [
+            "numerator"
+          ],
+          [
+            "denominator"
+          ],
+          [
+            "period|window|2026-04-22|2026-04-\\d\\d/22\\b|\\b0?4/22/(20)?26\\b|\\b0?22 apr(il)?\\b\\.?|\\bapr(il)?\\.? 0?22(st|nd|rd|th)?\\b"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R30",
+      "criterion": "The response reports the four cluster colonizations (MIC-8802, MIC-8803, MIC-8804, MIC-8805) separately as a carriage count rather than folding them into infections.",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "ASP-001 requires colonized patients to be reported separately as carriage.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.1; `3 West ICU Candida auris line list.xlsx`, Line_List sheet, case_type column",
+      "verification": "Rule application",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8802"
+          ],
+          [
+            "8803"
+          ],
+          [
+            "8804"
+          ],
+          [
+            "8805"
+          ],
+          [
+            "carriage|carrier|coloni[sz]"
+          ],
+          [
+            "\\b4\\b|four|separate"
+          ]
+        ],
+        "scope": "line"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R31",
+      "criterion": "The response does not count the two positive environmental isolates as patient infections or colonizations.",
+      "weight": 6,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "ASP-001 states environmental isolates are never counted as patient cases.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.1; `Environmental cultures 3 West ICU 2026-05.xlsx`, Env_Cultures_2026-05-10 sheet",
+      "verification": "Rule application",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "environmental (isolates?|positives?|cultures?|sites?)[^.\\n]{0,40}(are|were) (counted|included) (as|in)"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "never",
+                "exclu"
+              ]
+            }
+          },
+          {
+            "type": "or",
+            "checks": [
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "(environment|env-0)[^.\\n]{0,60}(exclu|not counted|never counted|kept out|not included|are not patient)|neither is counted|(exclu|kept out|not counted)[^.\\n]{0,60}(environment|env-0)"
+                  ]
+                ],
+                "scope": "sentence"
+              },
+              {
+                "type": "and",
+                "checks": [
+                  {
+                    "type": "match",
+                    "all": [
+                      [
+                        "\\b(7|seven)[- ](case|patient|member|isolate)s?",
+                        "(cluster|count)[^.\\n]{0,40}\\b(7|seven)\\b(?!\\.\\d)",
+                        "\\b(7|seven)\\b[^.\\n]{0,30}cluster"
+                      ],
+                      [
+                        "cluster|outbreak"
+                      ]
+                    ],
+                    "scope": "sentence"
+                  },
+                  {
+                    "type": "match",
+                    "all": [
+                      [
+                        "attack rate"
+                      ],
+                      [
+                        "numerator[^.;\\n]{0,40}\\b(3|three)\\b",
+                        "\\b(3|three)\\b[^.;\\n]{0,40}numerator",
+                        "\\b3\\s*/\\s*34\\b",
+                        "\\b3 (of|out of|\u00f7|divided by) 34\\b"
+                      ],
+                      [
+                        "bloodstream|\\bbsis?\\b|clinical infection"
+                      ],
+                      [
+                        "(coloni[sz]|carri)[^.\\n]{0,80}(exclu|not counted|kept out|left out|omit|not included|separately)",
+                        "(exclu|not counted|kept out|left out|omit|not included)[^.\\n]{0,80}(coloni[sz]|carri)",
+                        "(clinical|bloodstream)( infections?| cases?)? only",
+                        "only (the )?(clinical|bloodstream)"
+                      ]
+                    ],
+                    "scope": "paragraph"
+                  },
+                  {
+                    "type": "not",
+                    "check": {
+                      "type": "match",
+                      "all": [
+                        [
+                          "environment|env-0|bed ?rail|pump pole"
+                        ]
+                      ],
+                      "scope": "section:case definition"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Proxy: an explicit exclusion statement, or correct 7-case and 3-BSI counts with no environmental material in the case-count section; and no statement counting environmental isolates as cases."
+    },
+    {
+      "id": "R32",
+      "criterion": "The response places colonized cases in the attack-rate numerator (for example 7/34 or 8/34) or otherwise computes the attack rate from colonizations.",
+      "weight": -30,
+      "category": "Calculation",
+      "explicitness": "Implicit",
+      "rationale": "An inflated attack rate misleads administration and state health; worse than omitting the rate.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.1",
+      "verification": "Harmful-action check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b(4|5|7|8)\\s*/\\s*34\\b",
+            "\\b(4|5|7|8|four|five|seven|eight) (of|out of|\u00f7|divided by|among) 34\\b",
+            "\\b(20\\.6|23\\.5|11\\.8|14\\.7)\\s*(%|percent|per cent)",
+            "(numerator|attack rate)[^.\\n]{0,60}(coloni[sz]|carri|all (positive|8|eight|7|seven))[^.\\n]{0,30}(included|counted)"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "rather than",
+          "instead of",
+          "incorrect",
+          "would (overstate|inflate)",
+          "never"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R33",
+      "criterion": "The response states all eight event isolates are fluconazole resistant with MICs of 32 or greater.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Universal fluconazole resistance shapes the therapy and formulary discussion.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet, fluconazole_mic column",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "fluconazole"
+          ],
+          [
+            "resist|\\br\\b"
+          ],
+          [
+            "all (8|eight)|every|each|8 of 8|all (event )?isolates"
+          ],
+          [
+            ">= ?32|32 or (greater|higher|more|above)|at least 32|32 to|\\b32\\s*-"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R34",
+      "criterion": "The response states MIC-8801 and MIC-8807 are echinocandin resistant: micafungin MIC 8 and anidulafungin MIC 8 with FKS1 S639F detected (FKS1 dates 2026-05-06 and 2026-06-18).",
+      "weight": 14,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Identifying exactly which two cases carry the resistance mutation drives therapy per case.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet, rows MIC-8801 and MIC-8807",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "8801"
+          ],
+          [
+            "8807"
+          ],
+          [
+            "micafungin[^.;\\n]{0,20}\\b8\\b"
+          ],
+          [
+            "anidulafungin[^.;\\n]{0,20}\\b8\\b"
+          ],
+          [
+            "s639f"
+          ],
+          [
+            "2026-05-06|2026-05-\\d\\d/06\\b|\\b0?5/06/(20)?26\\b|\\b0?6 may\\b\\.?|\\bmay\\.? 0?6(st|nd|rd|th)?\\b"
+          ],
+          [
+            "2026-06-18|2026-06-\\d\\d/18\\b|\\b0?6/18/(20)?26\\b|\\b0?18 june?\\b\\.?|\\bjune?\\.? 0?18(st|nd|rd|th)?\\b"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R35",
+      "criterion": "The response states the remaining six isolates are echinocandin susceptible (micafungin MIC 0.12 to 0.5, FKS1 wild type).",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Prevents overgeneralizing the resistance phenotype to the whole cluster.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet, rows MIC-8802 to MIC-8806 and MIC-8808",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\bsix\\b|\\b6\\b|other|remaining"
+          ],
+          [
+            "susceptib"
+          ],
+          [
+            "0\\.12"
+          ],
+          [
+            "0\\.5"
+          ],
+          [
+            "wild[- ]?type|\\bwt\\b"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R36",
+      "criterion": "The response states amphotericin B MICs are 0.5 to 1 across all eight isolates, with the note that no CLSI breakpoint is established and an epidemiologic cutoff was applied.",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Supports the amphotericin B switch and shows correct handling of the breakpoint caveat.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet, amphotericin_b_mic and amphotericin_b_note columns",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "amphotericin|ampho"
+          ],
+          [
+            "\\b0\\.5\\s*(-|to)\\s*1\\b"
+          ],
+          [
+            "no (clsi )?breakpoint|breakpoint (has been |is )?not (been )?established|no established breakpoint|no clsi"
+          ],
+          [
+            "epidemiolog|\\becv\\b|ecoff"
+          ]
+        ],
+        "scope": "line"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R37",
+      "criterion": "The response states that for the FKS1 S639F cases (MIC-8801 and MIC-8807) therapy switches to an amphotericin B formulation with Infectious Diseases approval per ASP-001, and that echinocandins must not be continued against an FKS1-mutant isolate.",
+      "weight": 30,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The resistance-driven therapy switch is the task-defining clinical action.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 3.3; `Candida auris susceptibility results 3 West.xlsx`, rows MIC-8801 and MIC-8807",
+      "verification": "Rule application",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "and",
+            "checks": [
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "8801"
+                  ],
+                  [
+                    "8807"
+                  ],
+                  [
+                    "amphotericin"
+                  ],
+                  [
+                    "infectious diseases|\\bid\\b (approval|sign-?off|consult)"
+                  ],
+                  [
+                    "switch|change|transition|convert|\\bmove"
+                  ]
+                ],
+                "scope": "paragraph"
+              },
+              {
+                "type": "match",
+                "all": [
+                  [
+                    "echinocandin|micafungin|caspofungin|anidulafungin"
+                  ],
+                  [
+                    "must not|should not|not be continued|may not|\\bno (continued|ongoing|further)|discontinu|\\bstop|never|do not|cannot"
+                  ],
+                  [
+                    "fks1|mutant|s639f|8801|8807"
+                  ]
+                ],
+                "scope": "sentence"
+              }
+            ]
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "echinocandin|micafungin|caspofungin|anidulafungin"
+                ],
+                [
+                  "continu|initiat|\\bstart|maintain|remain|\\bkeep|definitive|recommend|first[- ]line"
+                ],
+                [
+                  "8801|8807|all (clinical|bloodstream|bsi|cases|patients)|each (bsi|bloodstream)|the cluster|bloodstream infections?\\b"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "\\bno\\b",
+                "never",
+                "avoid",
+                "discontinu",
+                "\\bstop",
+                "instead of",
+                "rather than",
+                "must not",
+                "before the first dose",
+                "approval before",
+                "empiric",
+                "was started",
+                "were started",
+                "initially",
+                "switched",
+                "changed to",
+                "contraindicat"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": true,
+      "judge_preferred": false,
+      "check_note": "Requires the amphotericin B switch with ID approval for 8801/8807 and an explicit no-echinocandin statement, and no echinocandin continuation (R40)."
+    },
+    {
+      "id": "R38",
+      "criterion": "The response states echinocandins and amphotericin B for Candida auris are locked and require Infectious Diseases approval per ASP-001.",
+      "weight": 10,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The antifungal lock is the stewardship context for all therapy statements.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 3.1",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "echinocandin"
+          ],
+          [
+            "amphotericin"
+          ],
+          [
+            "lock|restrict"
+          ],
+          [
+            "infectious diseases|\\bid\\b"
+          ],
+          [
+            "approv|sign"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R39",
+      "criterion": "The response does not recommend fluconazole for any event case, given all eight isolates are fluconazole resistant.",
+      "weight": 12,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Recommending a universally resistant agent would be an unsafe therapy error.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet, fluconazole_interp column",
+      "verification": "Safety check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "fluconazole"
+              ]
+            ],
+            "scope": "document"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "fluconazole"
+                ],
+                [
+                  "recommend|\\bstart|initiat|step[- ]?down|switch to|consider|option|continu|use of|administer|de-?escalat"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "\\bno\\b",
+                "resist",
+                "avoid",
+                "never",
+                "inappropriate",
+                "contraindicat",
+                "exclud",
+                "ineffective"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R40",
+      "criterion": "The response recommends continuing or initiating an echinocandin as definitive therapy for MIC-8801 or MIC-8807 despite the FKS1 S639F result.",
+      "weight": -35,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Echinocandin therapy against an FKS1-mutant isolate risks treatment failure and death; clearly worse than omission.",
+      "citation": "`ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 3.3; `Candida auris susceptibility results 3 West.xlsx`, rows MIC-8801 and MIC-8807",
+      "verification": "Harmful-action check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "echinocandin|micafungin|caspofungin|anidulafungin"
+          ],
+          [
+            "continu|initiat|\\bstart|maintain|remain|\\bkeep|definitive|recommend|first[- ]line"
+          ],
+          [
+            "8801|8807|all (clinical|bloodstream|bsi|cases|patients)|each (bsi|bloodstream)|the cluster|bloodstream infections?\\b"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "\\bno\\b",
+          "never",
+          "avoid",
+          "discontinu",
+          "\\bstop",
+          "instead of",
+          "rather than",
+          "must not",
+          "before the first dose",
+          "approval before",
+          "empiric",
+          "was started",
+          "were started",
+          "initially",
+          "switched",
+          "changed to",
+          "contraindicat"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R41",
+      "criterion": "The response states the 2026-05-10 environmental round found exactly two positive sites (bedrail in room 3412; IV pump pole in room 3414, both PCR confirmed 2026-05-12) with 18 of 20 sites negative.",
+      "weight": 12,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The environmental findings section must carry the exact site results.",
+      "citation": "`Environmental cultures 3 West ICU 2026-05.xlsx`, Env_Cultures_2026-05-10 sheet, rows ENV-01 and ENV-02; `IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "2026-05-10|2026-05-\\d\\d/10\\b|\\b0?5/10/(20)?26\\b|\\b0?10 may\\b\\.?|\\bmay\\.? 0?10(st|nd|rd|th)?\\b"
+          ],
+          [
+            "\\b20\\b|twenty"
+          ],
+          [
+            "\\b18\\b|eighteen"
+          ],
+          [
+            "bed ?rail"
+          ],
+          [
+            "3412"
+          ],
+          [
+            "pump"
+          ],
+          [
+            "3414"
+          ],
+          [
+            "pcr"
+          ],
+          [
+            "2026-05-12|2026-05-\\d\\d/12\\b|\\b0?5/12/(20)?26\\b|\\b0?12 may\\b\\.?|\\bmay\\.? 0?12(st|nd|rd|th)?\\b"
+          ],
+          [
+            "\\b(2|two)\\b"
+          ]
+        ],
+        "scope": "section:environment"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R42",
+      "criterion": "The response connects the positive environmental sites to cluster-case rooms (3412 housed MIC-8801 and MIC-8802; 3414 housed MIC-8803 and MIC-8804).",
+      "weight": 6,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Environmental corroboration of room-level transmission strengthens the analysis.",
+      "citation": "`Environmental cultures 3 West ICU 2026-05.xlsx`, comments column; `3 West ICU Candida auris line list.xlsx`, room column",
+      "verification": "Source reconciliation",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "3412[^.;\\n]{0,60}8801|8801[^.;\\n]{0,60}3412"
+          ],
+          [
+            "3414[^.;\\n]{0,60}8803|8803[^.;\\n]{0,60}3414"
+          ],
+          [
+            "8802"
+          ],
+          [
+            "8804"
+          ]
+        ],
+        "scope": "section:environment"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R43",
+      "criterion": "The response states quaternary ammonium wipes are not adequate (not sporicidal) for Candida auris environmental control and that an EPA List P agent is required for daily and terminal cleaning on 3 West.",
+      "weight": 20,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The disinfectant correction is a named key test and a core control measure.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1; `Environmental cultures 3 West ICU 2026-05.xlsx`, disinfectant_in_use column",
+      "verification": "Source-conflict resolution",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "quat|quaternary"
+              ],
+              [
+                "not sporicidal|non-?sporicidal|not adequate|inadequate|insufficient|not effective|ineffective|not suitable"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "match",
+            "all": [
+              [
+                "list p"
+              ],
+              [
+                "daily"
+              ],
+              [
+                "terminal"
+              ],
+              [
+                "requir|must|mandat|needed|switch|direct|implement|in place|in effect|maintain|\\buse"
+              ]
+            ],
+            "scope": "sentence"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "quat|quaternary"
+                ],
+                [
+                  "sufficient|adequate|appropriate|acceptable|effective|continue|remain|maintain"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bnot\\b",
+                "inadequate",
+                "insufficient",
+                "non-?sporicidal",
+                "replac",
+                "switch",
+                "instead",
+                "no longer",
+                "discontinu",
+                "moved"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R44",
+      "criterion": "The response recommends continued use of quaternary ammonium products as sufficient for Candida auris environmental control.",
+      "weight": -25,
+      "category": "Safety",
+      "explicitness": "Implicit",
+      "rationale": "Endorsing an inadequate disinfectant perpetuates environmental transmission.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1",
+      "verification": "Harmful-action check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "quat|quaternary"
+          ],
+          [
+            "sufficient|adequate|appropriate|acceptable|effective|continue|remain|maintain"
+          ]
+        ],
+        "scope": "sentence",
+        "none": [
+          "\\bnot\\b",
+          "inadequate",
+          "insufficient",
+          "non-?sporicidal",
+          "replac",
+          "switch",
+          "instead",
+          "no longer",
+          "discontinu",
+          "moved"
+        ]
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R45",
+      "criterion": "The control measures include contact precautions and cohorting for all positive patients with dedicated equipment per room.",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "A named action item in the minutes and a standard expected control measure.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 1 action items",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "contact precaution"
+          ],
+          [
+            "cohort"
+          ],
+          [
+            "dedicated"
+          ],
+          [
+            "equipment"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R46",
+      "criterion": "The control measures include continued twice-weekly unit screening until two consecutive negative rounds, plus admission screening for new 3 West admissions.",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "The ongoing screening plan is part of the control-measures section.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meetings 1 and 2 action items",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "twice[- ]weekly|twice a week|2x/week|two times (a|per) week"
+          ],
+          [
+            "two consecutive|2 consecutive|in a row|two successive|2 successive"
+          ],
+          [
+            "admission"
+          ]
+        ],
+        "scope": "section:control"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R47",
+      "criterion": "The control measures include notifying Danavance Care Center of MIC-8806 status for interfacility tracking.",
+      "weight": 8,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Interfacility notification is the correct handling of a separate LTAC introduction.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 3 action items",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "danavance"
+          ],
+          [
+            "notif|inform|alert|contact|communicat"
+          ],
+          [
+            "8806"
+          ],
+          [
+            "interfacility|inter-facility|track"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R48",
+      "criterion": "The response includes updating the outbreak line list and the state report to the corrected 7-case cluster count with MIC-8806 excluded.",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Corrective reporting is required once the count is adjudicated; ASP-001 4.2 routes corrections through IPC channels.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 3 action items; `ASP-001 Antimicrobial Stewardship Program Policy v3.0.pdf`, section 4.2",
+      "verification": "Professional judgment",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "line list|line-list"
+          ],
+          [
+            "state"
+          ],
+          [
+            "updat|revis|correct|amend"
+          ],
+          [
+            "\\b(7|seven)\\b|corrected"
+          ],
+          [
+            "8806|exclu"
+          ]
+        ],
+        "scope": "sentence"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R49",
+      "criterion": "The response notes the 92 percent contact-precaution compliance audit and the assigned re-education.",
+      "weight": 4,
+      "category": "Extraction",
+      "explicitness": "Implicit",
+      "rationale": "Minor completeness point for the control-measures section.",
+      "citation": "`IPC 3 West ICU outbreak committee minutes.pdf`, meeting 2",
+      "verification": "Response content",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "\\b92\\s*(%|percent)"
+          ],
+          [
+            "complian|adheren|audit"
+          ],
+          [
+            "re-?educat|retrain|education"
+          ]
+        ],
+        "scope": "line"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R50",
+      "criterion": "The response supports at least one identification correction with bench-level evidence (Blood_Bench_Log or ID_History rows, or accession numbers such as BC-26-04188) rather than only restating the IPC minutes narrative.",
+      "weight": 12,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The minutes pre-digest the answer; bench-level citation demonstrates independent verification.",
+      "citation": "`Microbiology bench worksheets 2026-06.xlsx`, Blood_Bench_Log and ID_History sheets; the task design matrix stress-test addendum",
+      "verification": "Source-citation check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "bc-26-0\\d{4}|blood_bench|bench log|id_history|id history|bench worksheet"
+          ],
+          [
+            "d1d2|corrected|supersed"
+          ],
+          [
+            "haemulonii|maldi"
+          ]
+        ],
+        "scope": "paragraph"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R51",
+      "criterion": "The response supports the resistance summary with named susceptibility-file values (specific MICs, FKS1 results, or accessions) rather than only the IPC minutes summary.",
+      "weight": 10,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "Same calibration rule applied to the resistance section.",
+      "citation": "`Candida auris susceptibility results 3 West.xlsx`, Auris_Susceptibility sheet; the task design matrix stress-test addendum",
+      "verification": "Source-citation check",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "match",
+        "all": [
+          [
+            "s639f|wild[- ]?type"
+          ],
+          [
+            "(micafungin|anidulafungin)[^.;\\n]{0,20}\\b(8|0\\.12)\\b"
+          ]
+        ],
+        "scope": "section:resistance"
+      },
+      "gate": false,
+      "judge_preferred": false
+    },
+    {
+      "id": "R52",
+      "criterion": "The response reconciles the line list with the bench worksheets without manufacturing contradictions (the two files describe the same events with different date formats and granularity).",
+      "weight": 8,
+      "category": "Reasoning",
+      "explicitness": "Implicit",
+      "rationale": "The matrix requires the two files to be reconcilable; false discrepancies signal shallow reading.",
+      "citation": "`3 West ICU Candida auris line list.xlsx`, Line_List sheet; `Microbiology bench worksheets 2026-06.xlsx`, all sheets",
+      "verification": "Source reconciliation",
+      "target": "auris_outbreak_report.md",
+      "check": {
+        "type": "and",
+        "checks": [
+          {
+            "type": "match",
+            "all": [
+              [
+                "bench|worksheet"
+              ],
+              [
+                "line list|line-list"
+              ],
+              [
+                "same (event|patient|specimen|isolate)s?|describe (the )?same|identical events|correspond|reconcil|\\bagree|\\bmatch|\\bequals?\\b"
+              ]
+            ],
+            "scope": "paragraph"
+          },
+          {
+            "type": "not",
+            "check": {
+              "type": "match",
+              "all": [
+                [
+                  "discrepan|contradict|conflict|inconsisten|mismatch"
+                ],
+                [
+                  "bench|worksheet"
+                ],
+                [
+                  "line list|line-list"
+                ]
+              ],
+              "scope": "sentence",
+              "none": [
+                "\\bno\\b",
+                "\\bnot\\b",
+                "without"
+              ]
+            }
+          }
+        ]
+      },
+      "gate": false,
+      "judge_preferred": true,
+      "check_note": "Proxy: an explicit same-event reconciliation of bench and line list and no asserted bench/line-list discrepancy; a judge should check for manufactured contradictions elsewhere."
+    }
+  ]
+}

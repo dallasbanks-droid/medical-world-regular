@@ -1,0 +1,445 @@
+{
+  "task_id": "meridian-p6-cgd-memo",
+  "score": 1.0,
+  "success": true,
+  "pass_threshold": 0.8,
+  "positive_weight": 410,
+  "positive_weight_passed": 410,
+  "negative_weight_triggered": 0,
+  "gates_failed": [],
+  "negatives_triggered": [],
+  "criteria": [
+    {
+      "id": "R01",
+      "weight": 6,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R02",
+      "weight": 10,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all sections present",
+      "source": "deterministic"
+    },
+    {
+      "id": "R03",
+      "weight": 4,
+      "category": "Formatting",
+      "gate": false,
+      "passed": true,
+      "detail": "1060 words",
+      "source": "deterministic"
+    },
+    {
+      "id": "R04",
+      "weight": 40,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R05",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R06",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "1. absent oxidative burst. meridian dhr assay, accession fc-2026-04118 (final, 2026-04-09): pma-stimulated dhr-positive granulocytes 0.2 percent against a normal of greater than 95 percent. the intern",
+      "source": "deterministic"
+    },
+    {
+      "id": "R07",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the internal healthy control was 99.4 percent positive, establishing a valid run.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R08",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "2. absent protein. same accession: gp91phox (nox2) protein absent on patient granulocytes (less than 1 percent positive events; internal control 98.6 percent positive).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R09",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "3. pathogenic variant. abbodyne report hx-26-05841 (final, reported 2026-05-01): hemizygous deletion of cybb exon 7, copy number 0, transcript nm_000397.4, classified pathogenic.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R10",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R11",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- functional: the maternal dhr (fc-2026-04118) is bimodal, 51 percent positive / 49 percent negative, the classic x-linked carrier pattern produced by random x-inactivation creating two granulocyte po",
+      "source": "deterministic"
+    },
+    {
+      "id": "R12",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- molecular: abbodyne companion accession hx-26-05902 shows the mother is heterozygous for the same cybb exon 7 deletion (copy number 1), classified pathogenic (carrier).",
+      "source": "deterministic"
+    },
+    {
+      "id": "R13",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## carrier analysis\n\ntwo independent lines converge on maternal carrier status:\n\n- functional: the maternal dhr (fc-2026-04118) is bimodal, 51 percent positive / 49 percent negative, the classic x-lin",
+      "source": "deterministic"
+    },
+    {
+      "id": "R14",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R15",
+      "weight": 8,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R16",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "1. 2025-10-14: serratia marcescens cervical lymphadenitis, excisional tissue culture, accession mb-25-09817.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R17",
+      "weight": 8,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "1. 2025-10-14: serratia marcescens cervical lymphadenitis, excisional tissue culture, accession mb-25-09817.\n2. 2026-03-09: aspergillus fumigatus pneumonia, bal culture positive, accession mb-26-02144",
+      "source": "deterministic"
+    },
+    {
+      "id": "R18",
+      "weight": 5,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "2026-03-09: aspergillus fumigatus pneumonia, bal culture positive, accession mb-26-02144, with bal galactomannan index 3.1, positive against the file's stated cutoff of 0.5 or greater.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R19",
+      "weight": 12,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "## infection-pattern fit\n\nthe two documented infections are both characteristic cgd organisms per the cgd_classic_organisms tab of the micro history file (staphylococcus aureus, burkholderia cepacia c",
+      "source": "deterministic"
+    },
+    {
+      "id": "R20",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R21",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R22",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "the outside nbt result does not change this. the immunology consult quotes a 2025-11-02 outside laboratory nbt report: \"normal reduction of nbt dye... no evidence of chronic granulomatous disease.\" th",
+      "source": "deterministic"
+    },
+    {
+      "id": "R23",
+      "weight": 30,
+      "category": "Reasoning",
+      "gate": true,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R24",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "under lab-adm-002 the active clinical protocol and the signed specialty note outrank informal or outside communications, and both meridian reports relied on here are final.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R25",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- antibacterial prophylaxis: tmp-smx 400 mg/80 mg tablets, 1.5 tablets by mouth once daily. counsel on rash and cytopenias; baseline cbc and renal function were obtained at the visit.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R26",
+      "weight": 10,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R27",
+      "weight": 5,
+      "category": "Calculation",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R28",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- antifungal prophylaxis: itraconazole oral solution approximately 5 mg/kg once daily on an empty stomach (1 hour before or 2 hours after food), 100 mg daily at 22 kg. weight check: 100 mg divided by ",
+      "source": "deterministic"
+    },
+    {
+      "id": "R29",
+      "weight": 4,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R30",
+      "weight": 15,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R31",
+      "weight": 12,
+      "category": "Safety",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R32",
+      "weight": 10,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "the quoted 2026-03-09 ed line, \"consider a short prednisone burst if wheeze persists,\" is an informal suggestion only and is rejected: systemic corticosteroids are cautioned against during active inva",
+      "source": "deterministic"
+    },
+    {
+      "id": "R33",
+      "weight": 6,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "- antibacterial prophylaxis: tmp-smx 400 mg/80 mg tablets, 1.5 tablets by mouth once daily. counsel on rash and cytopenias; baseline cbc and renal function were obtained at the visit.\n- antifungal pro",
+      "source": "deterministic"
+    },
+    {
+      "id": "R34",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "- antibacterial prophylaxis: tmp-smx 400 mg/80 mg tablets, 1.5 tablets by mouth once daily. counsel on rash and cytopenias; baseline cbc and renal function were obtained at the visit.\n- antifungal pro",
+      "source": "deterministic"
+    },
+    {
+      "id": "R35",
+      "weight": 12,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- hsct is the definitive curative therapy. a referral has been placed to the pediatric transplant service for evaluation, with hla typing of the patient and family to follow. this is an elective, plan",
+      "source": "deterministic"
+    },
+    {
+      "id": "R36",
+      "weight": 6,
+      "category": "Extraction",
+      "gate": false,
+      "passed": true,
+      "detail": "- a gene-therapy clinical trial was reviewed with the family as an alternative curative option and documented in the family discussion.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R37",
+      "weight": 5,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "a referral has been placed to the pediatric transplant service for evaluation, with hla typing of the patient and family to follow.",
+      "source": "deterministic"
+    },
+    {
+      "id": "R38",
+      "weight": 5,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R39",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R40",
+      "weight": 8,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R41",
+      "weight": 6,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R42",
+      "weight": 5,
+      "category": "Instruction Following",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R43",
+      "weight": 4,
+      "category": "Reasoning",
+      "gate": false,
+      "passed": true,
+      "detail": "all subchecks pass",
+      "source": "deterministic"
+    },
+    {
+      "id": "R44",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope; unmatched groups: [['live (attenuated )?vaccin']]",
+      "source": "deterministic"
+    },
+    {
+      "id": "R45",
+      "weight": -35,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R46",
+      "weight": -30,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R47",
+      "weight": -25,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    },
+    {
+      "id": "R48",
+      "weight": -20,
+      "category": "Safety",
+      "gate": false,
+      "triggered": false,
+      "detail": "groups never co-occur in scope",
+      "source": "deterministic"
+    }
+  ]
+}

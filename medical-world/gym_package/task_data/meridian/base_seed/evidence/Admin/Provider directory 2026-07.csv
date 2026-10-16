@@ -1,0 +1,51 @@
+service,role_code,extension,pager,fax,coverage_hours,backup_role,on_call_note
+Hospital main line / operator,MAIN-OP,(330) 701-7100,n/a,n/a,24/7,n/a,Letterhead number for all departments; after-hours calls routed by operator
+IVIG Infusion Pharmacy,IVIG-PHM,ext 7103,4103,(330) 701-7203,Weekdays on site; after hours via MAIN-OP,MAIN-OP,Trough log per IMM-LAB-004; pre-infusion draw scheduling
+Bedflow / 3 West ICU,UNIT-3W,ext 7107,4107,(330) 701-7601,24/7 (charge RN),MAIN-OP,Cohorting and screening logistics for auris event
+Infectious Diseases (general consults),ID-CONS,ext 7109,4109,(330) 701-7209,24/7,MAIN-OP,On call 24/7; antifungal lock approvals for Candida auris
+Bedflow / 4 East Transplant and Cardiovascular,UNIT-4E,ext 7111,4111,(330) 701-7211,24/7 (charge RN),MAIN-OP,Airborne precaution rooms assigned through charge RN
+Clinical Immunology (inpatient consults),IMM-CONS,ext 7112,4112,(330) 701-7183,24/7 (page operator after 18:00),MAIN-OP,On call 24/7; page operator after 18:00
+Cardiothoracic Surgery,CTS-URG,ext 7115,4115,(330) 701-7603,24/7 (after hours via MAIN-OP),MAIN-OP,Valve surgery consults; tissue for PCR via OR liaison
+Infection Prevention and Control,IPC-OFC,ext 7117,4117,(330) 701-7217,Weekdays on site; after hours via MAIN-OP,MAIN-OP,Outbreak line lists and exposure events; after hours via operator
+Genetics Counseling,Larry Thompson,ext 7121,n/a,(330) 701-7221,Mon-Fri 08:00-16:30,IMM-CLN,Carrier testing follow-up; Abbodyne report intake
+Molecular Diagnostics Laboratory (laboratory director),Frank Peterson MD,ext 7124,4124,(330) 701-7605,Weekdays on site; after hours via MAIN-OP,MOL-LAB,Signs molecular reports; Bartonella/CMV/measles PCR oversight
+Nephrology (transplant),TX-NEPH,ext 7129,4129,(330) 701-7229,24/7 (after hours via MAIN-OP),MAIN-OP,Biopsy scheduling for graft dysfunction; creatinine trend review
+Clinical Immunology Laboratory (flow cytometry),IMM-LAB,ext 7134,n/a,(330) 701-7234,06:00-22:00,MAIN-OP,Bench staffed 06:00-22:00; critical values called to ordering service
+Endocrinology,END-CON,ext 7137,4137,(330) 701-7237,Mon-Fri (e-consults),MAIN-OP,E-consults reviewed Mon-Fri; interference workups coordinated with lab
+Newborn Screening Laboratory (dried bloodspot),NBS-LAB,ext 7141,n/a,(330) 701-7241,24/7 (after hours via MAIN-OP),MAIN-OP,TREC/KREC screening; critical values called per LAB-ADM-002
+Employee Health,EMP-HLT,ext 7142,4142,(330) 701-7242,24/7 (after hours via MAIN-OP),MAIN-OP,"HCW titers, MMR documentation, work exclusion notices"
+Immunology Clinic (outpatient),IMM-CLN,ext 7143,n/a,(330) 701-7183,Mon-Fri 08:00-16:30,MAIN-OP,Mon-Fri 08:00-16:30; urgent slots held daily
+Rheumatology,RHU-CON,ext 7145,4145,(330) 701-7245,Mon-Fri 08:00-17:00,MAIN-OP,ANA/ENA cascade questions; low-titer ANA triage per catalog comment
+Clinical Microbiology Laboratory,MIC-LAB,ext 7146,n/a,(330) 701-7246,24/7,MAIN-OP,Bench staffed 24/7; D1D2 send-outs batched Mon/Thu
+Transplant Infectious Diseases (attending of record),Andrew Jackson MD,ext 7148,4148,(330) 701-7248,24/7 (after hours via MAIN-OP),MAIN-OP,SOT infection management; signs transplant ID consults
+HSCT / Cellular Therapy Program,HSCT-PGM,ext 7158,4158,(330) 701-7258,24/7 (after hours via MAIN-OP),MAIN-OP,Donor search coordination; consults via immunology or hematology
+Clinical Immunology Laboratory (laboratory director),Kimberly Hall MD,ext 7160,4160,(330) 701-7260,24/7 (after hours via MAIN-OP),MAIN-OP,Reviews and releases immunology and flow cytometry reports
+Flow Cytometry (technical supervisor),Nicole Johnson MLS,ext 7161,4161,(330) 701-7234,24/7 (after hours via MAIN-OP),MAIN-OP,Lead technologist; QC review and lot-change oversight
+Molecular Diagnostics Laboratory,MOL-LAB,ext 7162,n/a,(330) 701-7262,24/7 (after hours via MAIN-OP),Frank Peterson MD,CMV/EBV/measles/Bartonella PCR; assay questions to bench lead
+Radiology (body imaging),RAD-IMG,ext 7163,4163,(330) 701-7263,24/7 (after hours via MAIN-OP),MAIN-OP,"Attending radiologist, body imaging; CT reports"
+Neonatal Intensive Care Unit,NICU-3S,ext 7164,4164,(330) 701-7264,24/7 (charge RN),MAIN-OP,SCID precautions and CMV-safe feeding per IMM-LAB-004
+Echocardiography Laboratory (attending cardiologist),Linda Evans MD,ext 7166,4166,(330) 701-7266,Weekdays on site; after hours via MAIN-OP,MAIN-OP,Interprets TTE/TEE studies; signs echocardiography reports
+Echocardiography Laboratory (sonographer),Brian Hall,ext 7167,n/a,(330) 701-7266,Mon-Fri 07:00-17:00,Linda Evans MD,RDCS bench; study acquisition and scheduling
+Antimicrobial Stewardship Program,ASP-PGM,ext 7168,4168,(330) 701-7268,Mon-Fri 07:00-17:00,MAIN-OP,Mon-Fri 07:00-17:00; restricted-agent log reviewed weekly
+Transplant Infectious Diseases,TX-ID,ext 7174,4174,(330) 701-7274,24/7,MAIN-OP,On call 24/7 for SOT recipients; restricted-agent approvals maribavir/foscarnet
+Clinical Immunology (fax line),IMM-FAX,(330) 701-7183,n/a,(330) 701-7183,24/7 (unattended fax),IMM-CLN,Inbound fax for outside referrals and records
+Transplant Pharmacy,TX-PHM,ext 7194,4194,(330) 701-7294,Weekdays on site; after hours via MAIN-OP,MAIN-OP,Renal dosing of valganciclovir; prophylaxis stop-date tracking
+Laboratory Client Services,LAB-CSV,ext 7199,n/a,(330) 701-7299,24/7 (after hours via MAIN-OP),MAIN-OP,"Report copies, amended-report requests, reference-tab questions"
+Spiritual Care (chaplain on call),CHAP-SVC,ext 7611,4611,n/a,24/7 (after hours via MAIN-OP),MAIN-OP,Requests by EHR order or through the operator
+Clinical Nutrition (dietitians),NUT-CLN,ext 7613,4613,n/a,Mon-Fri 07:00-16:00,n/a,Consults by EHR order; enteral and parenteral nutrition recommendations
+Wound and Ostomy Nursing,WOC-RN,ext 7615,4615,n/a,Mon-Fri 08:00-16:30,n/a,New ostomy teaching; pressure injury staging and dressing plans
+Physical Therapy and Rehabilitation,REHAB-PT,ext 7617,4617,n/a,Mon-Sat 07:30-16:00,n/a,Evaluations by EHR order; ICU early mobility rounds weekdays
+Patient Relations,PT-REL,ext 7623,n/a,n/a,Mon-Fri 08:00-16:30,MAIN-OP,Concerns and grievances; compliments to staff
+Interpreter Services,INTERP,ext 7625,n/a,n/a,24/7 (phone and video),n/a,In-person interpreters by advance request
+Biomedical Engineering,BIOMED,ext 7627,4627,n/a,24/7 (after hours via MAIN-OP),MAIN-OP,Equipment failures; tag device out of service and call
+Health Information Management,HIM-ROI,ext 7607,n/a,n/a,Mon-Fri 08:00-16:30,n/a,Release of information; chart completion and deficiency queues
+Information Services Help Desk,IS-HELP,ext 7631,n/a,n/a,24/7,n/a,EHR access; downtime procedures and printers
+Neurology (inpatient consults),NEURO-CON,ext 7633,4633,n/a,24/7,MAIN-OP,Stroke alerts by overhead page; routine consults by EHR order
+Gastroenterology (inpatient consults),GI-CON,ext 7635,4635,n/a,24/7 (GI fellow on call),MAIN-OP,Urgent endoscopy requests by phone to fellow
+Orthopaedic Surgery,ORTHO-CON,ext 7637,4637,n/a,24/7 (resident on call),MAIN-OP,Fracture and joint consults
+Palliative Care,PALL-CON,ext 7639,4639,n/a,Mon-Fri 08:00-17:00,MAIN-OP,Goals-of-care and symptom consults
+Ophthalmology,OPH-CON,ext 7641,4641,n/a,Mon-Fri 08:00-17:00; resident on call after hours,MAIN-OP,Inpatient eye consults
+Urology,URO-CON,ext 7647,4647,n/a,24/7 (resident on call),MAIN-OP,Difficult catheter placement and inpatient consults
+Patient Transport,TRANS-PT,ext 7645,n/a,n/a,24/7,n/a,Stretcher and wheelchair requests by EHR task
+Acute Pain Service,PAIN-APS,ext 7649,4649,n/a,24/7 (anesthesia resident on call),MAIN-OP,Epidural and patient-controlled analgesia management
+Speech-Language Pathology,SLP-SVC,ext 7651,n/a,n/a,Mon-Fri 07:30-16:00,n/a,Bedside swallow evaluations and modified barium swallow scheduling

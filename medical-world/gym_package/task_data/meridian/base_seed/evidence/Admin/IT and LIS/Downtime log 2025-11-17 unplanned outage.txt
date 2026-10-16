@@ -1,0 +1,41 @@
+DT-2025-11   UNPLANNED OUTAGE - written up the morning after
+
+Monday 2025-11-17. Around 14:51 the micro bench reported that the culture worklist was not refreshing. Helen Johnson confirmed at 14:58 that the database server in the data closet was answering slowly and then not at all. Facilities Engineering (Lisa Evans) found the cooling unit in the closet had tripped on a high-temperature alarm and the server had shut itself down to protect the disks.
+
+Timeline as pieced together from the console log and calls:
+14:51  first report from micro bench
+14:58  Helen Johnson confirms no response from the application
+15:06  downtime procedure declared by Donna Foster MLS; MAIN-OP asked to announce overhead and on the pager group
+15:12  Lisa Evans on site, portable cooler placed
+15:44  server brought back up after disk check
+16:09  application up in read-only mode
+16:32  full read/write restored; interfaces released
+
+Duration: 101 minutes of no application, 23 more minutes read-only. Instrument results were retained on the instrument stations and uploaded by 17:05.
+
+Impact: routine and stat results delayed; 6 critical-value calls made from the bench by phone with a read-back. Blood Bank used manual crossmatch forms for 2 patients (Joseph Green MLS has the forms). No specimen mislabeling reported.
+
+Root cause: cooling unit fault (compressor relay). Lisa Evans has the part on order; the portable cooler stays in place until it is fitted. A temperature probe that texts the on-call phone has been added to the closet.
+
+Open follow-up: Helen Johnson to ask Boeford Clinical Systems for a standby server quote; due to Donna Foster MLS at the December committee.
+
+Written by Helen Johnson, reviewed by Donna Foster MLS 2025-11-18 08:14.
+
+Notification and communication
+- 15:06 overhead announcement and pager group notice by MAIN-OP. 15:30 follow-up page when the portable cooler was in place. 16:34 all-clear page.
+- LAB-CSV logged 31 calls from units during the outage; most asked for stat or pending culture results. Callers were told to expect results by phone until the system returned.
+- The administrator on call was informed at 15:20 by Donna Foster MLS; hospital IT was informed at 15:11 because the server room belongs to their change calendar.
+
+Impact by section
+- Chemistry and hematology: analyzers kept results at the instrument; 214 results uploaded after the restore, none lost.
+- Microbiology: positive blood culture bottles were called from the instrument screen and read-back documented on paper; the bench logged 3 positives during the outage, all called within 15 minutes.
+- Blood Bank: two manual crossmatches done on paper and entered after the restore. Second-person check recorded on the forms.
+- Specimen Processing: used pre-printed accession labels in sequence; reconciled by Janet Lee at 17:40 against the LIS.
+
+Corrective and preventive actions
+1. Lisa Evans to fit the replacement compressor relay when received; date to be confirmed. Owner Lisa Evans.
+2. Temperature probe with text alert installed in the data closet on 2025-11-18. Owner Helen Johnson.
+3. Standby server quote requested from the LIS vendor. Owner Helen Johnson, due at the December committee.
+4. Downtime binder refreshed on every bench with current forms. Owner Donna Foster MLS, due 2025-11-28.
+
+Reviewed in the Laboratory Quality Committee in November under old business. No further action requested.

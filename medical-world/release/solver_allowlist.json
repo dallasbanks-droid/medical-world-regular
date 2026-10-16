@@ -1,0 +1,84 @@
+{
+ "version": "1.0",
+ "contract": "docs/SOLVER_ISOLATION.md",
+ "solver_visible": {
+  "prompt": "the task's `prompt` in gym_package/inkling/meridian/tasks.jsonl (realistic variant; names no files)",
+  "evidence": {
+   "mount": "/workdir/evidence",
+   "source": "gym_package/task_data/meridian/base_seed/evidence",
+   "mode": "read-only (files 0444, dirs 0555)",
+   "file_count": 1247,
+   "manifest_sha256": "caa9fc52ae4a1ad5ae01c9481c069aa25941a4141090b2ebe7535583525a389c"
+  },
+  "readonly_empty_dirs": [
+   "templates"
+  ],
+  "writable_dirs": [
+   "deliverable",
+   "scratch"
+  ],
+  "tools": [
+   "bash",
+   "read",
+   "write",
+   "edit",
+   "list_dir",
+   "create_dir",
+   "search"
+  ]
+ },
+ "reviewer_only_paths": [
+  "tasks/**",
+  "gym_package/task_data/meridian/worlds/**",
+  "gym_package/task_data/meridian/solutions/**",
+  "gym_package/inkling/**",
+  "release/**",
+  "validation/**",
+  "docs/**",
+  "README.md",
+  "TASKS.md",
+  "RELEASE_STATUS.md"
+ ],
+ "reviewer_only_names": [
+  "PACKAGE_MANIFEST.json",
+  "VALIDATION_REPORT.md",
+  "citation_manifest.json",
+  "evidence_key.json",
+  "gold_answer.md",
+  "gold_source_verification.md",
+  "grade.py",
+  "legacy_aliases.json",
+  "meridian_0002.yaml",
+  "meridian_0002_solution.yaml",
+  "meridian_0003.yaml",
+  "meridian_0003_solution.yaml",
+  "meridian_0004.yaml",
+  "meridian_0004_solution.yaml",
+  "meridian_0005.yaml",
+  "meridian_0005_solution.yaml",
+  "meridian_0006.yaml",
+  "meridian_0006_solution.yaml",
+  "meridian_0007.yaml",
+  "meridian_0007_solution.yaml",
+  "meridian_0008.yaml",
+  "meridian_0008_solution.yaml",
+  "meridian_0009.yaml",
+  "meridian_0009_solution.yaml",
+  "meridian_0010.yaml",
+  "meridian_0010_solution.yaml",
+  "meridian_0011.yaml",
+  "meridian_0011_solution.yaml",
+  "meridian_0012.yaml",
+  "meridian_0012_solution.yaml",
+  "meridian_0013.yaml",
+  "meridian_0013_solution.yaml",
+  "prompt_hinted.md",
+  "rubric.json",
+  "rubric.md",
+  "solver_allowlist.json",
+  "source_reuse_matrix.json",
+  "validation_report.json",
+  "walkthrough.md"
+ ],
+ "gold_copy_shingle_limit": 40
+}

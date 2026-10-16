@@ -1,0 +1,32 @@
+UNIT SIGNOUT - NIGHT FLOAT (medicine/ID coverage)
+Date/time: 2026-03-04 07:58
+To: day services - 2 North, 2 South, 4 East, Infusion Center
+
+2 NORTH MED-SURG
+- MRN 5569827, 52F, uncomplicated diverticulitis on oral antibiotics, day 4 total. Pain much better. Home today per surgery. Probably fine to skip the follow-up CT unless she worsens.
+- MRN 3685037, 37M, discharged on cefalexin after a third review by ID. Follow-up in ID clinic in 2 weeks (appointment made).
+
+4 EAST TRANSPLANT
+- MRN 1857804, 33M, mycophenolate dose held for neutropenia, ANC 0.9 this morning (was 1.4). Repeat CBC with differential at 14:00. If ANC < 0.5 call Elizabeth Walker MD and consider neutropenic precautions.
+- MRN 8769612, 32M, going home today, medication teaching with transplant coordinator at 10:15, Brandon Robinson RN aware.
+
+INFUSION CENTER
+- Two patients on IVIG today; Carolyn Rodriguez PharmD confirmed product is on hand. Premeds ordered. Nothing to follow.
+
+GENERAL
+- Please do not order add-on tests on morning samples after 07:30; lab asked us to send fresh ones instead.
+
+OVERNIGHT EVENTS:
+- Two admissions overnight from ED to 2 South, both stable. No rapid responses.
+- 4 East: the ANC drop was found on the 05:10 draw and rechecked by the lab at 06:00 with the same value. Nurse reminded to keep the patient out of the shared bathroom and to ask visitors to wash hands.
+- Infusion Center: no overnight issues. Pharmacy sent a note that there will be one fewer chair this morning because of a pump alarm.
+
+PENDING AT SIGNOUT:
+- ID clinic appointment letter for the 2 North discharge patient mailed; discharge instructions reviewed with him by pharmacy at 19:30 yesterday.
+- Discharge summary for the diverticulitis patient not yet signed by surgery.
+- Tacrolimus level on the 4 East discharge patient drawn at 06:40.
+- Day team: transplant pharmacy asked for a medication reconciliation on the 4 East discharge before 10:15.
+
+STAFFING: the 4 East charge RN is a float today; nurse manager aware. Night float resident cell on the whiteboard until 08:30.
+
+Signed 07:58.

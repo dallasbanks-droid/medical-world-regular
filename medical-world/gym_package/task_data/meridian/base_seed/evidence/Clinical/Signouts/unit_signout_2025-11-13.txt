@@ -1,0 +1,31 @@
+SIGNOUT NIGHTS -> DAYS    2025-11-13  07:57
+Night float, medicine/ID liaison.  For: 3 West ICU, 4 East, Behavioral Health 6 West
+
+3 WEST ICU
+- MRN 4714675, 45M, septic shock from pneumonia, day 3. Norepinephrine down to 0.06 mcg/kg/min from 0.14. Lactate 1.8 at 05:12. Cultures: sputum grew gram-positive cocci in clusters, speciation pending. On vancomycin and piperacillin-tazobactam.
+  - if MRSA nasal PCR is negative (sent 06:00) Dennis Wilson PharmD may stop vancomycin; ask on rounds
+  - wean pressor as tolerated, goal MAP >= 65
+- MRN 8050996, 39M, alcohol withdrawal, CIWA scores 12 to 18 overnight, phenobarbital load given. Sedation OK. Thiamine continues.
+
+4 EAST TRANSPLANT
+- MRN 1857804, 33M, still inpatient, mild nausea, tacrolimus level due 08:00. Hold the morning dose until the level comes back. Standard.
+
+BEHAVIORAL HEALTH 6 WEST
+- MRN 3618642, 95M, delirium on dementia, pulled out PIV x2. Probably an infection; UA is dirty. Culture pending. Please do not start antibiotics for the dirty UA alone, check for symptoms and talk to the daughter about the baseline.
+- MRN 5232985, 36F, voluntary admission, no concerns overnight; medication refused at 21:00 and accepted at 23:40.
+
+
+OVERNIGHT EVENTS:
+- One rapid response at 02:44 on 4 East for a patient with shaking chills and BP 92/54 after his morning meds; fluids 500 mL, cultures sent, BP back to 108/64 by 03:30. Not the two patients listed above. Elizabeth Walker MD was paged, called back at 03:10.
+- Behavioral Health: two patients needed PRN doses overnight, no restraint episodes, no elopement.
+- No codes. Medicine admitted four patients overnight, all to 2 North and 2 South.
+
+PENDING AT SIGNOUT:
+- Tacrolimus level on the 4 East patient, drawn 07:15, result by 09:00; the morning dose is held until it is back.
+- Urine culture on the 6 West delirium patient, preliminary at 24 h.
+- Hemoglobin A1c and TSH added on the 6 West patient, pending.
+- Social work to call the daughter at 09:40 about the capacity discussion.
+
+LAB NOTE: Chemistry analyzer 2 was down 04:10 to 05:00 for a reagent change, stat samples were run on analyzer 1 and no delays above 15 minutes.
+
+Signout 07:57.

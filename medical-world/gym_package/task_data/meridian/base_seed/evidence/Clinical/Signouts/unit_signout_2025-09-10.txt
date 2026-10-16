@@ -1,0 +1,32 @@
+MERIDIAN REGIONAL MEDICAL CENTER - UNIT SIGNOUT (NIGHTS TO DAYS)
+Date/time: 2025-09-10 07:41
+From: night float resident, medicine coverage    To: day services, 2 North / 4 East / ED holds
+Pharmacy satellite has a copy. Typed between pages, sorry.
+
+2 NORTH MED-SURG:
+- MRN 3685037, 37M, cellulitis of the left lower leg, day 2 cefazolin. Erythema margin marked 22:00, unchanged on my 05:30 look. Afebrile overnight.
+- if temp >= 38.3 or margin crosses the line, get blood cultures x2 and call ID-CONS before changing antibiotics
+- MRN 5569827, 52F, pyelonephritis, urine grew E. coli, ceftriaxone day 3. Tolerating PO. Sensitivities pending. Probably can go home on oral step-down once sensitivities are back, but wait for the final.
+
+4 EAST TRANSPLANT:
+- MRN 1857804, 33M, post-op day 9, tacrolimus trough 8.4 this morning, in range. Creatinine 1.2, stable. Nothing needed.
+- MRN 8769612, 32M, low-grade temp 37.9 at 03:10, no focus on exam. UA and CXR sent. If temp 38.0 or above, cultures x2 and call Elizabeth Walker MD on the transplant line.
+
+ED HOLDS:
+- MRN 9291931, 70M, CHF exacerbation boarding for a bed, furosemide IV given x2, net negative about 1.4 L. Needs a BMP at 10:00, potassium was 3.4 at 04:00 and repleted.
+
+
+OVERNIGHT EVENTS:
+- One rapid response on 2 South at 01:18, 61 yo with new rapid AF to 140s, rate controlled with IV diltiazem 10 mg x1 and he converted to rate 98 by 02:05. Not in my list since he is not a medicine patient on paper; cardiology fellow is following. Magnesium 1.6 repleted.
+- No codes. Two ED admissions to 2 North, both stable.
+- Fall on 2 North at 03:40, patient unhurt, bed alarm was on, incident report filed by the nurse.
+
+PENDING AT SIGNOUT:
+- Blood cultures x2 from the 4 East low-grade temp: no growth at 8 h, final not before Friday.
+- CXR read on the 4 East patient is pending with radiology, called twice, expect it by 09:20.
+- Urine sensitivities for the pyelonephritis patient due late morning.
+- BMP for the ED hold at 10:00 as above.
+
+BED STATUS: 6 beds open on 2 South, 2 on 2 North, none on 4 East. ED boarding 5 at 06:50.
+
+Signout complete 07:41. Nights resident cell is on the whiteboard if anything is unclear before 08:30.
